@@ -260,7 +260,6 @@
 - [Art. 232. · (rifiuti prodotti dalle navi e residui di carico)](art-232.md)
 - [Art. 233.](art-233.md)
 - [Art. 234.](art-234.md)
-- [art. 235](art-235.md)
 - [Art. 236.](art-236.md)
 - [Art. 237. · (criteri direttivi dei sistemi di gestione)](art-237.md)
 - [TITOLO IV TARIFFA PER LA GESTIONE DEI RIFIUTI URBANI](altro/chp_XXXVI.md)
