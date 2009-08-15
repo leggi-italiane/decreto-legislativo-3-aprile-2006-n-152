@@ -8,7 +8,7 @@ b) Utilizzo non energetico di acque superficiali nei casi in cui la derivazione 
 
 c) Impianti termici per la produzione di energia elettrica, vapore e acqua calda con potenza termica complessiva superiore a 150 MW;
 
-c bis) Impianti eolici per la produzione di energia elettrica, con procedimento nel quale e' prevista la partecipazione obbligatoria del rappresentante del Ministero per i beni e le attivita' culturali;
+c bis) Impianti eolici per la produzione di energia elettrica sulla terraferma, con procedimento nel quale e' prevista la partecipazione obbligatoria del rappresentante del Ministero per i beni e le attivita' culturali;
 
 d) Impianti industriali destinati:
 
@@ -60,7 +60,7 @@ u) Attivita' di coltivazione sulla terraferma delle sostanze minerali di miniera
 
 v) Attivita' di coltivazione sulla terraferma degli idrocarburi liquidi e gassosi e delle risorse geotermiche.
 
-z) Elettrodotti per il trasporto di energia elettrica con tensione nominale superiore 100 kV con tracciato di lunghezza superiore a 10 km.
+z) Elettrodotti aerei per il trasporto di energia elettrica con tensione nominale superiore 100 kV con tracciato di lunghezza superiore a 10 km.
 
 aa) Impianti di smaltimento di rifiuti mediante operazioni di iniezione in profondita', lagunaggio, scarico di rifiuti solidi nell'ambiente idrico, compreso il seppellimento nel sottosuolo marino, deposito permanente (operazioni di cui all'allegato B, lettere D3, D4, D6, D7 e Dl2, della parte quarta del decreto legislativo 3 aprile 2006, n. 152).
 

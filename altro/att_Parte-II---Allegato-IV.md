@@ -22,11 +22,11 @@ a) impianti termici per la produzione di energia elettrica, vapore e acqua calda
 
 b) attivita' di ricerca sulla terraferma delle sostanze minerali di miniera di cui all'art. 2, comma 2, del regio decreto 29 luglio 1927, n. 1443, ivi comprese le risorse geotermiche, incluse le relative attivita' minerarie;
 
-c) impianti industriali non termici per la produzione di energia, vapore ed acqua calda;
+c) impianti industriali non termici per la produzione di energia, vapore ed acqua calda con potenza complessiva superiore a 1 MW;
 
 d) impianti industriali per il trasporto del gas, vapore e dell'acqua calda, che alimentano condotte con una lunghezza complessiva superiore ai 20 km;
 
-e) impianti industriali per la produzione di energia mediante lo sfruttamento del vento;
+e) impianti industriali per la produzione di energia mediante lo sfruttamento del vento con potenza complessiva superiore a 1 MW;
 
 f) installazione di oleodotti e gasdotti con la lunghezza complessiva superiore ai 20 km;
 

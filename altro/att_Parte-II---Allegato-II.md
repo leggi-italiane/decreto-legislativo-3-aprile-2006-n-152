@@ -38,97 +38,71 @@ Progetti di competenza statale
 
 indicate:
 
-\---------------------------------------------------------------------
+Classe di prodotto
 
-Classe di prodotto |Soglie\* (Gg/anno)
+Soglie\* (Gg/anno)
 
-\---------------------------------------------------------------------
+a) idrocarburi semplici (lineari o anulari, saturi o insaturi, alifatici o aromatici)
 
-a) idrocarburi semplici (lineari o anulari, saturi |
+200
 
-o insaturi, alifatici o aromatici) | 200
+b) idrocarburi ossigenati, segnatamente alcoli, aldeidi, chetoni, acidi carbossilici, esteri, acetati, eteri, perossidi, resine, epossidi
 
-\---------------------------------------------------------------------
+200
 
-b) idrocarburi ossigenati, segnatamente alcoli, |
+c) idrocarburi solforati
 
-aldeidi, chetoni, acidi carbossilici, esteri, |
+100
 
-acetati, eteri, perossidi, resine, epossidi | 200
+d) idrocarburi azotati, segnatamente ammine, amidi, composti nitrosi, nitrati o nitrici, nitrili, cianati, isocianati
 
-\---------------------------------------------------------------------
+100
 
-c) idrocarburi solforati | 100
+e) idrocarburi fosforosi
 
-\---------------------------------------------------------------------
+100
 
-d) idrocarburi azotati, segnatamente ammine, amidi,|
+f) idrocarburi alogenati
 
-composti nitrosi, nitrati o nitrici, nitrili, |
+100
 
-cianati, isocianati | 100
+g) composti organometallici
 
-\---------------------------------------------------------------------
+100
 
-e) idrocarburi fosforosi | 100
+h) materie plastiche di base (polimeri, fibre sintetiche, fibre a base di cellulosa)
 
-\---------------------------------------------------------------------
+100
 
-f) idrocarburi alogenati | 100
+i) gomme sintetiche
 
-\---------------------------------------------------------------------
-
-g) composti organometallici | 100
-
-\---------------------------------------------------------------------
-
-h) materie plastiche di base (polimeri, fibre |
-
-sintetiche, fibre a base di cellulosa) | 100
-
-\---------------------------------------------------------------------
-
-i) gomme sintetiche | 100
-
-\---------------------------------------------------------------------
+100
 
 \- per la fabbricazione di prodotti chimici inorganici di base, con capacita' produttiva complessiva annua per classe di prodotto, espressa in milioni di chilogrammi, superiore alle soglie2 di seguito
 
 indicate:
 
-\---------------------------------------------------------------------
+Classe di prodotto
 
-Classe di prodotto |Soglie\* (Gg/anno)
+Soglie\* (Gg/anno)
 
-\---------------------------------------------------------------------
+j) gas, quali ammoniaca, cloro o cloruro di idrogeno, fluoro o fluoruro di idrogeno, ossidi di carbonio, composti di zolfo, ossidi di azoto, idrogeno, biossido di zolfo, bicloruro di carbonile
 
-j) gas, quali ammoniaca, cloro o cloruro di |
+100
 
-idrogeno, fluoro o fluoruro di idrogeno, ossidi di |
+k) acidi, quali acido cromico, acido fluoridrico, acido fosforico, acido nitrico, acido cloridrico, acido solforico, oleum e acidi solforati
 
-carbonio, composti di zolfo, ossidi di azoto, |
+100
 
-idrogeno, biossido di zolfo, bicloruro di carbonile| 100
+l) basi, quali idrossido d'ammonio, idrossido di potassio, idrossido di sodio
 
-\---------------------------------------------------------------------
-
-k) acidi, quali acido cromico, acido fluoridrico, |
-
-acido fosforico, acido nitrico, acido cloridrico, |
-
-acido solforico, oleum e acidi solforati | 100
-
-\---------------------------------------------------------------------
-
-l) basi, quali idrossido d'ammonio, idrossido di |
-
-potassio, idrossido di sodio | 100
-
-\---------------------------------------------------------------------
+100
 
 \- per la fabbricazione di fertilizzanti a base di fosforo, azoto, potassio (fertilizzanti semplici o composti) con capacita' produttiva complessiva annua superiore a 300 milioni di chilogrammi (intesa come somma delle capacita' produttive relative ai singoli composti elencati nella presente classe di prodotto).
 
 7) Prospezione, ricerca e coltivazione di idrocarburi in mare.
+
+7-bis) Impianti eolici per la produzione di energia elettrica ubicati in mare
 
 8) Stoccaggio:
 
