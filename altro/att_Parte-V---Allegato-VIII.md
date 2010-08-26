@@ -42,7 +42,7 @@ m) pistola erogatrice: componente del sistema di recupero dei vapori costituito 
 
 3.3. Sistemi di recupero dei vapori a circolazione naturale. In tali sistemi la pressione esistente nel serbatoio del veicolo e la depressione che si crea nell'impianto di deposito quando si estrae il carburante determinano il passaggio dei vapori dal serbatoio del veicolo verso l'impianto di deposito durante il rifornimento, senza l'impiego di pompe a vuoto, aspiratori o altri dispositivi atti a facilitare la circolazione dei vapori.
 
-3.4 Sistemi di recupero dei vapori a circolazione forzata. Tali sistemi prevedono l'impiego di dispositivi che, in aggiunta alla differenza di pressione che si determina tra il serbatoio del veicolo e l'impianto di deposito, facilitano il passaggio dei vapori dal serbatoio del veicolo all'impianto di deposito durante il rifornimento. In base al tipo di dispositivo impiegato tali sistemi sono classificati
+3.4 Sistemi di recupero dei vapori a circolazione forzata. Tali sistemi prevedono l'impiego di dispositivi che, in aggiunta alla differenza di pressione che si determina tra il serbatoio del veicolo e l'impianto di deposito, facilitano il passaggio dei vapori dal serbatoio del veicolo all'impianto di deposito durante il rifornimento. In base al tipo di dispositivo impiegato tali sistemi sono classificati:
 
 a) Sistemi assistiti da pompe. Tali sistemi prevedono l'impiego di una o piu' pompe del vuoto atte a creare una depressione che facilita il passaggio dei vapori stessi dal serbatoio del veicolo verso gli impianti di deposito. Sulla base del numero e della disposizione delle pompe a vuoto impiegate, tali sistemi vengono classificati in:
 
@@ -362,7 +362,9 @@ portata minima dei vapori (se la pistola e' dotata di piu' posizioni di apertura
 
 depressione massima sulla linea di aspirazione dei vapori (in bar).
 
-Per ciascuna delle grandezze precedentemente elencate deve essere effettuata la inedia dei valori rilevati nelle 10 operazioni di rifornimento, i valori risultanti andranno riportati sulla scheda delle prove di laboratorio;
+Per ciascuna delle grandezze precedentemente elencate deve essere effettuata la inedia dei valori rilevati nelle 10 operazioni di
+
+rifornimento, i valori risultanti andranno riportati sulla scheda delle prove di laboratorio;
 
 per distributori che impiegano tubazioni flessibili gemellate:
 
@@ -388,7 +390,9 @@ portata minima dei vapori (se la pistola e' dotata di piu' posizioni di apertura
 
 depressione massima sulla linea di aspirazione dei vapori (in bar).
 
-Per ciascuna delle grandezze precedentemente elencate deve essere effettuata la media dei valori rilevati nelle 10 operazioni di rifornimento, i valori risultanti andranno riportati sulla scheda delle prove di laboratorio.
+Per ciascuna delle grandezze precedentemente elencate deve essere effettuata la media dei valori rilevati nelle 10 operazioni di
+
+rifornimento, i valori risultanti andranno riportati sulla scheda delle prove di laboratorio.
 
 7. Rapporto V/L
 
@@ -480,11 +484,7 @@ La prova si considera superata se durante le operazioni di cui al punto e) nessu
 
 L'esito della prova deve essere riportato sulla scheda delle prove di laboratorio.
 
-9. Prova di tenuta in depressione della linea di recupero dei
-
-vapori
-
-9.1. Scopo
+9. Prova di tenuta in depressione della linea di recupero dei vapori 9.1. Scopo
 
 La prova e' finalizzata a verificare la tenuta degli elementi costitutivi della linea di recupero dei vapori per il distributore in esame, per una depressione pari a 1,2 volte quella massima fornita dal dispositivo del vuoto, e comunque non inferiore in valore assoluto a 300 millibar.
 
@@ -574,7 +574,9 @@ tramite l'utilizzazione di idonea strumentazione di misura, deve essere accertat
 
 L'esito della prova deve essere riportato sulla scheda delle prove di laboratorio.
 
-12. Verifiche sulla testata contometrica (se di tipo elettronico) 12.1. Scopo
+12. Verifiche sulla testata contometrica (se di tipo elettronico)
+
+12.1. Scopo
 
 La prova e' finalizzata alla verifica del corretto funzionamento della testata contometrica per il distributore in esame, e del relativo generatore di impulsi.
 
