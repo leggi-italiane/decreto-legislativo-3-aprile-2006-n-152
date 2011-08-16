@@ -1,6 +1,6 @@
 ## Articolo 260-ter · (Sanzioni amministrative accessorie. Confisca)
 
-1. All'accertamento delle violazioni di cui ai commi 8 e 9 dell'articolo 260-bis, consegue obbligatoriamente la sanzione accessoria del fermo amministrativo del veicolo utilizzato per l'attivita' di trasporto dei rifiuti di mesi 12, nel caso in cui il responsabile si trovi nelle situazioni di cui all'art. 99 c.p. o all'articolo 8-bis della legge 24 novembre 1981, n. 689, o abbia commesso in precedenza illeciti amministrativi con violazioni della stessa indole o comunque abbia violato norme in materia di rifiuti.
+1. All'accertamento delle violazioni di cui ai commi 7 e 8 dell'articolo 260-bis, consegue obbligatoriamente la sanzione accessoria del fermo amministrativo del veicolo utilizzato per l'attivita' di trasporto dei rifiuti di mesi 12, nel caso in cui il responsabile si trovi nelle situazioni di cui all'art. 99 c.p. o all'articolo 8-bis della legge 24 novembre 1981, n. 689, o abbia commesso in precedenza illeciti amministrativi con violazioni della stessa indole o comunque abbia violato norme in materia di rifiuti.
 
 2. Si applicano, in quanto compatibili, le disposizioni di cui agli articoli 213, 214, 214 bis e 224-ter del decreto legislativo 30 aprile 1992, n. 285, e relative norme di attuazione.
 
