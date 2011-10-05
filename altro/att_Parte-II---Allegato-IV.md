@@ -28,7 +28,9 @@ d) impianti industriali per il trasporto del gas, vapore e dell'acqua calda, che
 
 e) impianti industriali per la produzione di energia mediante lo sfruttamento del vento con potenza complessiva superiore a 1 MW;
 
-f) installazione di oleodotti e gasdotti con la lunghezza complessiva superiore ai 20 km;
+f) installazioni di oleodotti e gasdotti e condutture per il trasporto di flussi di CO2 ai fini dello stoccaggio geologico
+
+superiori a 20 km;
 
 g) attivita' di ricerca di idrocarburi liquidi e gassosi in terraferma;
 
@@ -41,6 +43,8 @@ l) impianti di superficie dell'industria di estrazione di carbon fossile, di pet
 m) impianti per la produzione di energia idroelettrica con potenza installata superiore a 100 kW.
 
 n) impianti di gassificazione e liquefazione del carbone.
+
+n-bis) Impianti per la cattura di flussi di CO2 provenienti da impianti che non rientrano negli allegati II e III al presente decreto ai fini dello stoccaggio geologico a norma del decreto legislativo di recepimento della direttiva 2009/31/CE in materia di stoccaggio geologico di biossido di carbonio;
 
 3. Lavorazione dei metalli e dei prodotti minerali
 
