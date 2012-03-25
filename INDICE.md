@@ -420,7 +420,7 @@
 - [ALLEGATO A](altro/att_Parte-IV---Allegato-A.md)
 - [ALLEGATO B](altro/att_Parte-IV---Allegato-B.md)
 - [ALLEGATO C](altro/att_Parte-IV---Allegato-C.md)
-- [ALLEGATO D](altro/att_Parte-IV---Allegato-D.md)
+- [ALLEGATO D](altro/att_Parte-IV-Allegato-D.md)
 - [ALLEGATO E](altro/att_Parte-IV---Allegato-E.md)
 - [ALLEGATO F](altro/att_Parte-IV---Allegato-F.md)
 - [ALLEGATO G](altro/att_Parte-IV---Allegato-G.md)
