@@ -228,7 +228,7 @@
 - [Art. 182. · (smaltimento dei rifiuti)](art-182.md)
 - [Articolo 182-bis · (Principi di autosufficienza e prossimita')](art-182-bis.md)
 - [Articolo 182-ter · (Rifiuti organici)](art-182-ter.md)
-- [art. 183](art-183.md)
+- [Articolo 183 · (Definizioni)](art-183.md)
 - [Art. 184. · (classificazione)](art-184.md)
 - [Articolo 184-bis · (Sottoprodotto)](art-184-bis.md)
 - [Articolo 184-ter · (Cessazione della qualifica di rifiuto)](art-184-ter.md)

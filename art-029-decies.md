@@ -1,6 +1,6 @@
 ## Articolo 29-decies · Rispetto delle condizioni dell'autorizzazione integrata ambientale
 
-1. Il gestore, prima di dare attuazione a quanto previsto dall'autorizzazione integrata ambientale, ne da' comunicazione all'autorita' competente.
+1. Il gestore, prima di dare attuazione a quanto previsto dall'autorizzazione integrata ambientale, ne da' comunicazione all'autorita' competente. Per gli impianti localizzati in mare, l'Istituto superiore per la protezione e la ricerca ambientale esegue i controlli di cui al comma 3, coordinandosi con gli uffici di vigilanza del Ministero dello sviluppo economico.
 
 2. A far data dal ricevimento della comunicazione di cui al comma 1, il gestore trasmette all'autorita' competente e ai comuni interessati i dati relativi ai controlli delle emissioni richiesti dall'autorizzazione integrata ambientale, secondo modalita' e frequenze stabilite nell'autorizzazione stessa. L'autorita' competente provvede a mettere tali dati a disposizione del pubblico tramite gli uffici individuati ai sensi dell'articolo 29-quater, comma 3.
 
