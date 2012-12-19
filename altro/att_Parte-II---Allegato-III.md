@@ -46,7 +46,9 @@ n) Impianti di smaltimento e recupero di rifiuti non pericolosi, con capacita' s
 
 o) Impianti di smaltimento dei rifiuti non pericolosi mediante operazioni di raggruppamento o ricondizionamento preliminari e deposito preliminare, con capacita' superiore a 200 t/giorno (operazioni di cui all'allegato B, lettere D13 e D14, della parte quarta del decreto legislativo 3 aprile 2006, n. 152).
 
-p) Discariche di rifiuti urbani non pericolosi con capacita' complessiva superiore a 100.000 m3 (0perazioni di cui all'allegato B, lettere D1 e D5, della parte quarta del decreto legislativo 3 aprile 2006, n. 152); discariche di rifiuti speciali non pericolosi (operazioni di cui all'allegato B, lettere D1 e D5, della parte quarta del decreto legislativo 152/2006), ad esclusione delle discariche per inerti con capacita' complessiva sino a 100.000 m3 .
+p) Discariche di rifiuti urbani non pericolosi con capacita' complessiva superiore a 100.000 m3 (0perazioni di cui all'allegato B,
+
+lettere D1 e D5, della parte quarta del decreto legislativo 3 aprile 2006, n. 152); discariche di rifiuti speciali non pericolosi (operazioni di cui all'allegato B, lettere D1 e D5, della parte quarta del decreto legislativo 152/2006), ad esclusione delle discariche per inerti con capacita' complessiva sino a 100.000 m3 .
 
 q) Impianti di smaltimento di rifiuti non pericolosi mediante operazioni di deposito preliminare, con capacita' superiore a 150.000 m3 oppure con capacita' superiore a 200 t/giorno (operazioni di cui all'allegato B, lettera D15, della parte quarta del decreto legislativo 3 aprile 2006, n. 152).
 
@@ -60,7 +62,7 @@ u) Attivita' di coltivazione sulla terraferma delle sostanze minerali di miniera
 
 v) Attivita' di coltivazione sulla terraferma degli idrocarburi liquidi e gassosi e delle risorse geotermiche.
 
-z) Elettrodotti aerei per il trasporto di energia elettrica con tensione nominale superiore 100 kV con tracciato di lunghezza superiore a 10 km.
+z) Elettrodotti aerei per il trasporto di energia elettrica , non facenti parte della rete elettrica di trasmissione nazionale, con tensione nominale superiore 100 kV con tracciato di lunghezza superiore a 10 km.
 
 aa) Impianti di smaltimento di rifiuti mediante operazioni di iniezione in profondita', lagunaggio, scarico di rifiuti solidi nell'ambiente idrico, compreso il seppellimento nel sottosuolo marino, deposito permanente (operazioni di cui all'allegato B, lettere D3, D4, D6, D7 e Dl2, della parte quarta del decreto legislativo 3 aprile 2006, n. 152).
 

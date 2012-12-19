@@ -30,6 +30,10 @@ Progetti di competenza statale
 
 4) Elettrodotti aerei con tensione nominale di esercizio superiore a 150 kV e con tracciato di lunghezza superiore a 15 km. ed elettrodotti in cavo interrato in corrente alternata, con tracciato di lunghezza superiore a 40 chilometri".
 
+4-bis) Elettrodotti aerei per il trasporto di energia elettrica, facenti parte della rete elettrica di trasmissione nazionale, con tensione nominale superiore a 100 kV e con tracciato di lunghezza superiore a 10 Km ed elettrodotti in cavo interrato in corrente alternata, con tracciato di lunghezza superiore a 40 chilometri, facenti parte della rete elettrica di trasmissione nazionale;
+
+4-ter) Elettrodotti aerei esterni per il trasporto di energia elettrica, facenti parte della rete elettrica di trasmissione nazionale, con tensione nominale superiore a 100 kV e con tracciato di lunghezza superiore a 3 Km, qualora disposto all'esito della verifica di assoggettabilita' di cui all'articolo 20.
+
 5) Acciaierie integrate di prima fusione della ghisa e dell'acciaio.
 
 6) Impianti chimici integrati, ossia impianti per la produzione su scala industriale, mediante processi di trasformazione chimica, di sostanze, in cui si trovano affiancate varie unita' produttive funzionalmente connesse tra di loro:

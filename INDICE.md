@@ -352,7 +352,7 @@
 - [Art. 282. · Campo di applicazione](art-282.md)
 - [Art. 283. · (definizioni)](art-283.md)
 - [Art. 284. · Installazione o modifica](art-284.md)
-- [Art. 285. · Caratteristiche tecniche](art-285.md)
+- [Art. 285. · (Caratteristiche tecniche)](art-285.md)
 - [Art. 286. · (valori limite di emissione)](art-286.md)
 - [Art. 287. · (abilitazione alla conduzione)](art-287.md)
 - [Art. 288. · (controlli e sanzioni)](art-288.md)
