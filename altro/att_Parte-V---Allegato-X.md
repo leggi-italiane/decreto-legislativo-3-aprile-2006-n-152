@@ -92,7 +92,7 @@ a) centrali termoelettriche e impianti di produzione, combinata e non, di energi
 
 b) impianti di cui al paragrafo 2.
 
-7. In deroga ai paragrafi 1, 5 e 6, negli impianti aventi potenza termica nominale . . . non superiore a 3 MW, e' vietato l'uso dei seguenti combustibili;
+7. In deroga ai paragrafi 1, 5 e 6, negli impianti aventi potenza termica nominale non superiore a 3 MW, e' vietato l'uso dei seguenti combustibili;
 
 a) carbone da vapore salvo l'utilizzo negli impianti di lavorazione del ferro forgiato a mano, in conformita' alla parte II, sezione 2, paragrafo 1;
 
@@ -113,6 +113,8 @@ h) olio combustibile ed altri distillati pesanti di petrolio con contenuto di zo
 8. I divieti di cui al paragrafo 7 non si applicano ai combustibili prodotti da impianti localizzati nella stessa area delimitata in cui gli stessi sono utilizzati.
 
 9. Ai fini dell'applicazione dei paragrafi 2, 3 e 7 si fa riferimento alla potenza termica nominale di ciascun singolo impianto anche nei casi in cui piu' impianti sono considerati, ai sensi degli articoli 270, comma 4, 273, comma 9, o 282, comma 2, come un unico impianto.
+
+10. Senza pregiudizio per quanto previsto ai paragrafi precedenti, e' consentito, alle condizioni previste nella parte II, sezione 7, l'utilizzo del combustibile solido secondario (CSS) di cui all'art. 183, comma 1, lettera cc), meglio individuato nella predetta parte II, sezione 7, che, ai sensi e per gli effetti dell'art. 184-ter, ha cessato di essere un rifiuto (CSS-Combustibile).
 
 Sezione 2
 
@@ -403,3 +405,7 @@ I biogas deve essere costituito prevalentemente da metano e biossido di carbonio
 3.2 Per gli impianti di cui al punto 3.1 devono essere effettuati controlli almeno annuali dei valori di emissione ad esclusione di quelli per cui e' richiesta la misurazione in continuo di cui al punto 3.3.
 
 3.3 Se la potenza termica nominale complessiva e' superiore a 6 MW, deve essere effettuata la misurazione e registrazione in continuo nell'effluente gassoso del tenore volumetrico di ossigeno, della temperatura, delle concentrazioni del monossido di carbonio, degli ossidi di azoto e del vapore acqueo (la misurazione in continuo del tenore di vapore acqueo puo' essere omessa se l'effluente gassoso campionato viene essiccato prima dell'analisi).
+
+Sezione 7 CARATTERISTICHE E CONDIZIONI DI UTILIZZO DEL CSS-COMBUSTIBILE Parte I, sezione 1, paragrafo 10
+
+La provenienza, le caratteristiche e le condizioni di utilizzo del CSS-Combustibile sono definite con decreto del Ministro dell'ambiente e della tutela del territorio e del mare del 14 febbraio 2013, n. 22, pubblicato nella Gazzetta Ufficiale della Repubblica italiana n. 62 del 14 marzo 2013.
