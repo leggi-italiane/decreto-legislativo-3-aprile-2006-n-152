@@ -298,7 +298,7 @@
 - [Art. 240. · (definizioni)](art-240.md)
 - [Art. 241. · (regolamento aree agricole)](art-241.md)
 - [Art. 242. · (procedure operative ed amministrative)](art-242.md)
-- [Art. 243. · Acque di falda](art-243.md)
+- [Art. 243. · (Gestione delle acque sotterranee emunte)](art-243.md)
 - [Art. 244. · (ordinanze)](art-244.md)
 - [art. 245](art-245.md)
 - [Art. 246. · (accordi di programma)](art-246.md)
