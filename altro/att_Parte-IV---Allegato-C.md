@@ -30,23 +30,55 @@ R13 Messa in riserva di rifiuti per sottoporli a una delle operazioni indicate n
 
 \-----
 
-4 Gli impianti di incenerimento dei rifiuti solidi urbani sono compresi solo se la loro efficienza energetica e' uguale o superiore a:
+4 Gli impianti di incenerimento dei rifiuti solidi urbani sono
 
-\- 0,60 per gli impianti funzionanti e autorizzati in conformita' della normativa comunitaria applicabile anteriormente al 1° gennaio 2009,
+compresi solo se la loro efficienza energetica e' uguale o superiore a:
+
+\- 0,60 per gli impianti funzionanti e autorizzati in conformita?? della normativa comunitaria applicabile anteriormente al 1'gennaio 2009,
 
 \- 0,65 per gli impianti autorizzati dopo il 31 dicembre 2008, calcolata con la seguente formula:
 
-Efficienza energetica = \[Ep - (Ef + Ei)\]/\[0,97 × (Ew + Ef)\] dove:
+Efficienza energetica = \[(Ep - (Ef + Ei) )/(0,97 × (Ew + Ef) )\]\* KC dove:
 
 Ep = energia annua prodotta sotto forma di energia termica o elettrica. E' calcolata moltiplicando l'energia sotto forma di elettricita' per 2,6 e l'energia termica prodotta per uso commerciale per 1,1 (GJ/anno)
 
 Ef = alimentazione annua di energia nel sistema con combustibili che contribuiscono alla produzione di vapore (GJ/anno)
 
-Ew = energia annua contenuta nei rifiuti trattati calcolata in base al potere calorifico inferiore dei rifiuti (GJ/anno)
+Ew = energia annua contenuta nei rifiuti trattati calcolata in base al potere calorifico netto dei rifiuti (GJ/anno)
 
 Ei = energia annua importata, escluse Ew ed Ef (GJ/anno)
 
 0,97 = fattore corrispondente alle perdite di energia dovute alle ceneri pesanti (scorie) e alle radiazioni.
+
+KC e' il valore del fattore di correzione corrispondente all'area climatica nella quale insiste l'impianto di incenerimento:
+
+KC = 1 se HDDLLT > 3350
+
+KC = (-0,382/1200) HDDLLT + 2,0665 quando 2150 \< HDDLLT \< 3350
+
+KC = 1,382 se HDDLLT \< 2150
+
+Dove:
+
+HDDLLT, ovvero HDD locale a lungo termine, e' uguale alla media trentennale dei valori di HDDanno calcolati nell'area di riferimento come segue:
+
+Parte di provvedimento in formato grafico
+
+HDDanno e' il grado di riscaldamento annuo calcolati nell'area di riferimento come segue:
+
+HDDanno = ∑HDDi
+
+HDDi e' il grado di riscaldamento giornaliero dello i-esimo giorno
+
+Pari a:
+
+HDDi = (18 °C - Tm) se Tm ≤ 15°C
+
+HDDi = 0 se Tm > 15°C
+
+Essendo Tm la temperatura media giornaliera, calcolata come (Tmin + Tmax)/2 , del giorno "i" dell'anno di riferimento nell'area di riferimento.
+
+I valori di temperatura sono quelli ufficiali dell'aeronautica militare della stazione meteorologica piu' prossima all'impianto di incenerimento.
 
 La formula si applica conformemente al documento di riferimento sulle migliori tecniche disponibili per l'incenerimento dei rifiuti.
 
