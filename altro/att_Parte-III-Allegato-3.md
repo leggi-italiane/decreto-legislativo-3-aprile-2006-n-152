@@ -1168,6 +1168,8 @@ C.2.2 Elenco dei corpi idrici a rischio
 
 Le Regioni, sentite le Autorita' di bacino, sulla base della prima identificazione di cui al paragrafo C.2, compilano gli elenchi dei corpi idrici a rischio indicando, per ciascuno di essi, il bacino idrografico di appartenenza. Tali elenchi devono essere aggiornati sulla base dei risultati del monitoraggio periodico effettuato anche ai sensi delle normative che istituiscono le aree protette (es. balneazione vita dei pesci .... ), delle modifiche dell'uso del territorio e dell'aggiornamento dell'analisi delle pressioni e degli impatti.
 
+C.2.2.1 Per i corpi idrici che si reputa rischino di non conseguire gli obiettivi di qualita' ambientale e' effettuata, ove opportuno, una caratterizzazione ulteriore per ottimizzare la progettazione dei programmi di monitoraggio di cui all'articolo 120 e dei programmi di misure prescritti all'articolo 116.
+
 C.3 Aggiornamento dell'attivita' conoscitiva delle pressioni
 
 Ai fini della validazione della classificazione di rischio dei corpi idrici e' necessario aggiornare il rilevamento dell'impatto causato dalla attivita' antropica presente nei vari bacini idrografici che influenzano o possono influenzare le risorse idriche. Nell'effettuare tale ricognizione devono essere identificate le pressioni antropiche significative, dove per significative devono intendersi quelle che possono produrre un "inquinamento significativo", che determina un rischio per il raggiungimento degli obiettivi, nelle seguenti categorie:
@@ -1292,11 +1294,11 @@ B.1 Finalita'
 
 Le regioni, ai sensi degli articoli 118 e 120 del decreto legislativo n.152 del 2006, conducono l'analisi delle pressioni e degli impatti sui corpi idrici sotterranei ed il rilevamento dello stato di qualita' degli stessi.
 
-Al fine di mettere in atto adeguate misure di ripristino e di tutela dei corpi idrici, e' necessario che per ciascuno di essi venga sviluppata, in relazione anche al bacino idrografico di appartenenza, una corretta e dettagliata conoscenza di:
+Al fine di mettere in atto adeguate misure di ripristino e di tutela dei corpi idrici e di individuare le eventuali misure da attuare a norma dell'articolo 116, e' necessario che per ciascuno di essi venga sviluppata, in relazione anche al bacino idrografico di appartenenza, una corretta e dettagliata conoscenza di:
 
 \- attivita' antropiche;
 
-\- pressioni che le suddette attivita' esercitano sui corpi idrici sotterranei (scarichi di reflui, prelievi idrici, uso di prodotti fitosanitari e di fertilizzanti);
+\- pressioni che le suddette attivita' esercitano sui corpi idrici sotterranei (scarichi di reflui, prelievi idrici, uso di prodotti fitosanitari e di fertilizzanti , ravvenamento artificiale );
 
 \- impatti, ossia gli effetti ambientali causati dalle pressioni.
 

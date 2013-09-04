@@ -4,7 +4,7 @@
 
 2. L'Istituto superiore per la protezione e ricerca ambientale, di seguito: ISPRA, rende disponibili attraverso il sistema SINTAI i formati standard, aggiornandoli sulla base delle linee guida adottate a livello comunitario, nonche' i servizi per la messa a disposizione delle informazioni da parte delle regioni e delle province autonome di Trento e di Bolzano.
 
-3. L'ISPRA elabora l'inventario, su scala di distretto, dei rilasci derivanti da fonte diffusa, degli scarichi e delle perdite, di seguito "l'inventario", distinto in due sezioni: sezione A per le sostanze appartenenti all'elenco di priorita' e sezione B per le sostanze non appartenenti a detto elenco di priorita'. L'ISPRA effettua ulteriori elaborazioni sulla base di specifiche esigenze del Ministero dell'ambiente e della tutela del territorio e del mare.
+3. L'ISPRA elabora l'inventario, su scala di distretto, dei rilasci derivanti da fonte diffusa, degli scarichi e delle perdite, di seguito denominato "inventario", con riferimento alle sostanze prioritarie e alle sostanze pericolose prioritarie. L'ISPRA effettua ulteriori elaborazioni sulla base di specifiche esigenze del Ministero dell'ambiente e della tutela del territorio e del mare
 
 4. L'inventario e' redatto sulla base della elaborazione delle informazioni di cui al comma 1, dei dati raccolti in attuazione del regolamento (CE) n. 166/2006, nonche' sulla base di altri dati ufficiali. Nell'inventario sono altresi' riportate, ove disponibili, le carte topografiche e, ove rilevate, le concentrazioni di tali sostanze ed inquinanti nei sedimenti e nel biota.
 
