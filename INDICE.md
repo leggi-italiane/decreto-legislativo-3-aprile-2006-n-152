@@ -406,7 +406,7 @@
 - [ALLEGATO 1](altro/att_Parte-III---Allegato-1.md)
 - [Modalita' di calcolo dell'indice PREI, condizioni di riferimento e limiti di classe](altro/att_Parte-III---Allegato-1~2.md)
 - [ALLEGATO 2](altro/att_Parte-III-Allegato-2.md)
-- [ALLEGATO 3](altro/att_Parte-III-Allegato-3.md)
+- [ALLEGATO 3](altro/att_Parte-III---Allegato-3.md)
 - [ALLEGATO 4](altro/att_Parte-III---Allegato-4.md)
 - [ALLEGATO 5](altro/att_Parte-III---Allegato-5.md)
 - [ALLEGATO 6](altro/att_Parte-III---Allegato-6.md)
