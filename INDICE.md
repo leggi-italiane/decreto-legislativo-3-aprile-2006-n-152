@@ -314,6 +314,7 @@
 - [Art. 254. · (norme speciali)](art-254.md)
 - [Art. 255. · (abbandono di rifiuti)](art-255.md)
 - [Art. 256. · (attivita' di gestione di rifiuti non autorizzata)](art-256.md)
+- [Art. 256-bis. · (Combustione illecita di rifiuti).](art-256-bis.md)
 - [Art. 257. · (bonifica dei siti)](art-257.md)
 - [Art. 258. · (violazione degli obblighi di comunicazione, di tenuta dei registri obbligatori e dei formulari)](art-258.md)
 - [Art. 259. · (traffico illecito di rifiuti)](art-259.md)
