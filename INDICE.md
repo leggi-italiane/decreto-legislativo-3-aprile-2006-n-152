@@ -308,7 +308,7 @@
 - [Art. 250. · (bonifica da parte dell'amministrazione)](art-250.md)
 - [Art. 251. · (censimento ed anagrafe dei siti da bonificare)](art-251.md)
 - [Art. 252. · (siti di interesse nazionale)](art-252.md)
-- [Art. 252-bis. · Siti di preminente interesse pubblico per la riconversione Industriale](art-252-bis.md)
+- [Art. 252-bis. · Siti inquinati nazionali di preminente interesse pubblico per la riconversione industriale](art-252-bis.md)
 - [Art. 253. · (oneri reali e privilegi speciali)](art-253.md)
 - [TITOLO VI SISTEMA SANZIONATORIO E DISPOSIZIONI TRANSITORIE E FINALI CAPO I SANZIONI](altro/chp_XXXIX.md)
 - [Art. 254. · (norme speciali)](art-254.md)
