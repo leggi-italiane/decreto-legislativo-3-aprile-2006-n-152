@@ -46,7 +46,9 @@ n) Macchine per eliografia.
 
 o) Stoccaggio e movimentazione di prodotti petrolchimici ed idrocarburi naturali estratti da giacimento, stoccati e movimentati a ciclo chiuso o protetti da gas inerte.
 
-p) Impianti di trattamento acque escluse le linee di trattamento fanghi.
+p) Impianti di trattamento delle acque, escluse le linee di trattamento dei fanghi, fatto salvo quanto previsto dalla lettera p-bis) .
+
+p-bis) Linee di trattamento dei fanghi che operano nell'ambito di impianti di trattamento delle acque reflue con potenzialita' inferiore a 10.000 abitanti equivalenti per trattamenti di tipo biologico e inferiore a 10 m³/h di acque trattate per trattamenti di tipo chimico/fisico; in caso di impianti che prevedono sia un trattamento biologico, sia un trattamento chimico/fisico, devono essere rispettati entrambi i requisiti.
 
 q) Macchinari a ciclo chiuso di concerie e pelliccerie.
 
@@ -68,7 +70,7 @@ x) Lavorazioni manifatturiere alimentari con utilizzo giornaliero di materie pri
 
 y) Trasformazioni lattiero-casearie con produzione giornaliera massima non superiore a 350 kg.
 
-z) Allevamenti effettuati in ambienti confinati in cui il numero di capi . . . presenti e' inferiore a quello indicato, per le diverse categorie di animali, nella seguente tabella. Per allevamento effettuato in ambiente confinato si intende l'allevamento il cui ciclo produttivo prevede il sistematico utilizzo di una struttura coperta per la stabulazione degli animali.
+z) Allevamenti effettuati in ambienti confinati in cui il numero di capi presenti e' inferiore a quello indicato, per le diverse categorie di animali, nella seguente tabella. Per allevamento effettuato in ambiente confinato si intende l'allevamento il cui ciclo produttivo prevede il sistematico utilizzo di una struttura coperta per la stabulazione degli animali.
 
 Categoria animale e tipologia di allevamento N° capi
 
