@@ -14,7 +14,7 @@ Aria:
 
 5. Metalli e relativi composti.
 
-6. Polveri.
+6. Polveri , comprese le particelle sottili.
 
 7. Amianto (particelle in sospensione e fibre).
 
@@ -55,3 +55,5 @@ Acqua:
 11. Sostanze che contribuiscono all'eutrofizzazione (nitrati e fosfati, in particolare).
 
 12. Sostanze che esercitano un'influenza sfavorevole sul bilancio di ossigeno (misurabili con parametri quali BOD, COD).
+
+13 sostanze prioritarie di cui all'articolo 74, comma 2, lettera ff)

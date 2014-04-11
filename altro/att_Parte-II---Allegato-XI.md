@@ -24,4 +24,4 @@ Considerazioni da tenere presenti in generale o in un caso particolare nella det
 
 11. Necessita' di prevenire gli incidenti e di ridurne le conseguenze per l'ambiente.
 
-12. Informazioni pubblicate dalla Commissione europea ai sensi dell'art. 16, paragrafo 2, della direttiva 96/61/CE, o da organizzazioni internazionali.
+12 Indicazioni dei documenti di riferimento sulle BAT (BREF) gia' pubblicati, informazioni diffuse ai sensi dell'articolo 29-tedecies, comma 4, nonche' altre informazioni pubblicate dalla Commissione europea ai sensi dell'articolo 16, paragrafo 2, della direttiva 96/61/CE, o da organizzazioni internazionali pubbliche.

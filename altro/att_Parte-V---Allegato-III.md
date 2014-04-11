@@ -34,9 +34,7 @@ h) vernice: un rivestimento trasparente.
 
 masse dei singoli COV.
 
-2.3. Agli effluenti gassosi che emettono COV alogenati ai quali sono state assegnate etichette con le indicazioni di pericolo H341 o H351 in una quantita' complessivamente uguale o superiore a 100 g/h, si applica un valore limite di emissione di 20 mg/Nm3 , riferito alla
-
-somma delle masse dei singoli COV.
+2.3. Agli effluenti gassosi che emettono COV ai quali sono state assegnate o sui quali devono essere apposte le indicazioni di pericolo H341 o H351 o ai quali sono state assegnate etichette con le frasi di rischio R40, R68, in una quantita' complessivamente uguale o superiore a 100 g/h, si applica un valore limite di emissione di 20 mg/Nm³, riferito alla somma delle masse dei singoli COV.
 
 2.4. Al fine di tutelare la salute umana e l'ambiente, le emissioni dei COV di cui ai punti 2.1 e 2.3 devono essere sempre convogliate.
 
@@ -65,6 +63,8 @@ c) alle disposizioni di cui all'articolo 275, comma 12 e 13, ove applicabili.
 4.2. Ai fini dell'applicazione del punto 4.1, il gestore effettua, secondo le prescrizioni dell'autorizzazione e secondo i punti 3.2, 3.3. e 3.4, misurazioni di COV continue o periodiche nelle emissioni convogliate ed elabora e aggiorna, con la periodicita' prevista dall'autorizzazione, e comunque almeno una volta all'anno, un piano di gestione dei solventi, secondo le indicazioni contenute nella parte V.
 
 4.3. La conformita' delle emissioni ai valori limite del paragrafo 2 e' verificata sulla base della somma delle concentrazioni di massa dei singoli COV interessati. In tutti gli altri casi, la conformita' delle emissioni ai valori limite di cui all'articolo 275, comma 2, ove non altrimenti previsto nella parte III, e' verificata sulla base della massa totale di carbonio organico emesso.
+
+4.3-bis Nel determinare la concentrazione di massa dell'inquinante nell'effluente gassoso non sono presi in considerazione i volumi di gas che possono essere aggiunti, ove tecnicamente giustificato, per scopi di raffreddamento o di diluizione.
 
 Parte II
 
@@ -114,7 +114,7 @@ Qualsiasi attivita' industriale o commerciale che utilizza COV in un impianto di
 
 Qualsiasi attivita' di produzione di calzature, o di parti di esse.
 
-6. Fabbricazione di le miscele per rivestimenti, vernici, inchiostri e adesivi con una soglia di consumo di solvente superiore a 100 tonnellate/anno.
+6. Fabbricazione di miscele per rivestimenti, vernici, inchiostri e adesivi con una soglia di consumo di solvente superiore a 100 tonnellate/anno.
 
 La fabbricazione dei prodotti finali sopra indicati e di quelli intermedi se effettuata nello stesso luogo, mediante miscela di pigmenti, di resine e di materiali adesivi con solventi organici o altre basi, comprese attivita' di dispersione e di dispersione preliminare, di correzione di viscosita' e di tinta, nonche' operazioni di riempimento del contenitore con il prodotto finale.
 
@@ -232,7 +232,7 @@ Sulla base dei paragrafi che seguono il gestore ha la possibilita' di conseguire
 
 La presente parte si applica altresi' alle attivita' di cui all'articolo 275, comma 13. Per scenario emissivo di riferimento si intende il livello di emissioni totali dell'attivita' che corrisponde il piu' fedelmente possibile a quello che si avrebbe in assenza di interventi e di impianti di abbattimento e con l'uso di materie prime ad alto contenuto di solvente, in funzione della potenzialita' di prodotto per cui l'attivita' e' progettata.
 
-A tal fine i progetti di cui all'articolo 275, comma 8, e le richieste di autorizzazione di cui all'articolo 275, comma 9, indicano le emissioni bersaglio da rispettare e tutti gli elementi necessari a valutarne l'equivalenza.
+PERIODO SOPPRESSO DAL D.LGS. 4 MARZO 2014, N. 46.
 
 2. Procedura
 
@@ -257,6 +257,8 @@ c) determinazione dell'emissione bersaglio attraverso la moltiplicazione dell'em
 In caso di applicazione dei paragrafi che precedono, l'adeguamento degli impianti e delle attivita' di cui all'articolo 275, commi 8 e 9 e' effettuato in due fasi in conformita' alla seguente tabella:
 
 Parte di provvedimento in formato grafico
+
+3. PARAGRAFO SOPPRESSO DAL D.LGS. 4 MARZO 2014, N. 46.
 
 Parte V
 
