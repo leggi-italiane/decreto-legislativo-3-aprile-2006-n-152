@@ -4,11 +4,11 @@
 
 2. Possono aderire al sistema di controllo della tracciabilita' dei rifiuti (SISTRI) di cui all'articolo 188-bis, comma 2, lettera a), su base volontaria i produttori, i gestori e gli intermediari e i commercianti dei rifiuti diversi da quelli di cui al comma 1.
 
-3. Con uno o piu' decreti del Ministro dell'ambiente e della tutela del territorio e del mare, sentiti il Ministro dello sviluppo economico e il Ministro delle infrastrutture e dei trasporti, possono essere specificate le categorie di soggetti di cui al comma 1 e sono individuate, nell'ambito degli enti o imprese che effettuano il trattamento dei rifiuti, ulteriori categorie di soggetti a cui e' necessario estendere il sistema di tracciabilita' dei rifiuti di cui all'articolo 188-bis
+3. Con uno o piu' decreti del Ministro dell'ambiente e della tutela del territorio e del mare, sentiti il Ministro dello sviluppo economico e il Ministro delle infrastrutture e dei trasporti, possono essere specificate le categorie di soggetti di cui al comma 1 e sono individuate, nell'ambito degli enti o imprese che effettuano il trattamento dei rifiuti, ulteriori categorie di soggetti a cui e' necessario estendere il sistema di tracciabilita' dei rifiuti di cui all'articolo 188-bis.
 
 4. Sono tenuti ad aderire al sistema di controllo della tracciabilita' dei rifiuti (SISTRI) di cui all´articolo 188-bis, comma 2, lett. a), i comuni e le imprese di trasporto dei rifiuti urbani del territorio della regione Campania.
 
-5. COMMA ABROGATO DAL D.L. 31 AGOSTO 2013, N. 101, CONVERTITO CON MODIFICAZIONI DALLA L. 30 OTTOBRE 2013, N. 125.
+5.COMMA ABROGATO DAL D.L. 31 AGOSTO 2013, N. 101, CONVERTITO CON MODIFICAZIONI DALLA L. 30 OTTOBRE 2013, N. 125.
 
 6. Con uno o piu' decreti del Ministro dell'ambiente e della tutela del territorio e del mare, di concerto con il Ministro delle infrastrutture e dei trasporti, entro tre mesi dalla data di entrata in vigore della presente disposizione, sono stabiliti, nel rispetto delle norme comunitarie, i criteri e le condizioni per l'applicazione del sistema di controllo della tracciabilita' dei rifiuti (SISTRI) di cui all´articolo 188-bis, comma 2, lett. a), alle procedure relative alle spedizioni di rifiuti di cui al regolamento 8CE) n. 1013/2006, e successive modificazioni, ivi compresa l'adozione di un sistema di interscambio di dati previsto dall'articolo 26, parafrafo 4, del predetto regolamento. Nelle more dell'adozione dei predetti decreti, sono fatti salvi gli obblighi stabiliti dal decreto del Ministro dell'ambiente e della tutela del territorio e del mare in data 17 dicembre 2009, relativi alla tratta del territorio nazionale interessata dal trasporto transfrontaliero.
 
