@@ -76,7 +76,7 @@ Tali valori limite medi sono rispettati se superiori alla media, calcolata su ba
 
 4. Monitoraggio e controllo delle emissioni
 
-4.1 Negli impianti di combustione con una potenza termica nominale totale pari o superiore a 100 MW le misurazioni delle concentrazioni di biossido di zolfo, ossidi di azoto e polveri nell'effluente gassoso sono effettuate in continuo. Se l'impianto con una potenza termica nominale totale pari o superiore a 100 MW e' alimentato con combustibili gassosi, anche la misurazione della concentrazione di CO nell'effluente gassoso e' effettuata in continuo.
+4.1 Negli impianti di combustione con una potenza termica nominale totale pari o superiore a 100 MW le misurazioni delle concentrazioni di biossido di zolfo, ossidi di azoto e polveri nell'effluente gassoso sono effettuate in continuo. Se l'impianto con una potenza termica nominale totale pari o superiore a 100 MW e' alimentato con combustibili gassosi, anche la misurazione della concentrazione di CO nell'effluente gassoso e' effettuata in continuo. 76
 
 4.2. In deroga al punto 4.1 le misurazioni continue non sono richieste nei seguenti casi:
 
@@ -146,27 +146,37 @@ A.
 
 1. Valori limite di emissione SO2 espressi in mg/Nm³ (tenore di O2 di riferimento: 6%) che devono essere applicati agli impianti anteriori al 2013 che utilizzano combustibili solidi, ad eccezione delle turbine a gas e dei motori a gas:
 
-=====================================================================
+Potenza termica nominale totale (MWth)
 
-|Potenza termica | Carbone e lignite e | | |
+Carbone e lignite e altri combustibili solidi
 
-|nominale totale | altri combustibili | | |
+Biomassa
 
-| (MWth) | solidi | Biomassa | Torba |
+Torba
 
-\+================+========================+===============+=========+
+50-100
 
-|50-100 | 400 | 200 | 300 |
+400
 
-\+----------------+------------------------+---------------+---------+
+200
 
-|100-300 | 250 | 200 | 300 |
+300
 
-\+----------------+------------------------+---------------+---------+
+100-300
 
-|> 300 | 200 | 200 | 200 |
+250
 
-\+----------------+------------------------+---------------+---------+
+200
+
+300
+
+\> 300
+
+200
+
+200
+
+200
 
 2. In deroga al paragrafo 1, l'autorizzazione puo' prevedere un valore limite di emissione di biossido di zolfo pari a 800 mg/Nm³ per gli impianti anteriori al 2002 che, negli anni successivi al rilascio, non saranno in funzione per piu' di 1.500 ore operative annue calcolate come media mobile su ciascun periodo di cinque anni e, comunque, per piu' di 3.000 ore operative all'anno. Il gestore e' tenuto a presentare, entro il 31 maggio di ogni anno, all'autorita' competente e, comunque, al Ministero dell'ambiente e della tutela del territorio e del mare un documento in cui sono registrate le ore operative annue degli impianti soggetti alla deroga.
 
@@ -174,53 +184,73 @@ B.
 
 Valori limite di emissione SO2 espressi in mg/Nm³ (tenore di O2 di riferimento: 6%) che devono essere applicati agli impianti nuovi che utilizzano combustibili solidi ad eccezione delle turbine a gas e dei motori a gas.
 
-=====================================================================
+Potenza termica nominale totale (MWth)
 
-|Potenza termica | Carbone e lignite e | | |
+Carbone e lignite e altri combustibili solidi
 
-|nominale totale | altri combustibili | | |
+Biomassa
 
-| (MWth) | solidi | Biomassa | Torba |
+Torba
 
-\+================+========================+===============+=========+
+50-100
 
-|50-100 | 200 | 100 | 200 |
+200
 
-\+----------------+------------------------+---------------+---------+
+100
 
-|100-300 | 100 | 100 | 100 |
+200
 
-\+----------------+------------------------+---------------+---------+
+100-300
 
-|> 300 | 75 | 75 | 75 |
+100
 
-\+----------------+------------------------+---------------+---------+
+100
+
+100
+
+\> 300
+
+75
+
+75
+
+75
 
 C.
 
 1. Per gli impianti alimentati a combustibili solidi indigeni, se il gestore dimostra che i valori limite di emissione delle lettere A) e B) non possono essere rispettati a causa delle caratteristiche del combustibile, l'autorizzazione puo' prevedere un grado minimo di desolforazione quantomeno pari ai seguenti valori, intesi come valori limite medi mensili:
 
-=====================================================================
+Potenza termica nominale totale (MW)
 
-|Potenza termica | | Impianti | |
+Impianti anteriori al 2002
 
-|nominale totale | Impianti | anteriori al | |
+Impianti anteriori al 2013
 
-| (MW) |anteriori al 2002| 2013 |Altri impianti |
+Altri impianti
 
-\+================+=================+================+===============+
+50-100
 
-|50-100 | 80 % | 92 % | 93 % |
+80 %
 
-\+----------------+-----------------+----------------+---------------+
+92 %
 
-|100-300 | 90 % | 92 % | 93 % |
+93 %
 
-\+----------------+-----------------+----------------+---------------+
+100-300
 
-|> 300 | 96 % (\*) | 96 % | 97 % |
+90 %
 
-\+----------------+-----------------+----------------+---------------+
+92 %
+
+93 %
+
+\> 300
+
+96 % (\*)
+
+96 %
+
+97 %
 
 (\*) per impianti alimentati a scisti bituminosi: 95%
 
@@ -236,25 +266,21 @@ A.
 
 1. Valori limite di emissione SO2 espressi in mg/Nm³ (tenore di O2 di riferimento: 3%) che devono essere applicati agli impianti anteriori al 2013 che utilizzano combustibili liquidi, ad eccezione delle turbine a gas, dei motori a gas e dei motori diesel:
 
-\+--------------------------+------------------------------+
+Potenza termica nominale totale (MWth)
 
-|Potenza termica nominale | valore limite di emissione|
+valore limite di emissione di SO2 (mg/Nm³)
 
-| totale (MWth) | di SO2 (mg/Nm³) |
+50-100
 
-\+--------------------------+------------------------------+
+350
 
-|50-100 | 350 |
+100-300
 
-\+--------------------------+------------------------------+
+250
 
-|100-300 | 250 |
+\> 300
 
-\+--------------------------+------------------------------+
-
-|> 300 | 200 |
-
-\+--------------------------+------------------------------+
+200
 
 2. In deroga al paragrafo 1, per gli impianti anteriori al 2002, l'autorizzazione puo' prevedere un valore limite di emissione di biossido di zolfo pari a 850 mg/Nm³ per gli impianti con potenza non superiore a 300 MW e pari a 400 mg/Nm³ per gli impianti con potenza superiore a 300 MW, che, negli anni successivi al rilascio, non saranno in funzione per piu' di 1.500 ore operative annue calcolate come media mobile su ciascun periodo di cinque anni e, comunque, per piu' di 3.000 ore operative all'anno.. Il gestore e' tenuto a presentare, entro il 31 maggio di ogni anno, all'autorita' competente e, comunque, al Ministero dell'ambiente e della tutela del territorio e del mare un documento in cui sono registrate le ore operative annue degli impianti soggetti alla deroga.
 
@@ -262,25 +288,21 @@ B.
 
 Valori limite di emissione SO2 espressi in mg/Nm³ (tenore di O2 di riferimento: 3%) che devono essere applicati agli impianti nuovi, che utilizzano combustibili liquidi ad eccezione delle turbine a gas, dei motori a gas e dei motori diesel:
 
-\+--------------------------+------------------------------+
+Potenza termica nominale totale (MWth)
 
-|Potenza termica nominale | valore limite di emissione |
+valore limite di emissione di SO2 (mg/Nm³)
 
-|totale (MWth) | di SO2 (mg/Nm³) |
+50-100
 
-\+--------------------------+------------------------------+
+350
 
-|50-100 | 350 |
+100-300
 
-\+--------------------------+------------------------------+
+200
 
-|100-300 | 200 |
+\> 300
 
-\+--------------------------+------------------------------+
-
-|> 300 | 150 |
-
-\+--------------------------+------------------------------+
+150
 
 Sezione 3
 
@@ -290,23 +312,21 @@ A.
 
 Valori limite di emissione SO2 espressi in mg/Nm³ (tenore di O2 di riferimento: 3%) che devono essere applicati agli impianti alimentati a combustibile gassoso ad eccezione delle turbine a gas e dei motori a gas:
 
-\+--------------------------------------------------------+-------------+
+Gas naturale ed altri gas
 
-|Gas naturale ed altri gas | 35 |
+35
 
-\+--------------------------------------------------------+-------------+
+Gas liquido
 
-|Gas liquido | 5 |
+5
 
-\+--------------------------------------------------------+-------------+
+Gas a basso potere calorifico originati da forni a coke
 
-|Gas a basso potere calorifico originati da forni a coke | 400 |
+400
 
-\+--------------------------------------------------------+-------------+
+Gas a basso potere calorifico originati da altiforni
 
-|Gas a basso potere calorifico originati da altiforni | 200 |
-
-\+--------------------------------------------------------+-------------+
+200
 
 Per gli impianti di combustione anteriori al 2002 alimentati con gas a basso potere calorifico originati dalla gassificazione dei residui delle raffinerie si applica un limite pari a 800 mg/Nm³.
 
@@ -318,31 +338,37 @@ A.
 
 1. Valori limite di emissione di NOx espressi in mg/Nm³ (tenore di O2 di riferimento: 6% per i combustibili solidi, 3% per i combustibili liquidi e gassosi) che devono essere applicati agli impianti anteriori al 2013 alimentati con combustibili solidi o liquidi, ad eccezione delle turbine a gas, dei motori a gas e dei motori diesel.
 
-=====================================================================
+Potenza termica nominale totale (MWth)
 
-| Potenza | | | |
+Carbone e lignite e altri combustibili solidi
 
-| termica |Carbone e lignite | | |
+Biomassa e torba
 
-| nominale | e altri | | |
+Combustibili liquidi
 
-| totale | combustibili | Biomassa e | |
+50-100
 
-| (MWth) | solidi | torba | Combustibili liquidi |
+300 (4)
 
-\+============+==================+============+======================+
+300 (4)
 
-|50-100 |300 (4) |300 (4) |450 |
+450
 
-\+------------+------------------+------------+----------------------+
+100-300
 
-|100-300 |200 (4) |250 (4) |200 (2)(3)(4) |
+200 (4)
 
-\+------------+------------------+------------+----------------------+
+250 (4)
 
-|> 300 |200 (4)(5) |200 (4)(5) |150 (1)(2)(3)(4)(5) |
+200 (2)(3)(4)
 
-\+------------+------------------+------------+----------------------+
+\> 300
+
+200 (4)(5)
+
+200 (4)(5)
+
+150 (1)(2)(3)(4)(5)
 
 (1) L'autorizzazione puo' prevedere un valore limite di emissione di NOx pari a 400 mg/Nm³ per impianti anteriori al 2002 con una potenza termica nominale totale superiore a 500 MW, alimentati a combustibile liquido, che, negli anni successivi al rilascio, non saranno in funzione per piu' di 1.500 ore operative annue calcolate come media mobile su ciascun periodo di cinque anni e, comunque, per piu' di 3.000 ore operative all'anno. Il gestore e' tenuto a presentare, entro il 31 maggio di ogni anno, all'autorita' competente e, comunque, al Ministero dell'ambiente e della tutela del territorio e del mare un documento in cui sono registrate le ore operative annue degli impianti soggetti alla deroga.
 
@@ -362,71 +388,47 @@ A-bis
 
 1. Valori limite di emissione di NOx e di CO espressi in mg/Nm³ (tenore di O2 di riferimento: 15% per le turbine e motori a gas e 3% negli altri casi) che devono essere applicati per gli impianti di combustione alimentati a combustibile gassoso anteriori al 2013:
 
-===========================================================
+Tipo impianto
 
-| Tipo impianto | NOx | CO |
+NOx
 
-\+=============================+===================+=======+
+CO
 
-|alimentato con gas naturale,\*| | |
+alimentato con gas naturale,\* ad eccezione delle turbine a gas e dei motori a gas
 
-|ad eccezione delle turbine a | | |
+100
 
-|gas e dei motori a gas |100 |100 |
+100
 
-\+-----------------------------+-------------------+-------+
+alimentato con gas di altoforno, gas da forno a coke o gas a basso potere calorifico originati dalla gassificazione dei residui delle raffinerie, ad eccezione delle turbine a gas e dei motori a gas
 
-|alimentato con gas di | | |
+200 (300 per impianti anteriori al 2002 di potenza termica totale non superiore ai 500 MW)
 
-|altoforno, gas da forno a | | |
+\-
 
-|coke o gas a basso potere |200 (300 per | |
+alimentato con gas diversi da quelli specificamente previsti dalla presente tabella, ad eccezione delle turbine a gas e dei motori a gas
 
-|calorifico originati dalla |impianti anteriori | |
+200 (300 per impianti anteriori al 2002 di potenza termica totale non superiore ai 500 MW)
 
-|gassificazione dei residui |al 2002 di potenza | |
+\-
 
-|delle raffinerie, ad |termica totale non | |
+Turbine a gas (comprese le CCGT) alimentate a gas naturale\*
 
-|eccezione delle turbine a gas|superiore ai 500 | |
+50
 
-|e dei motori a gas |MW) |- |
+100
 
-\+-----------------------------+-------------------+-------+
+Turbine a gas (comprese le CCGT) alimentate con gas diversi dal gas naturale\*
 
-|alimentato con gas diversi da|200 (300 per | |
+120
 
-|quelli specificamente |impianti anteriori | |
+\-
 
-|previsti dalla presente |al 2002 di potenza | |
+Motori a gas
 
-|tabella, ad eccezione delle |termica totale non | |
+100
 
-|turbine a gas e dei motori a |superiore ai 500 | |
-
-|gas |MW) |- |
-
-\+-----------------------------+-------------------+-------+
-
-|Turbine a gas (comprese le | | |
-
-|CCGT) alimentate a gas | | |
-
-|naturale\* |50 |100 |
-
-\+-----------------------------+-------------------+-------+
-
-|Turbine a gas (comprese le | | |
-
-|CCGT) alimentate con gas | | |
-
-|diversi dal gas naturale\* |120 |- |
-
-\+-----------------------------+-------------------+-------+
-
-|Motori a gas |100 |100 |
-
-\+-----------------------------+-------------------+-------+
+100
 
 \* Il gas naturale e' il metano presente in natura con non piu' del 20% in volume di inerti ed altri costituenti.
 
@@ -450,49 +452,37 @@ B.
 
 1. Valori limite di emissione NOx espressi in mg/Nm³ (tenore di O2 di riferimento: 6% per i combustibili solidi, 3% per i combustibili liquidi e gassosi) che devono essere applicati agli impianti nuovi che utilizzano combustibili solidi o liquidi, ad eccezione delle turbine, dei motori a gas e dei motori diesel.
 
-=====================================================================
+Potenza termica nominale totale (MWth)
 
-| Potenza | | | |
+Carbone e lignite e altri combustibili solidi
 
-| termica |Carbone e lignite e | | |
+Biomassa e torba
 
-| nominale | altri combustibili | Biomassa e | Combustibili |
+Combustibili liquidi
 
-|totale (MWth)| solidi | torba | liquidi |
+50-100
 
-\+=============+====================+============+===================+
+150
 
-| | |180 per | |
+180 per biomasse solide e torba 200 per biomasse liquide
 
-| | |biomasse | |
+150
 
-| | |solide e | |
+100-300
 
-| | |torba 200 | |
+100
 
-| | |per biomasse| |
+180 per biomasse solide e torba 200 per biomasse liquide
 
-|50-100 |150 |liquide |150 |
+100
 
-\+-------------+--------------------+------------+-------------------+
+\> 300
 
-| | |180 per | |
+100
 
-| | |biomasse | |
+150
 
-| | |solide e | |
-
-| | |torba 200 | |
-
-| | |per biomasse| |
-
-|100-300 |100 |liquide |100 |
-
-\+-------------+--------------------+------------+-------------------+
-
-|> 300 |100 |150 |100 |
-
-\+-------------+--------------------+------------+-------------------+
+100
 
 2. Le turbine a gas (comprese le CCGT) che utilizzano distillati leggeri e medi come combustibili liquidi sono soggette ad un valore limite di emissione di NOx pari a 50 mg/Nm³ e di CO pari a 100 mg/Nm³.
 
@@ -502,33 +492,35 @@ B-bis
 
 1.Valori limite di emissione di NOx e CO espressi in mg/Nm³ per impianti di combustione nuovi alimentati a combustibile gassoso (tenore di O2 di riferimento: 15% per le turbine e motori a gas e 3% negli altri casi).
 
-===========================================
+Tipo impianto
 
-| Tipo impianto | NOx | CO |
+NOx
 
-\+=========================+=======+=======+
+CO
 
-|diverso dalle turbine a | | |
+diverso dalle turbine a gas e dei motori a gas
 
-|gas e dei motori a gas |100 |100 |
+100
 
-\+-------------------------+-------+-------+
+100
 
-|Turbine a gas (comprese | | |
+Turbine a gas (comprese le CCGT)
 
-|le CCGT) |30 \* |100 |
+30 \*
 
-\+-------------------------+-------+-------+
+100
 
-|CCGT usate per | | |
+Turbine a gas per trasmissione meccanica (comprese le CCGT)
 
-|trasmissioni meccaniche |50 \* |100 |
+50 \*
 
-\+-------------------------+-------+-------+
+100
 
-|Motori a gas |75 |100 |
+Motori a gas
 
-\+-------------------------+-------+-------+
+75
+
+100
 
 \* Se il grado di efficienza µ , determinato alle condizioni ISO di carico base, supera il 35%, il valore limite di emissione di NOx e' pari a 30 x µ/35%, o in caso di CCGT utilizzate per trasmissioni meccaniche e' pari a 50 x µ/35%.
 
@@ -542,29 +534,37 @@ A.
 
 1. Valori limite di emissione di polveri espressi in mg/Nm³ (tenore di O2 di riferimento: 6% per i combustibili solidi, 3% per i combustibili liquidi) che devono essere applicati agli impianti anteriori al 2013 che utilizzano combustibili solidi o liquidi, ad eccezione delle turbine a gas, dei motori a gas e dei motori diesel.
 
-=====================================================================
+Potenza termica nominale totale (MWth)
 
-| Potenza | | | |
+Carbone e lignite ed altri combustibili solidi
 
-| termica |Carbone e lignite ed| | |
+Biomassa e torba
 
-| nominale | altri combustibili | Biomassa e | Combustibili |
+Combustibili liquidi
 
-|totale (MWth)| solidi | torba | liquidi |
+50-100
 
-\+=============+====================+============+===================+
+30
 
-|50-100 |30 |30 |30 |
+30
 
-\+-------------+--------------------+------------+-------------------+
+30
 
-|100-300 |25 |20 |25 |
+100-300
 
-\+-------------+--------------------+------------+-------------------+
+25
 
-|> 300 |20 |20 |20 |
+20
 
-\+-------------+--------------------+------------+-------------------+
+25
+
+\> 300
+
+20
+
+20
+
+20
 
 2. In deroga al paragrafo 1, l'autorizzazione puo' prevedere un valore limite di emissione di polveri pari a 50 mg/Nm³ per gli impianti di combustione anteriori al 2002 con una potenza termica nominale totale non superiore a 500 MW che utilizzano residui di distillazione e di conversione della raffinazione del petrolio greggio ai fini del processo di raffinazione.
 
@@ -572,63 +572,37 @@ B.
 
 1. Valori limite di emissione di polveri, espressi in mg/Nm³ (tenore di O2 di riferimento: 6% per i combustibili solidi, 3% per i combustibili liquidi) che devono essere applicati agli impianti nuovi che utilizzano combustibili solidi o liquidi, ad eccezione delle turbine a gas, dei motori a gas e dei motori diesel.
 
-===============================================================
+Potenza termica nominale totale (MWth)
 
-| Potenza termica | | |
+Biomassa e torba
 
-| nominale totale | |altri combustibili solidi|
+altri combustibili solidi o liquidi
 
-| (MWth) |Biomassa e torba | o liquidi |
+50-300
 
-\+=================+=================+=========================+
+18 per biomasse solide e torba 10 per biomasse liquide
 
-| |18 per biomasse | |
+20
 
-| |solide e torba 10| |
+\> 300
 
-| |per biomasse | |
+18 per biomasse solide e torba 10 per biomasse liquide
 
-|50-300 |liquide |20 |
-
-\+-----------------+-----------------+-------------------------+
-
-| |18 per biomasse | |
-
-| |solide e torba 10| |
-
-| |per biomasse | |
-
-|> 300 |liquide |10 |
-
-\+-----------------+-----------------+-------------------------+
+10
 
 2. Valori limite di emissione di polveri, espressi in mg/Nm³ (tenore di O2 di riferimento 3%) che devono essere applicati a tutti gli impianti che utilizzano combustibili gassosi ad eccezione delle turbine a gas e dei motori a gas.
 
-\+-----------------------------+-------+
+Gas diversi da quelli indicati nella presente tabella
 
-|Gas diversi da quelli | |
+5
 
-|indicati nella presente | |
+Gas di altiforni
 
-|tabella |5 |
+10
 
-\+-----------------------------+-------+
+Gas prodotti dall'industria siderurgica che possono essere usati in stabilimenti diversi da quello di produzione
 
-|Gas di altiforni |10 |
-
-\+-----------------------------+-------+
-
-|Gas prodotti dall'industria | |
-
-|siderurgica che possono | |
-
-|essere usati in stabilimenti | |
-
-|diversi da quello di | |
-
-|produzione |30 |
-
-\+-----------------------------+-------+
+30
 
 Sezione 6
 
@@ -644,7 +618,7 @@ Sezione 7
 
 Valori limite di emissione di alcuni inquinanti espressi in mg/Nm3
 
-(tenore di 02 di riferimento: 6% per i combustibili solidi 3% per i combustibili liquidi) ....
+(tenore di 02 di riferimento: 6% per i combustibili solidi 3% per i combustibili liquidi).
 
 Parte di provvedimento in formato grafico
 

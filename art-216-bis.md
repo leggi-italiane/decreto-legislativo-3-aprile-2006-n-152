@@ -2,7 +2,7 @@
 
 1. Fatti salvi gli obblighi riguardanti la gestione dei rifiuti pericolosi, gli oli usati sono gestiti in base alla classificazione attribuita ad essi ai sensi e per gli effetti dell´articolo 184, nel rispetto delle disposizioni della parte IV del presente decreto e, in particolare, secondo l´ordine di priorita' di cui all'articolo 179, comma 1.
 
-2. Fermo quanto previsto dall'articolo 187, il deposito temporaneo, la raccolta e il trasporto degli oli usati sono realizzati in modo da tenere costantemente separate, per quanto tecnicamente possibile, tipologie di oli usati da destinare, secondo l´ordine di priorita' di cui all'articolo 179, comma 1, a processi di trattamento diversi fra loro. E' fatto comunque divieto di miscellare gli oli minerali usati con altri tipi di rifiuti o di sostanze.
+2. In deroga a quanto previsto dall'articolo 187, comma 1, fatti salvi i requisiti di cui al medesimo articolo 187, comma 2, lettere a), b) e c), il deposito temporaneo e le fasi successive della gestione degli oli usati sono realizzati, anche miscelando gli stessi, in modo da tenere costantemente separati, per quanto tecnicamente possibile, gli oli usati da destinare, secondo l'ordine di priorita' di cui all'articolo 179, comma 1, a processi di trattamento diversi fra loro. E' fatto comunque divieto di miscelare gli oli usati con altri tipi di rifiuti o di sostanze
 
 3. Gli oli usati devono essere gestiti:
 
