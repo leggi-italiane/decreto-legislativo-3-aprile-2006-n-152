@@ -4,7 +4,7 @@ Categorie di impianti relativi alle attivita' industriali di cui all'allegato 8,
 
 1) Raffinerie di petrolio greggio (escluse le imprese che producono soltanto lubrificanti dal petrolio greggio), nonche' impianti di gassificazione e di liquefazione di almeno 500 tonnellate (Mg) al giorno di carbone o di scisti bituminosi;
 
-2) Centrali termiche ed altri impianti di combustione con potenza termica di almeno 300 MW;
+2) Centrali termiche ed altri impianti di combustione con potenza termica di almeno 300 MW nonche' quelli facenti parte della rete nazionale dei gasdotti con potenza termica di almeno 50 MW;
 
 3) Acciaierie integrate di prima fusione della ghisa e dell'acciaio;
 
