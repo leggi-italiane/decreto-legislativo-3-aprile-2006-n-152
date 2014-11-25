@@ -62,9 +62,11 @@ r) viscosita': la proprieta' dei fluidi di opporsi al moto relativo delle loro p
 
 Camino e collettore dovranno essere dimensionati secondo la regola dell'arte.
 
-2.7. Oli impianti installati o che hanno subito una modifica relativa ai camini successivamente all'entrata in vigore della parte quinta del presente decreto devono essere dotati di camini realizzati con prodotti su cui sia stata apposta la marcatura "CE". In particolare, tali camini devono:
+2.7. Oli impianti installati o che hanno subito una modifica relativa ai camini successivamente all'entrata in vigore della parte quinta del presente decreto devono essere dotati di camini realizzati con prodotti idonei all'uso in conformita' ai seguenti requisiti: .
 
-\- essere realizzati con materiali incombustibili;
+. .
+
+\- essere realizzati con materiali aventi caratteristiche di incombustibilita', in conformita' alle disposizioni nazionali di recepimento del sistema di classificazione europea di reazione al fuoco dei prodotti da costruzione;
 
 \- avere andamento verticale e il piu' breve e diretto possibile tra l'apparecchio e la quota di sbocco;
 
