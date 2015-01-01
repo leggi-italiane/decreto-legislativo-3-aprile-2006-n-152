@@ -188,7 +188,7 @@
 - [TITOLO II SERVIZIO IDRICO INTEGRATO](altro/chp_XXVI.md)
 - [Art. 147. · (organizzazione territoriale del servizio idrico integrato)](art-147.md)
 - [Art. 149. · (piano d'ambito)](art-149.md)
-- [Art. 149-bis. · (Affidamento del servizio).](art-149-bis.md)
+- [Art. 149-bis. · (Affidamento del servizio)](art-149-bis.md)
 - [Art. 151.](art-151.md)
 - [Art. 152. · (poteri di controllo e sostitutivi)](art-152.md)
 - [Art. 153. · (dotazioni dei soggetti gestori del servizio idrico integrato)](art-153.md)
