@@ -4,9 +4,7 @@
 
 Entro il 31 dicembre 2008 almeno il 60 % in peso dei rifiuti di imballaggio sara' recuperato o sara' incenerito in impianti di incenerimento rifiuti con recupero di energia;
 
-entro il 31 dicembre 2008 sara' riciclato almeno il 55 % e fino all'80 % in peso dei rifiuti di imballaggio
-
-materiali contenuti nei rifiuti di' imballaggio:
+entro il 31 dicembre 2008 sara' riciclato almeno il 55 % e fino all'80 % in peso dei rifiuti di imballaggio ; entro il 31 dicembre 2008 saranno raggiunti i seguenti obiettivi minimi di riciclaggio per i materiali contenuti nei rifiuti di' imballaggio:
 
 60 % in peso per il vetro;
 
@@ -134,4 +132,4 @@ Macinini meccanici (integrati in recipienti non ricaricabili, riempiti con un pr
 
 Articoli non considerati imballaggio.
 
-Etichette di identificazione a radiofrequenza (RIFID) .
+Etichette di identificazione a radiofrequenza (RIFID).
