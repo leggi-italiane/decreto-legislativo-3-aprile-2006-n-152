@@ -4,7 +4,7 @@
 
 2. Possono aderire al sistema di controllo della tracciabilita' dei rifiuti (SISTRI) di cui all'articolo 188-bis, comma 2, lettera a), su base volontaria i produttori, i gestori e gli intermediari e i commercianti dei rifiuti diversi da quelli di cui al comma 1.
 
-3. Con uno o piu' decreti del Ministro dell'ambiente e della tutela del territorio e del mare, sentiti il Ministro dello sviluppo economico e il Ministro delle infrastrutture e dei trasporti, possono essere specificate le categorie di soggetti di cui al comma 1 e sono individuate, nell'ambito degli enti o imprese che effettuano il trattamento dei rifiuti, ulteriori categorie di soggetti a cui e' necessario estendere il sistema di tracciabilita' dei rifiuti di cui all'articolo 188-bis.
+3.Oltre a quanto previsto dal decreto del Ministro dell'ambiente e della tutela del territorio e del mare 24 aprile 2014, pubblicato nella Gazzetta Ufficiale n. 99 del 30 aprile 2014, con uno o piu' decreti del Ministro dell'ambiente e della tutela del territorio e del mare, sentiti il Ministro dello sviluppo economico e il Ministro delle infrastrutture e dei trasporti, possono essere specificate le categorie di soggetti di cui al comma 1 e sono individuate, nell'ambito degli enti o imprese che effettuano il trattamento dei rifiuti, ulteriori categorie di soggetti a cui e' necessario estendere il sistema di tracciabilita' dei rifiuti di cui all'articolo 188-bis.
 
 4. Sono tenuti ad aderire al sistema di controllo della tracciabilita' dei rifiuti (SISTRI) di cui all´articolo 188-bis, comma 2, lett. a), i comuni e le imprese di trasporto dei rifiuti urbani del territorio della regione Campania.
 

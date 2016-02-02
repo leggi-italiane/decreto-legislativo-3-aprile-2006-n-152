@@ -1,4 +1,6 @@
-## Art. 298-bis. · (Disposizioni particolari per installazioni e stabilimenti che producono biossido di titanio).
+## Art. 298-bis. · Disposizioni particolari per installazioni e stabilimenti che producono biossido di titanio
+
+e solfati di calcio
 
 1. Sono vietati, con riferimento alle sostanze relative ai processi di produzione di biossido di titanio, l'immersione, l'iniezione e lo scarico in qualsiasi corpo d'acqua e nel mare dei seguenti rifiuti:
 
@@ -27,3 +29,7 @@ c) i risultati delle analisi;
 d) le modifiche apportate alla frequenza di campionamento e di analisi ed al luogo di campionamento.
 
 6. I gestori delle installazioni e degli stabilimenti che producono biossido di titanio trasmettono alle regioni e alla province autonome, entro il 31 marzo di ogni anno, una relazione contenente i dati necessari per il rapporto di cui al comma 5 con riferimento alle emissioni, agli stoccaggi e alle lavorazioni di cui al comma 3, indicando anche la tipologia e sui quantitativi di rifiuti prodotti e/o scaricati o stoccati nell'anno civile precedente.
+
+6-bis. Fatto salvo quanto disposto dal decreto del Ministro dell'ambiente 5 febbraio 1998, pubblicato nel supplemento ordinario n. 72 alla Gazzetta Ufficiale n. 88 del 16 aprile 1998, l'autorita' competente, in sede di valutazione di compatibilita' ambientale, puo' non applicare i valori di concentrazione soglia di contaminazione, indicati nella tabella 1 dell'allegato 5 al titolo V della parte quarta del presente decreto, agli analiti presenti nei solfati di calcio, ottenuti da neutralizzazione di correnti acide liquide o gassose generati da lavorazioni industriali, utilizzati nell'attivita' di recupero ambientale, qualora sia dimostrata, secondo le metodiche previste dal citato decreto ministeriale, l'assenza di cedibilita' dei suddetti analiti.
+
+6-ter. Fatto salvo l'obbligo di sottoporre i solfati di calcio destinati all'attivita' di recupero ambientale a test di cessione secondo le metodiche e i limiti di cui all'allegato 3 del decreto del Ministro dell'ambiente 5 febbraio 1998, pubblicato nel supplemento ordinario n. 72 alla Gazzetta Ufficiale n. 88 del 16 aprile 1998, l'autorita' competente, nell'autorizzare l'utilizzo dei solfati di calcio, ottenuti da neutralizzazione di correnti acide liquide o gassose generati da lavorazioni industriali, nell'attivita' di recupero ambientale, puo' derogare, sulla base delle caratteristiche del sito, alle concentrazioni limite di cloruri di cui al citato allegato 3, qualora tale deroga non costituisca un pericolo per la salute dell'uomo e non rechi pregiudizio all'ambiente
