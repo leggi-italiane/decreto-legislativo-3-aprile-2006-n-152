@@ -40,7 +40,7 @@ Il sistema di recupero deve prevedere il trasferimento dei vapori di benzina in 
 
 2-ter. Certificazione dell'efficienza dei sistemi di recupero dei vapori di fase II.
 
-L'efficienza dei sistemi di recupero che prevedono il trasferimento dei vapori di benzina in un impianto di deposito presso l'impianto di distribuzione e' determinata in base a quanto disposto dalla norma EN 16321-1 e, fino a relativa pubblicazione, dal progetto di norma prEN 16321-1.
+L'efficienza dei sistemi di recupero che prevedono il trasferimento dei vapori di benzina in un impianto di deposito presso l'impianto di distribuzione e' determinata in base a quanto disposto dalla norma EN 16321-1 ....
 
 2-quater. Certificazione dell'efficienza dei sistemi di recupero dei vapori ammessi presso gli impianti di cui all'articolo 277, comma 6.
 
@@ -106,7 +106,7 @@ All'ingresso della linea di ritorno dei vapori di ogni serbatoio deve essere ino
 
 4. Controlli periodici dei dispositivi di recupero dei vapori.
 
-4.1. I controlli circa il rispetto dei requisiti di efficienza previsti dai paragrafi 2 o 2-bis devono essere eseguiti con periodicita' almeno annuale dal gestore. I risultati devono essere riportati sul registro di impianto di cui al punto 5.4. Ai fini del controllo, in caso di sistemi di recupero che prevedono il trasferimento dei vapori di benzina in un impianto di deposito presso l'impianto di distribuzione, si verifica che il rapporto V/L rispetti, in condizioni di simulazione di flusso di benzina, l'intervallo previsto dai paragrafi 2 e 2-bis. Si applica il metodo EN16321-2 e, fino alla relativa pubblicazione, il metodo prEN16321-2.
+4.1. I controlli circa il rispetto dei requisiti di efficienza previsti dai paragrafi 2 o 2-bis devono essere eseguiti con periodicita' almeno annuale dal gestore. I risultati devono essere riportati sul registro di impianto di cui al punto 5.4. Ai fini del controllo, in caso di sistemi di recupero che prevedono il trasferimento dei vapori di benzina in un impianto di deposito presso l'impianto di distribuzione, si verifica che il rapporto V/L rispetti, in condizioni di simulazione di flusso di benzina, l'intervallo previsto dai paragrafi 2 e 2-bis. Si applica il metodo EN16321-2 ....
 
 4.2. Negli impianti di distribuzione di benzina deve essere installato un gruppo di controllo del funzionamento che segnali visivamente le anomalie del sistema di recupero dei vapori di benzina. In presenza di tali anomalie il gestore e' tenuto ad assumere gli opportuni provvedimenti. La presente disposizione non si applica in caso di installazione del sistema automatico previsto dal punto 4.3.
 
@@ -120,7 +120,9 @@ All'ingresso della linea di ritorno dei vapori di ogni serbatoio deve essere ino
 
 a) omologazione o riconoscimento dei dispositivi componenti il sistema di recupero vapori, da parte del Ministero dell'interno, nonche', per i sistemi di recupero dei vapori di benzina messi in commercio o in esercizio dopo il 30 giugno 2003, anche gli atti di conformita' previsti dal decreto Presidente della Repubblica 23 marzo 1998, n. 126;
 
-b) approvazione di tipo del distributore provvisto di un sistema di recupero dei vapori omologato, rilasciata dal Ministero dell'interno ai sensi del decreto ministeriale 31 luglio 1934 e nel rispetto delle modalita' di prova previste dalla normativa all'epoca vigente;; b-bis) marcatura CE e relativa dichiarazione di conformita' ai sensi del decreto del Presidente della Repubblica 23 marzo 1998, n. 126, in luogo dell'approvazione di tipo di cui alla lettera b), per i distributori messi in commercio o in esercizio dopo il 30 giugno 2003;
+b) approvazione di tipo del distributore provvisto di un sistema di recupero dei vapori omologato, rilasciata dal Ministero dell'interno ai sensi del decreto ministeriale 31 luglio 1934 e nel rispetto delle modalita' di prova previste dalla normativa all'epoca vigente;;
+
+b-bis) marcatura CE e relativa dichiarazione di conformita' ai sensi del decreto del Presidente della Repubblica 23 marzo 1998, n. 126, in luogo dell'approvazione di tipo di cui alla lettera b), per i distributori messi in commercio o in esercizio dopo il 30 giugno 2003;
 
 c) certificato di collaudo dell'intero impianto effettuato dalla commissione competente ai sensi della vigente normativa.
 
@@ -136,7 +138,7 @@ c) certificazione, rilasciata dal costruttore, attestante la conformita' del sis
 
 d) dichiarazione rilasciata dall'installatore del sistema di recupero dei vapori al titolare dell'impianto di distribuzione, attestante che l'installazione del sistema e' stata effettuata seguendo le istruzioni fornite da l costruttore e che le prove funzionali, con verifica del rapporto V/L prescritto, eseguite all'atto della presa in carico del sistema da parte del titolare, hanno avuto esito positivo; la presente lettera non si applica in caso di sistemi di recupero provvisti degli atti di conformita' previsti dal decreto del Presidente della Repubblica 23 marzo 1998, n. 126, e di distributori provvisti della marcatura CE prevista da tale decreto.
 
-e) copia della notifica, da parte del gestore, circa l'avvenuta installazione del sistema di recupero dei vapori, completa di documentazione comprovante il rispetto della normativa all'epoca vigente..
+e) copia della notifica, da parte del gestore, circa l'avvenuta installazione del sistema di recupero dei vapori, completa di documentazione comprovante il rispetto della normativa all'epoca vigente.
 
 5.4. Tutti gli impianti di distribuzione di benzina devono essere dotati di un registro di impianto che deve essere custodito dal gestore. Nel registro devono essere riportati tutti gli interventi di manutenzione ordinaria e straordinaria effettuati sull'impianto, i risultati degli autocontrolli previsti dal paragrafo 4 ed i provvedimenti assunti ai sensi dei paragrafi 4.2 e 4.3.
 
