@@ -66,6 +66,36 @@ c) alle disposizioni di cui all'articolo 275, comma 12 e 13, ove applicabili.
 
 4.3-bis Nel determinare la concentrazione di massa dell'inquinante nell'effluente gassoso non sono presi in considerazione i volumi di gas che possono essere aggiunti, ove tecnicamente giustificato, per scopi di raffreddamento o di diluizione.
 
+5. Comunicazioni alla Commissione europea.
+
+5.1 La comunicazione alla Commissione europea prevista dall'art. 29-terdecies, comma 1, e dai relativi decreti di attuazione prevede le seguenti informazioni inerenti agli stabilimenti disciplinati dall'art. 275:
+
+lista degli stabilimenti per i quali sono state applicate le prescrizioni alternative di cui all'allegato III, parte IV, alla parte quinta del decreto legislativo n. 152/2006 (emissioni totali equivalenti a quelle conseguibili applicando i valori limite di emissione convogliata e i valori limite di emissione diffusa, definite emissioni bersaglio), corredata delle seguenti informazioni:
+
+nome del gestore,
+
+indirizzo dello stabilimento,
+
+attivita' svolta (secondo l'allegato III, parte II, alla parte quinta del decreto legislativo n. 152/2006),
+
+autorizzazione che ha applicato l'emissione bersaglio e autorita' che ha rilasciato l'autorizzazione,
+
+descrizione del processo di conseguimento delle emissioni bersaglio che e' stato autorizzato e dei risultati ottenuti, negli anni di riferimento, in termini di ottenimento di una riduzione delle emissioni equivalente a quella conseguibile applicando i valori limite di emissione convogliata e i valori limite di emissione diffusa.
+
+lista degli stabilimenti per i quali sono state concesse le deroghe previste dall'art. 275, comma 12 e comma 13, corredata delle seguenti informazioni:
+
+nome del gestore,
+
+indirizzo dello stabilimento,
+
+attivita' svolta (secondo l'allegato III, parte II, alla parte quinta del decreto legislativo n. 152/2006),
+
+tipo di deroga concessa (comma 12 o comma 13),
+
+autorizzazione che ha concesso la deroga e autorita' che ha rilasciato l'autorizzazione,
+
+motivazioni della concessione della deroga.
+
 Parte II
 
 Attivita' e soglie di consumo di solvente
