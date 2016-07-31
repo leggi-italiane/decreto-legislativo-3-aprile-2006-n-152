@@ -188,597 +188,837 @@ Le regioni e le province autonome possono utilizzare, limitatamente alle sostanz
 
 Tab. 1/A - Standard di qualita' ambientale nella colonna d'acqua e nel biota per le sostanze dell'elenco di priorita'.
 
-\+====+==========+========+=======+======+======+======+======+=====+ |(1) | (2) | (3) | (4) | (5) | (6) | (7) | (8) | (9) | +====+==========+========+=======+======+======+======+======+=====+ | | | | | | | | | | | | | | | | | | |I- | | | | | | | | | |den- | | | | | | |SQA- | | |ti | | | | | | |CMA |SQA- | |fi- | | | | |SQA-MA |SQA-MA|(4) |CMA | |ca- | | | | |(2) |(2) |Acque |(4) | |zio- | | | | |Acque |Altre |su- |Altre | |ne- | | |Denomi- | |super- |acque |perfi-|acque | |so- | | |nazione | |ficiali|di |ciali |di |SQA |stan-| | |della so- |Numero |interne|super-|inter-|super-|Biota |za | | N. |stanza |CAS(1) |(3) |ficie |ne(3) |ficie |(12) |(15) |+----+----------+--------+-------+------+------+------+------+-----+
+N.
 
-| | |15972- | | | | | | |
+Denomi- nazione della so- stanza
 
-|(1) |Alacloro |60-8 |0,3 |0,3 |0,7 |0,7 | |P |
+Numero CAS(1)
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+SQA-MA (2) Acque super- ficiali interne (3)
 
-|(2) |Antracene |120-12-7|0,1 |0,1 |0,1 |0,1 | |PP |
+SQA-MA (2) Altre acque di super- ficie
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+SQA- CMA (4) Acque su- perfi- ciali inter- ne(3)
 
-| | |1912- | | | | | | |
+SQA- CMA (4) Altre acque di super- ficie
 
-|(3) |Atrazina |24-9 |0,6 |0,6 |2,0 |2,0 | |P |
+SQA Biota (12)
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+I- den- ti fi- ca- zio- ne- so- stan- za (15)
 
-|(4) |Benzene |71-43-2 |10 |8 |50 |50 | |P |
+Alacloro
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+15972- 60-8
 
-| |Difenil- | | | | | | | |
+0,3
 
-| |eteri | | | | | | | |
+0,3
 
-| |bromu- |32534- | | | | | | |
+0,7
 
-|(5) |rati (5) |81-9 | | |0,14 |0,014 |0,0085|PP |
+0,7
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+P
 
-| | | |≤ 0,08 | |≤ 0,45|≤ 0,45| | |
+Antracene
 
-| | | |(clas- | |(clas-|(clas-| | |
+120-12-7
 
-| | | |se 1) | |se 1) |se 1) | | |
+0,1
 
-| | | |0,08 | |0,45 |0,45 | | |
+0,1
 
-| | | |(clas- | |(clas-|(clas-| | |
+0,1
 
-| |Cadmio e | |se 2) | |se 2) |se 2) | | |
+0,1
 
-| |composti | |0,09 | |0,6 |0,6 | | |
+PP
 
-| |(in fun- | |(clas- | |(clas-|(clas-| | |
+Atrazina
 
-| |zione | |se 3) | |se 3) |se 3) | | |
+1912- 24-9
 
-| |delle | |0,15 | |0,9 |0,9 | | |
+0,6
 
-| |classi | |(clas- | |(clas-|(clas-| | |
+0,6
 
-| |di du- | |se 4) | |se 4) |se 4) | | |
+2,0
 
-| |rezza | |0,25 | |1,5 |1,5 | | |
+2,0
 
-| |dell'a- |7440- |(clas- | |(clas-|(clas-| | |
+P
 
-|(6) |cqua)(6) |43-9 |se 5) |0,2 |se 5) |se 5) | |PP |
+Benzene
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+71-43-2
 
-| | | | | |non |non | | |
+10
 
-| |Tetra- | | | |ap- |ap- | | |
+8
 
-| |cloruro | | | |pli- |pli- | | |
+50
 
-| (6 |di car- | | | |ca- |ca- | | |
+50
 
-|bis)|bonio (7) |56-23-5 |12 |12 |bile |bile | |E |
+P
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+Difenil- eteri bromu- rati (5)
 
-| |Cloro- | | | | | | | |
+32534- 81-9
 
-| |alcani |85535- | | | | | | |
+0,14
 
-|(7) |C10-13 (8)|84-8 |0,4 |0,4 |1,4 |1,4 | |PP |
+0,014
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+0,0085
 
-| |Clorfen- | | | | | | | |
+PP
 
-|(8) |vinfos |470-90-6|0,1 |0,1 |0,3 |0,3 | |P |
+Cadmio e composti (in fun- zione delle classi di du- rezza dell'a- cqua)(6)
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+7440- 43-9
 
-| |Clor- | | | | | | | |
+≤ 0,08 (clas- se 1) 0,08 (clas- se 2) 0,09 (clas- se 3) 0,15 (clas- se 4) 0,25 (clas- se 5)
 
-| |pirifos | | | | | | | |
+0,2
 
-| |(Clor- | | | | | | | |
+≤ 0,45 (clas- se 1) 0,45 (clas- se 2) 0,6 (clas- se 3) 0,9 (clas- se 4) 1,5 (clas- se 5)
 
-| |pirifos |2921- | | | | | | |
+≤ 0,45 (clas- se 1) 0,45 (clas- se 2) 0,6 (clas- se 3) 0,9 (clas- se 4) 1,5 (clas- se 5)
 
-|(9) |etile) |88-2 |0,03 |0,03 |0,1 |0,1 | |P |
+PP
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+(6 bis)
 
-| |Anti- | | | | | | | |
+Tetra- cloruro di car- bonio (7)
 
-| |paras- | | | | | | | |
+56-23-5
 
-| |sitari del| | | | | | | |
+12
 
-| |ciclo- | | | | | | | |
+12
 
-| |diene: | | | | | | | |
+non ap- pli- ca- bile
 
-| |Aldrin(7) | | | |non |non | | |
+non ap- pli- ca- bile
 
-| |Dieldrin |309-00-2| | |ap- |ap- | | |
+E
 
-| |(7) |60-57-1 | | |pli- |pli- | | |
+Cloro- alcani C10-13 (8)
 
-| (9 |Endrin(7) |72-20-8 |Σ = |Σ = |ca- |ca- | | |
+85535- 84-8
 
-|bis)|Isodrin(7)|465-73-6|0,01 |0,005 |bile |bile | |E |
+0,4
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+0,4
 
-| | | | | | | |50 | |
+1,4
 
-| | | | | | | |μg/kg | |
+1,4
 
-| | | | | | | |(pe- | |
+PP
 
-| | | | | | | |sci | |
+Clorfen- vinfos
 
-| | | | | | | |con | |
+470-90-6
 
-| | | | | | | |meno | |
+0,1
 
-| | | | | | | |5% | |
+0,1
 
-| | | | | | | |gras- | |
+0,3
 
-| | | | | | | |si) | |
+0,3
 
-| | | | | | | |100 | |
+P
 
-| | | | | | | |μg/kg | |
+Clor- pirifos (Clor- pirifos etile)
 
-| | | | | | | |p.f. | |
+2921- 88-2
 
-| | | | | | | |(per i| |
+0,03
 
-| | | | | | | |pe- | |
+0,03
 
-| | | | | | | |sci | |
+0,1
 
-| | | | | |non |non |con | |
+0,1
 
-| | | | | |ap- |ap- |piu' | |
+P
 
-| | |non ap- | | |pli- |pli- |del 5%| |
+(9 bis)
 
-| (9 |DDT totale|plica- | | |ca- |ca- |gras- | |
+Anti- paras- sitari del ciclo- diene: Aldrin(7) Dieldrin (7) Endrin(7) Isodrin(7)
 
-|ter)|(7,9) |bile |0,025 |0,025 |bile |bile |si) |E |
+309-00-2 60-57-1 72-20-8 465-73-6
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+Σ = 0,01
 
-| | | | | |non |non | | |
+Σ = 0,005
 
-| | | | | |ap- |ap- | | |
+non ap- pli- ca- bile
 
-| | | | | |pli- |pli- | | |
+non ap- pli- ca- bile
 
-| |para-para-| | | |ca- |ca- | | |
+E
 
-| |DDT(7) |50-29-3 |0,01 |0,01 |bile |bile (| |E |
+(9 ter)
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+DDT totale (7,9)
 
-| | | | | |non |non | | |
+non ap- plica- bile
 
-| | | | | |ap- |ap- | | |
+0,025
 
-| |1,2-Di- | | | |pli- |pli- | | |
+0,025
 
-| |cloro- | | | |ca- |ca- | | |
+non ap- pli- ca- bile
 
-|(10)|etano |107-06-2|10 |10 |bile |bile | |P |
+non ap- pli- ca- bile
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+50 μg/kg (pe- sci con meno 5% gras- si) 100 μg/kg p.f. (per i pe- sci con piu' del 5% gras- si)
 
-| | | | | |non |non | | |
+E
 
-| | | | | |ap- |ap- | | |
+para-para- DDT(7)
 
-| | | | | |pli- |pli- | | |
+50-29-3
 
-| |Dicloro- | | | |ca- |ca- | | |
+0,01
 
-|(11)|metano |75-09-2 |20 |20 |bile |bile | |P |
+0,01
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+non ap- pli- ca- bile
 
-| | | | | |non |non | | |
+non ap- pli- ca- bile (
 
-| |Di(2- | | | |ap- |ap- | | |
+E
 
-| |etilesil) | | | |pli- |pli- | | |
+1,2-Di- cloro- etano
 
-| |ftalato | | | |ca- |ca- | | |
+107-06-2
 
-|(12)|(DEHP) |117-81-7|1,3 |1,3 |bile |bile | |PP |
+10
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+10
 
-|(13)|Diuron |330-54-1|0,2 |0,2 |1,8 |1,8 | |P |
+non ap- pli- ca- bile
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+non ap- pli- ca- bile
 
-|(14)|Endosulfan|115-29-7|0,005 |0,0005|0,01 |0,004 | |PP |
+P
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+Dicloro- metano
 
-| |Fluoran- | | | | | | | |
+75-09-2
 
-|(15)|tene |206-44-0|0,0063 |0,0063|0,12 |0,12 |30 |P |
+20
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+20
 
-| |Esacloro- | | | | | | | |
+non ap- pli- ca- bile
 
-|(16)|benzene |118-74-1|0,005 |0,002 |0,05 |0,05 |10 |PP |
+non ap- pli- ca- bile
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+P
 
-| |Esacloro- | | | | | | | |
+Di(2- etilesil) ftalato (DEHP)
 
-|(17)|butadiene |87-68-3 |0,05 |0,02 |0,6 |0,6 |55 |PP |
+117-81-7
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+1,3
 
-| |Esacloro- | | | | | | | |
+1,3
 
-|(18)|cicloesano|608-73-1|0,02 |0,002 |0,04 |0,02 | |PP |
+non ap- pli- ca- bile
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+non ap- pli- ca- bile
 
-| |Isopro- |34123- | | | | | | |
+PP
 
-|(19)|turon |59-6 |0,3 |0,3 |1,0 |1,0 | |P |
+Diuron
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+330-54-1
 
-| |Piombo e |7439- | | | | | | |
+0,2
 
-|(20)|composti |92-1 |1,2(13)|1,3 |14 |14 | |P |
+0,2
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+1,8
 
-| |Mercurio |7439- | | | | | | |
+1,8
 
-|(21)|e composti|97-6 | | |0,07 |0,07 |20 |PP |
+P
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+Endosulfan
 
-|(22)|Naftalene |91-20-3 |2 |2 |130 |130 | |P |
+115-29-7
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+0,005
 
-| |Nichel e |7440- | | | | | | |
+0,0005
 
-|(23)|composti |02-0 |4(13) |8,6 |34 |34 | |P |
+0,01
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+0,004
 
-| |Nonil- | | | | | | | |
+PP
 
-| |fenoli | | | | | | | |
+Fluoran- tene
 
-| |(4-nonil- |84852- | | | | | | |
+206-44-0
 
-|(24)|fenolo) |15-3 |0,3 |0,3 |2,0 |2,0 | |PP |
+0,0063
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+0,0063
 
-| |Ottil- | | | | | | | |
+0,12
 
-| |fenoli ( | | | | | | | |
+0,12
 
-| |(4-(1,1', | | | |non |non | | |
+30
 
-| |3,3'- | | | |ap- |ap- | | |
+P
 
-| |tetrame- | | | |pli- |pli- | | |
+Esacloro- benzene
 
-| |tilbutil)-| | | |ca- |ca- | | |
+118-74-1
 
-|(25)|fenolo) ) |140-66-9|0,1 |0,01 |bile |bile | |P |
+0,005
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+0,002
 
-| | | | | |non |non | | |
+0,05
 
-| | | | | |ap- |ap- | | |
+0,05
 
-| |Penta- | | | |pli- |pli- | | |
+10
 
-| |cloro- | | | |ca- |ca- | | |
+PP
 
-|(26)|benzene |608-93-5|0,007 |0,0007|bile |bile | |PP |
+Esacloro- butadiene
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+87-68-3
 
-| |Penta- | | | | | | | |
+0,05
 
-| |cloro- | | | | | | | |
+0,02
 
-|(27)|fenolo |87-86-5 |0,4 |0,4 |1 |1 | |P |
+0,6
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+0,6
 
-| |Idrocar- | | | | | | | |
+55
 
-| |buri poli-| | |non |non |non | | |
+PP
 
-| |ciclici | |non ap-|ap- |ap- |ap- | | |
+Esacloro- cicloesano
 
-| |aroma- |non ap- |pli- |pli- |pli- |pli- | | |
+608-73-1
 
-| |tici (IPA)|plica- |ca- |ca- |ca- |ca- | | |
+0,02
 
-|(28)|(11) |bile |bile |bile |bile |bile | |PP |
+0,002
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+0,04
 
-| |Benzo(a)- | |1,7 |1,7 | | | | |
+0,02
 
-| |pirene |50-32-8 |10(-4) |10(-4)|0,27 |0,027 |5 |PP |
+PP
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+Isopro- turon
 
-| |Benzo(b)- | | |Cfr. | | |Cfr. | |
+34123- 59-6
 
-| |fluoran- | |Cfr. |nota | | |nota | |
+0,3
 
-| |tene |205-99-2|nota 11|11 |0,017 |0,017 |11 |PP |
+0,3
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+1,0
 
-| |Benzo(k)- | | |Cfr. | | |Cfr. | |
+1,0
 
-| |fluoran- | |Cfr. |nota | | |nota | |
+P
 
-| |tene |207-08-9|nota 11|11 |0,017 |0,017 |11 |PP |
+Piombo e composti
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+7439- 92-1
 
-| |Benzo | | |Cfr. | | |Cfr. | |
+1,2(13)
 
-| |(g,h,i)- | |Cfr. |nota |8,2 |8,2 |nota | |
+1,3
 
-| |perilene |191-24-2|nota 11|11 |10(-3)|10(-4)|11 |PP |
+14
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+14
 
-| | | | | |non |non | | |
+P
 
-| | | | | |ap- |ap- | | |
+Mercurio e composti
 
-| |Indeno | | |Cfr. |pli- |pli- |Cfr. | |
+7439- 97-6
 
-| |(1,2,3-cd)| |Cfr. |nota |ca- |ca- |nota | |
+0,07
 
-| |pirene |193-39-5|nota 11|11 |bile |bile |11 |PP |
+0,07
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+20
 
-|(29)|Simazina |122-34-9|1 |1 |4 |4 | |P |
+PP
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+Naftalene
 
-| | | | | |non |non | | |
+91-20-3
 
-| | | | | |ap- |ap- | | |
+2
 
-| |Tetra- | | | |pli- |pli- | | |
+2
 
-|(29 |cloro- | | | |ca- |ca- | | |
+130
 
-|bis)|etilene(7)|127-18-4|10 |10 |bile |bile | |E |
+130
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+P
 
-| | | | | |non |non | | |
+Nichel e composti
 
-| | | | | |ap- |ap- | | |
+7440- 02-0
 
-| | | | | |pli- |pli- | | |
+4(13)
 
-|(29 |Tricloro- | | | |ca- |ca- | | |
+8,6
 
-|ter)|etilene(7)|79-01-6 |10 |10 |bile |bile | |E |
+34
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+34
 
-| |Tributil- | | | | | | | |
+P
 
-| |stagno | | | | | | | |
+Nonil- fenoli (4-nonil- fenolo)
 
-| |(composti)| | | | | | | |
+84852- 15-3
 
-| |(tributil-| | | | | | | |
+0,3
 
-| |stagno- |36643- | | | | | | |
+0,3
 
-|(30)|catione) |28-4 |0,0002 |0,0002|0,0015|0,0015| |PP |
+2,0
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+2,0
 
-| | | | | |non |non | | |
+PP
 
-| | | | | |ap- |ap- | | |
+Ottil- fenoli ( (4-(1,1', 3,3'- tetrame- tilbutil)- fenolo) )
 
-| | | | | |pli- |pli- | | |
+140-66-9
 
-| |Tricloro- |12002- | | |ca- |ca- | | |
+0,1
 
-|(31)|benzeni |48-1 |0,4 |0,4 |bile |bile | |P |
+0,01
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+non ap- pli- ca- bile
 
-| | | | | |non |non | | |
+non ap- pli- ca- bile
 
-| | | | | |ap- |ap- | | |
+P
 
-| | | | | |pli- |pli- | | |
+Penta- cloro- benzene
 
-| |Tricloro- | | | |ca- |ca- | | |
+608-93-5
 
-|(32)|metano |67-66-3 |2,5 |2,5 |bile |bile | |P |
+0,007
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+0,0007
 
-| | | | | |non |non | | |
+non ap- pli- ca- bile
 
-| | | | | |ap- |ap- | | |
+non ap- pli- ca- bile
 
-| | | | | |pli- |pli- | | |
+PP
 
-| |Tri- |1582- | | |ca- |ca- | | |
+Penta- cloro- fenolo
 
-|(33)|fluralin |09-8 |0,03 |0,03 |bile |bile | |PP |
+87-86-5
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+0,4
 
-| | | | | |non |non | | |
+0,4
 
-| | | | | |ap- |ap- | | |
+1
 
-| | | | | |pli- |pli- | | |
+1
 
-| | | | | |ca- |ca- | | |
+P
 
-| | | |1,3 |3,2 |bile |bile | | |
+Idrocar- buri poli- ciclici aroma- tici (IPA) (11)
 
-|(34)|Dicofol |115-32-2|10(-3) |10(-5)|(10) |(10) |33 |PP |
+non ap- plica- bile
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+non ap- pli- ca- bile
 
-| |Acido | | | | | | | |
+non ap- pli- ca- bile
 
-| |perfluo- | | | | | | | |
+non ap- pli- ca- bile
 
-| |rottan- | | | | | | | |
+non ap- pli- ca- bile
 
-| |solfo- | | | | | | | |
+PP
 
-| |nico e | | | | | | | |
+Benzo(a)- pirene
 
-| |suoi sali |1763- |6,5 |1,3 | | | | |
+50-32-8
 
-|(35)|(PFOS) |23-1 |10(-4) |10(-4)|36 |7,2 |9,1 |PP |
+1,7 10(-4)
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+1,7 10(-4)
 
-| |Chinos- |124495- | | | | | | |
+0,27
 
-|(36)|sifen |18-7 |0,15 |0,015 |2,7 |0,54 | |PP |
+0,027
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+5
 
-| | |Cfr. la | | | | | | |
+PP
 
-| | |nota | | | | | | |
+Benzo(b)- fluoran- tene
 
-| | |10 a | | | | | | |
+205-99-2
 
-| | |pie' di | | | | | | |
+Cfr. nota 11
 
-| | |pagina | | | | |Somma | |
+Cfr. nota 11
 
-| | |del- | | | | |di | |
+0,017
 
-| | |l'al- | | | | |PCDD+ | |
+0,017
 
-| | |legato | | | | |PCDF+P| |
+Cfr. nota 11
 
-| | |X del- | | | | |CB-DL | |
+PP
 
-| | |la di- | | |non |non |0,0065| |
+Benzo(k)- fluoran- tene
 
-| |Diossine |ret- | | |ap- |ap- |μg.kg | |
+207-08-9
 
-| |e composti|tiva | | |pli- |pli- |(-1) | |
+Cfr. nota 11
 
-| |diossina- |2000/ | | |ca- |ca- |TEQ | |
+Cfr. nota 11
 
-|(37)|simili |60/CE | | |bile |bile |(14) |PP |
+0,017
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+0,017
 
-| | |74070- | | | | | | |
+Cfr. nota 11
 
-|(38)|Aclonifen |46-5 |0,12 |0,012 |0,12 |0,012 | |P |
+PP
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+Benzo (g,h,i)- perilene
 
-| | |42576- | | | | | | |
+191-24-2
 
-|(39)|Bifenox |02-3 |0,012 |0,0012|0,04 |0,004 | |P |
+Cfr. nota 11
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+Cfr. nota 11
 
-| | |28159- | | | | | | |
+8,2 10(-3)
 
-|(40)|Cibutrina |98-0 |0,0025 |0,0025|0,016 |0,016 | |P |
+8,2 10(-4)
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+Cfr. nota 11
 
-| |Ciper- |52315- |8 |8 |6 |6 | | |
+PP
 
-|(41)|metrina |07-8 |10(-5) |10(-6)|10(-4)|10(-5)| |P |
+Indeno (1,2,3-cd) pirene
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+193-39-5
 
-| | | |6 |6 |7 |7 | | |
+Cfr. nota 11
 
-|(42)|Diclorvos |62-73-7 |10(-4) |10(-5)|10(-4)|10(-5)| |P |
+Cfr. nota 11
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+non ap- pli- ca- bile
 
-| | |Cfr. la | | | | | | |
+non ap- pli- ca- bile
 
-| | |nota | | | | | | |
+Cfr. nota 11
 
-| | |12 a | | | | | | |
+PP
 
-| | |pie' di | | | | | | |
+Simazina
 
-| | |pagina | | | | | | |
+122-34-9
 
-| | |del- | | | | | | |
+1
 
-| | |l'al- | | | | | | |
+1
 
-| | |legato | | | | | | |
+4
 
-| | |X della | | | | | | |
+4
 
-| |Esabromo- |diret- | | | | | | |
+P
 
-| |ciclo- |tiva | | | | | | |
+(29 bis)
 
-| |dodecano |2000/ | | | | | | |
+Tetra- cloro- etilene(7)
 
-|(43)|(HBCDD) |60/CE |0,0016 |0,0008|0,5 |0,05 |167 |PP |
+127-18-4
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+10
 
-| |Eptacloro | | | | | | | |
+10
 
-| |ed |76-44-8/| | | | | | |
+non ap- pli- ca- bile
 
-| |eptacloro |1024- |2 |1 |3 |3 |6,7 | |
+non ap- pli- ca- bile
 
-|(44)|epossido |57-3 |10(-7) |10(-8)|10(-4)|10(-5)|10(-3)|PP |
+E
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+(29 ter)
 
-|(45)|Terbutrina|886-50-0|0,065 |0,0065|0,34 |0,034 | |P |
+Tricloro- etilene(7)
 
-\+----+----------+--------+-------+------+------+------+------+-----+
+79-01-6
+
+10
+
+10
+
+non ap- pli- ca- bile
+
+non ap- pli- ca- bile
+
+E
+
+Tributil- stagno (composti) (tributil- stagno- catione)
+
+36643- 28-4
+
+0,0002
+
+0,0002
+
+0,0015
+
+0,0015
+
+PP
+
+Tricloro- benzeni
+
+12002- 48-1
+
+0,4
+
+0,4
+
+non ap- pli- ca- bile
+
+non ap- pli- ca- bile
+
+P
+
+Tricloro- metano
+
+67-66-3
+
+2,5
+
+2,5
+
+non ap- pli- ca- bile
+
+non ap- pli- ca- bile
+
+P
+
+Tri- fluralin
+
+1582- 09-8
+
+0,03
+
+0,03
+
+non ap- pli- ca- bile
+
+non ap- pli- ca- bile
+
+PP
+
+Dicofol
+
+115-32-2
+
+1,3 10(-3)
+
+3,2 10(-5)
+
+non ap- pli- ca- bile (10)
+
+non ap- pli- ca- bile (10)
+
+33
+
+PP
+
+Acido perfluo- rottan- solfo- nico e suoi sali (PFOS)
+
+1763- 23-1
+
+6,5 10(-4)
+
+1,3 10(-4)
+
+36
+
+7,2
+
+9,1
+
+PP
+
+Chinos- sifen
+
+124495- 18-7
+
+0,15
+
+0,015
+
+2,7
+
+0,54
+
+PP
+
+Diossine e composti diossina- simili
+
+Cfr. la nota 10 a pie' di pagina del- l'al- legato X del- la di- ret- tiva 2000/ 60/CE
+
+non ap- pli- ca- bile
+
+non ap- pli- ca- bile
+
+Somma di PCDD+ PCDF+P CB-DL 0,0065 μg.kg (-1) TEQ (14)
+
+PP
+
+Aclonifen
+
+74070- 46-5
+
+0,12
+
+0,012
+
+0,12
+
+0,012
+
+P
+
+Bifenox
+
+42576- 02-3
+
+0,012
+
+0,0012
+
+0,04
+
+0,004
+
+P
+
+Cibutrina
+
+28159- 98-0
+
+0,0025
+
+0,0025
+
+0,016
+
+0,016
+
+P
+
+Ciper- metrina
+
+52315- 07-8
+
+8 10(-5)
+
+8 10(-6)
+
+6 10(-4)
+
+6 10(-5)
+
+P
+
+Diclorvos
+
+62-73-7
+
+6 10(-4)
+
+6 10(-5)
+
+7 10(-4)
+
+7 10(-5)
+
+P
+
+Esabromo- ciclo- dodecano (HBCDD)
+
+Cfr. la nota 12 a pie' di pagina del- l'al- legato X della diret- tiva 2000/ 60/CE
+
+0,0016
+
+0,0008
+
+0,5
+
+0,05
+
+167
+
+PP
+
+Eptacloro ed eptacloro epossido
+
+76-44-8/ 1024- 57-3
+
+2 10(-7)
+
+1 10(-8)
+
+3 10(-4)
+
+3 10(-5)
+
+6,7 10(-3)
+
+PP
+
+Terbutrina
+
+886-50-0
+
+0,065
+
+0,0065
+
+0,34
+
+0,034
+
+P
 
 Unita' di misura: \[μg/l\] per le colonne da (4) a (7); \[μg/kg di peso umido\] per la colonna (8).
 
@@ -820,85 +1060,103 @@ mg CaCO³/l, classe 3: da 50 a \< 100 mg CaCO³/l, classe 4: da 100 \<
 
 Tab. 2/A - Standard di qualita' ambientale nei sedimenti nei corpi idrici marino-costieri e di transizione.
 
-\+===================+===============================+===============+
+NUMERO CAS
 
-| NUMERO CAS | PARAMETRI | SQA-MA(1)(2) |
+PARAMETRI
 
-\+===================+===============================+===============+
+SQA-MA(1)(2)
 
-| |Metalli |mg/kg s.s |
+Metalli
 
-\+-------------------+-------------------------------+---------------+
+mg/kg s.s
 
-|7440-43-9 |Cadmio |0,3 |
+7440-43-9
 
-\+-------------------+-------------------------------+---------------+
+Cadmio
 
-|7439-97-6 |Mercurio |0,3 |
+0,3
 
-\+-------------------+-------------------------------+---------------+
+7439-97-6
 
-|7439-92-1 |Piombo |30 |
+Mercurio
 
-\+-------------------+-------------------------------+---------------+
+0,3
 
-| |Organo metalli |μg/kg |
+7439-92-1
 
-\+-------------------+-------------------------------+---------------+
+Piombo
 
-| |Tributilstagno |5 |
+30
 
-\+-------------------+-------------------------------+---------------+
+Organo metalli
 
-|Policiclici |Aromatici |μg/kg |
+μg/kg
 
-\+-------------------+-------------------------------+---------------+
+Tributilstagno
 
-|120-12-7 |Antracene |24 |
+5
 
-\+-------------------+-------------------------------+---------------+
+Policiclici
 
-|91-20-3 |Naftalene |35 |
+Aromatici
 
-\+-------------------+-------------------------------+---------------+
+μg/kg
 
-| | Pesticidi | |
+120-12-7
 
-\+-------------------+-------------------------------+---------------+
+Antracene
 
-|309-00-2 |Aldrin |0,2 |
+24
 
-\+-------------------+-------------------------------+---------------+
+91-20-3
 
-|319-84-6 |Alfa esaclorocicloesano |0,2 |
+Naftalene
 
-\+-------------------+-------------------------------+---------------+
+35
 
-|319-85-7 |Beta esaclorocicloesano |0,2 |
+Pesticidi
 
-\+-------------------+-------------------------------+---------------+
+309-00-2
 
-| |Gamma esaclorocicloesano | |
+Aldrin
 
-|58-89-9 |lindano |0,2 |
+0,2
 
-\+-------------------+-------------------------------+---------------+
+319-84-6
 
-| |DDT(3) |1 |
+Alfa esaclorocicloesano
 
-\+-------------------+-------------------------------+---------------+
+0,2
 
-| |DDD(3) |0,8 |
+319-85-7
 
-\+-------------------+-------------------------------+---------------+
+Beta esaclorocicloesano
 
-| |DDE(3) |1,8 |
+0,2
 
-\+-------------------+-------------------------------+---------------+
+58-89-9
 
-|60-57-1 |Dieldrin |0,2 |
+Gamma esaclorocicloesano lindano
 
-\+-------------------+-------------------------------+---------------+
+0,2
+
+DDT(3)
+
+1
+
+DDD(3)
+
+0,8
+
+DDE(3)
+
+1,8
+
+60-57-1
+
+Dieldrin
+
+0,2
 
 Note alla tabella 2/A:
 
@@ -910,121 +1168,149 @@ Note alla tabella 2/A:
 
 Tab. 3/A - Standard di qualita' ambientale nei sedimenti nei corpi idrici marino-costieri e di transizione ai fini della selezione dei siti per l'analisi della tendenza.
 
-\+================+=======================================+==========+
+NUMERO CAS
 
-| NUMERO CAS | PARAMETRI | SQA-MA |
+PARAMETRI
 
-\+================+=======================================+==========+
+SQA-MA
 
-| |Metalli |mg/kg s.s |
+Metalli
 
-\+----------------+---------------------------------------+----------+
+mg/kg s.s
 
-|7440-43-9 |Cadmio | 0,3 |
+7440-43-9
 
-\+----------------+---------------------------------------+----------+
+Cadmio
 
-|7439-97-6 |Mercurio (1) | 0,3 |
+0,3
 
-\+----------------+---------------------------------------+----------+
+7439-97-6
 
-|7439-92-1 |Piombo | 30 |
+Mercurio (1)
 
-\+----------------+---------------------------------------+----------+
+0,3
 
-| |Organo metalli | µg/kg |
+7439-92-1
 
-\+----------------+---------------------------------------+----------+
+Piombo
 
-| |Tributilstagno | 5 |
+30
 
-\+----------------+---------------------------------------+----------+
+Organo metalli
 
-| |Policiclici Aromatici (1) | µg/kg |
+µg/kg
 
-\+----------------+---------------------------------------+----------+
+Tributilstagno
 
-|50-32-8 |Benzo(a)pirene(1) | 30 |
+5
 
-\+----------------+---------------------------------------+----------+
+Policiclici Aromatici (1)
 
-|205-99-2 |Benzo(b)fluorantene(1) | 40 |
+µg/kg
 
-\+----------------+---------------------------------------+----------+
+50-32-8
 
-|207-08-9 |Benzo(k)fluorantene(1) | 20 |
+Benzo(a)pirene(1)
 
-\+----------------+---------------------------------------+----------+
+30
 
-|191-24-2 |Benzo(g,h,i) perilene(1) | 55 |
+205-99-2
 
-\+----------------+---------------------------------------+----------+
+Benzo(b)fluorantene(1)
 
-|193-39-5 |Indenopirene(1) | 70 |
+40
 
-\+----------------+---------------------------------------+----------+
+207-08-9
 
-|120-12-7 |Antracene | 24 |
+Benzo(k)fluorantene(1)
 
-\+----------------+---------------------------------------+----------+
+20
 
-|206-44-0 |Fluorantene (1) | 110 |
+191-24-2
 
-\+----------------+---------------------------------------+----------+
+Benzo(g,h,i) perilene(1)
 
-|91-20-3 |Naftalene | 35 |
+55
 
-\+----------------+---------------------------------------+----------+
+193-39-5
 
-| |Pesticidi | |
+Indenopirene(1)
 
-\+----------------+---------------------------------------+----------+
+70
 
-|309-00-2 |Aldrin | 0,2 |
+120-12-7
 
-\+----------------+---------------------------------------+----------+
+Antracene
 
-|319-84-6 |Alfa esaclorocicloesano | 0,2 |
+24
 
-\+----------------+---------------------------------------+----------+
+206-44-0
 
-|319-85-7 |Beta esaclorocicloesano | 0,2 |
+Fluorantene (1)
 
-\+----------------+---------------------------------------+----------+
+110
 
-|58-89-9 |Gamma esaclorocicloesano lindano | 0,2 |
+91-20-3
 
-\+----------------+---------------------------------------+----------+
+Naftalene
 
-| |DDT(2) | 1 |
+35
 
-\+----------------+---------------------------------------+----------+
+Pesticidi
 
-| |DDD(2) | 0,8 |
+309-00-2
 
-\+----------------+---------------------------------------+----------+
+Aldrin
 
-| |DDE(2) | 1,8 |
+0,2
 
-\+----------------+---------------------------------------+----------+
+319-84-6
 
-|60-57-1 |Dieldrin | 0,2 |
+Alfa esaclorocicloesano
 
-\+----------------+---------------------------------------+----------+
+0,2
 
-|118-74-1 |Esaclorobenzene(1) | 0,4 |
+319-85-7
 
-\+----------------+---------------------------------------+----------+
+Beta esaclorocicloesano
 
-| |PCB e Diossine(1) | |
+0,2
 
-\+----------------+---------------------------------------+----------+
+58-89-9
 
-| |Sommat. T.E. PCDD,PCDF (3) (Diossine e | |
+Gamma esaclorocicloesano lindano
 
-| |Furani) e PCB diossina simili | 2 X 10-3 |
+0,2
 
-\+----------------+---------------------------------------+----------+
+DDT(2)
+
+1
+
+DDD(2)
+
+0,8
+
+DDE(2)
+
+1,8
+
+60-57-1
+
+Dieldrin
+
+0,2
+
+118-74-1
+
+Esaclorobenzene(1)
+
+0,4
+
+PCB e Diossine(1)
+
+Sommat. T.E. PCDD,PCDF (3) (Diossine e Furani) e PCB diossina simili
+
+2 X 10-3
 
 Note alla tabella 3/A:
 
@@ -1032,143 +1318,135 @@ Note alla tabella 3/A:
 
 (3) Elenco congeneri e relativi Fattori di tossicita' equivalenti (EPA, 1989) e elenco congeneri PCB diossina simili (WHO, 2005):
 
-\+=============================================+===========+
+Congenere Policlorodibenzofurani
 
-| Congenere Policlorodibenzofurani | I-TEF |
+I-TEF
 
-\+=============================================+===========+
+2,3,7,8 T4CDD
 
-| 2,3,7,8 T4CDD | 1 |
+1
 
-\+---------------------------------------------+-----------+
+1,2,3,7,8 P5CDD
 
-| 1,2,3,7,8 P5CDD | 0,5 |
+0,5
 
-\+---------------------------------------------+-----------+
+1,2,3,4,7,8 H6CDD
 
-| 1,2,3,4,7,8 H6CDD | 0,1 |
+0,1
 
-\+---------------------------------------------+-----------+
+1,2,3,6,7,8 H6CDD
 
-| 1,2,3,6,7,8 H6CDD | 0,1 |
+0,1
 
-\+---------------------------------------------+-----------+
+1,2,3,7,8,9 H6CDD
 
-| 1,2,3,7,8,9 H6CDD | 0,1 |
+0,1
 
-\+---------------------------------------------+-----------+
+1,2,3,4,6,7,8 H7CDD
 
-| 1,2,3,4,6,7,8 H7CDD | 0,01 |
+0,01
 
-\+---------------------------------------------+-----------+
+OCDD
 
-| OCDD | 0,001 |
+0,001
 
-\+---------------------------------------------+-----------+
+Policlorodibenzofurani
 
-| Policlorodibenzofurani | |
+2,3,7,8 T4CDF
 
-\+---------------------------------------------+-----------+
+0,1
 
-| 2,3,7,8 T4CDF | 0,1 |
+1,2,3,7,8 P5CDF
 
-\+---------------------------------------------+-----------+
+0,05
 
-| 1,2,3,7,8 P5CDF | 0,05 |
+2,3,4,7,8 P5CDF
 
-\+---------------------------------------------+-----------+
+0,5
 
-| 2,3,4,7,8 P5CDF | 0,5 |
+1,2,3,4,7,8 H6CDF
 
-\+---------------------------------------------+-----------+
+0,1
 
-| 1,2,3,4,7,8 H6CDF | 0,1 |
+1,2,3,6,7,8 H6CDF
 
-\+---------------------------------------------+-----------+
+0,1
 
-| 1,2,3,6,7,8 H6CDF | 0,1 |
+1,2,3,7,8,9 H6CDF
 
-\+---------------------------------------------+-----------+
+0,1
 
-| 1,2,3,7,8,9 H6CDF | 0,1 |
+2,3,4,6,7,8 H6CDF
 
-\+---------------------------------------------+-----------+
+0,1
 
-| 2,3,4,6,7,8 H6CDF | 0,1 |
+1,2,3,4,6,7,8 H7CDF
 
-\+---------------------------------------------+-----------+
+0,01
 
-| 1,2,3,4,6,7,8 H7CDF | 0,01 |
+1,2,3,4,7,8,9 H7CDF
 
-\+---------------------------------------------+-----------+
+0,01
 
-| 1,2,3,4,7,8,9 H7CDF | 0,01 |
+OCDF
 
-\+---------------------------------------------+-----------+
+0,001
 
-| OCDF | 0,001 |
+Congenere PCB Diossina simili
 
-\+---------------------------------------------+-----------+
+WHO TEF
 
-\+===================+===============+
+PCB 77
 
-| Congenere PCB | |
+0,0001
 
-| Diossina simili | WHO TEF |
+PCB 81
 
-\+===================+===============+
+0,0003
 
-| PCB 77 | 0,0001 |
+PCB 126
 
-\+-------------------+---------------+
+0,1
 
-| PCB 81 | 0,0003 |
+PCB 169
 
-\+-------------------+---------------+
+0,03
 
-| PCB 126 | 0,1 |
+PCB 105
 
-\+-------------------+---------------+
+0,00003
 
-| PCB 169 | 0,03 |
+PCB 114
 
-\+-------------------+---------------+
+0,00003
 
-| PCB 105 | 0,00003 |
+PCB 118
 
-\+-------------------+---------------+
+0,00003
 
-| PCB 114 | 0,00003 |
+PCB 123
 
-\+-------------------+---------------+
+0,00003
 
-| PCB 118 | 0,00003 |
+PCB 156
 
-\+-------------------+---------------+
+0,00003
 
-| PCB 123 | 0,00003 |
+PCB 157
 
-\+-------------------+---------------+
+0,00003
 
-| PCB 156 | 0,00003 |
+PCB 167
 
-\+-------------------+---------------+
+0,00003
 
-| PCB 157 | 0,00003 |
+PCB 170
 
-\+-------------------+---------------+
+0,00003
 
-| PCB 167 | 0,00003 |
+PCB 189
 
-\+-------------------+---------------+
-
-| PCB 170 | 0,00003 |
-
-\+-------------------+---------------+
-
-| PCB 189 | 0,00003 |
-
-\+-------------------+---------------+
+0,00003
 
 A.2.6.1 PARAGRAFO SOPPRESSO DAL D.LGS. 13 OTTOBRE 2015, N. 172
 
@@ -1178,7 +1456,7 @@ Nella tabella 1/B sono definiti standard di qualita' ambientale per alcune delle
 
 Tab. 1/B.
 
-\+===+============+===========================+==========================
+=====================================================================
 
 | | CAS | Sostanza | SQA-MA(1) (μg/l) |
 
@@ -1494,35 +1772,39 @@ Nella tabella 3/B sono riportati standard di qualita' ambientale per la matrice 
 
 Tabella 3/B:
 
-\+=====================+=======+==================+==================+
+NUMERO CAS
 
-| NUMERO CAS | | PARAMETRI | SQA-MA(1) |
+PARAMETRI
 
-\+=====================+=======+==================+==================+
+SQA-MA(1)
 
-| | |Metalli | mg/kg s.s |
+Metalli
 
-\+---------------------+-------+------------------+------------------+
+mg/kg s.s
 
-|7440-38-2 | |Arsenico | 12 |
+7440-38-2
 
-\+---------------------+-------+------------------+------------------+
+Arsenico
 
-|7440-47-3 | |Cromo totale | 50 |
+12
 
-\+---------------------+-------+------------------+------------------+
+7440-47-3
 
-| | |Cromo VI | 2 |
+Cromo totale
 
-\+---------------------+-------+------------------+------------------+
+50
 
-| | |PCB | µg/kg s.s. |
+Cromo VI
 
-\+---------------------+-------+------------------+------------------+
+2
 
-| | |PCB totali (2) | 8 |
+PCB
 
-\+---------------------+-------+------------------+------------------+
+µg/kg s.s.
+
+PCB totali (2)
+
+8
 
 Note alla tabella 3/B:
 
@@ -1818,7 +2100,7 @@ A.3.5 Frequenze
 
 Il monitoraggio di sorveglianza e' effettuato, per almeno 1 anno ogni sei anni (periodo di validita' di un piano di gestione del bacino idrografico), salvo l'eccezione della rete nucleo che e' controllata ogni tre anni. Il ciclo del monitoraggio operativo varia invece in funzione degli elementi di qualita' presi in considerazione cosi' come indicato nelle note delle seguenti tabelle 3.6 e 3.7.
 
-Nelle suddette tabelle sono riportate le frequenze di campionamento nell'anno di monitoraggio di sorveglianza e operativo, per fiumi e laghi e per acque di transizione e marino-costiere. Nell'ambito del monitoraggio operativo e' possibile ridurre le frequenze di campionamento solo se giustificabili sulla base di conoscenze tecniche e indagini di esperti. Queste ultime, riportate in apposite relazioni tecniche, sono inserite nel piano di gestione e nel piano di tutela delle acque La frequenza del monitoraggio delle sostanze PBT ubiquitarie di cui alla tabella 1/A, paragrafo A.2.6 dell'allegato 1 alla parte terza, recanti il numero 5, 21, 28, 30, 35, 37, 43 e 44, puo' essere ridotta, purche' tale monitoraggio sia rappresentativo e sia disponibile un riferimento statisticamente valido per la presenza di tali sostanze nel corpo idrico. Nei piani di gestione vengono inserite le informazioni sulla riduzione delle frequenze del monitoraggio..
+Nelle suddette tabelle sono riportate le frequenze di campionamento nell'anno di monitoraggio di sorveglianza e operativo, per fiumi e laghi e per acque di transizione e marino-costiere. Nell'ambito del monitoraggio operativo e' possibile ridurre le frequenze di campionamento solo se giustificabili sulla base di conoscenze tecniche e indagini di esperti. Queste ultime, riportate in apposite relazioni tecniche, sono inserite nel piano di gestione e nel piano di tutela delle acque. La frequenza del monitoraggio delle sostanze PBT ubiquitarie di cui alla tabella 1/A, paragrafo A.2.6 dell'allegato 1 alla parte terza, recanti il numero 5, 21, 28, 30, 35, 37, 43 e 44, puo' essere ridotta, purche' tale monitoraggio sia rappresentativo e sia disponibile un riferimento statisticamente valido per la presenza di tali sostanze nel corpo idrico. Nei piani di gestione vengono inserite le informazioni sulla riduzione delle frequenze del monitoraggio.
 
 Nella progettazione dei programmi di monitoraggio si tiene conto della variabilita' temporale e spaziale degli elementi di qualita' biologici e dei relativi parametri indicativi. Quelli molto variabili possono richiedere una frequenza di campionamento maggiore rispetto a quella riportata nelle tabelle 3.6 e 3.7. Puo' essere inoltre previsto anche un programma di campionamento mirato per raccogliere dati in un limitato ma ben definito periodo durante il quale si ha una maggiore variabilita'.
 
