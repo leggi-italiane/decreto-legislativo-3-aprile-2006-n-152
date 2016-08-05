@@ -30,7 +30,9 @@ A.4.3.2 Criteri tecnici per la classificazione sulla base degli
 
 elementi di qualita' fisico-chimica e idromorfologica a sostegno
 
-Nelle acque marino costiere con l'espressione: "a sostegno", si intende che gli elementi di qualita' fisico-chimica, salvo le eccezioni riportate nella Tab. 4.3.2/b, devono essere considerati nel sistema di classificazione dello stato ecologico, in quanto
+Nelle acque marino costiere con l'espressione: "a sostegno", si intende che gli elementi di qualita' fisico-chimica, salvo le eccezioni riportate nella Tab. 4.3.2/b, devono essere considerati nel
+
+sistema di classificazione dello stato ecologico, in quanto
 
 concorrono alla definizione di tale stato. Gli elementi
 
@@ -112,7 +114,9 @@ L'ossigeno disciolto e i nutrienti, unitamente al parametro clorofilla a, sono v
 
 tipiche di aree naturalmente a basso livello trofico.
 
-Ai fini dell'applicazione di tale indice, nella classificazione dello stato ecologico delle acque marino-costiere, nella Tab. 4.3.2/c,
+Ai fini dell'applicazione di tale indice, nella classificazione dello
+
+stato ecologico delle acque marino-costiere, nella Tab. 4.3.2/c,
 
 vengono riportati i valori di TRIX (espressi come valore medio
 
@@ -768,7 +772,9 @@ elementi conoscitivi utili alla determinazione del bilancio
 
 idrologico del corpo idrico).
 
-Ad integrazione delle analisi, le variazioni di flusso di acqua dolce possono essere indirettamente valutate tramite i dati di salinita'
+Ad integrazione delle analisi, le variazioni di flusso di acqua dolce
+
+possono essere indirettamente valutate tramite i dati di salinita'
 
 derivanti dai campionamenti della matrice acqua previsti in
 
@@ -802,31 +808,17 @@ La media delle concentrazioni delle
 
 sostanze di sintesi, misurate nell'arco
 
-di un anno, sono minori o uguali ai
+\_ \_di un anno, sono minori o uguali ai \_
 
-limiti di quantificazione delle migliori
+| |limiti di quantificazione delle migliori |
 
-tecniche disponibili a costi sostenibili.
+| |tecniche disponibili a costi sostenibili.|
 
-Le concentrazioni delle sostanze di
+| |Le concentrazioni delle sostanze di |
 
-origine naturale ricadono entro i livelli
+| |origine naturale ricadono entro i livelli|
 
-Stato Elevato di fondo naturale.
-
-\+-----------------------+-----------------------------------------+
-
-La media delle concentrazioni di una
-
-sostanza chimica, monitorata nell'arco di
-
-un anno, e' conforme allo standard di
-
-qualita' ambientale di cui alla tab. 1/B,
-
-lettera A.2.7, del presente allegato e
-
-Stato Buono successive modifiche e integrazioni.
+|Stato Elevato |di fondo naturale. |
 
 \+-----------------------+-----------------------------------------+
 
@@ -834,13 +826,27 @@ La media delle concentrazioni di una
 
 sostanza chimica, monitorata nell'arco di
 
-un anno, supera lo standard di qualita'
+\_ \_un anno, e' conforme allo standard di \_
 
-ambientale di cui alla tab. 1/B lettera
+| |qualita' ambientale di cui alla tab. 1/B,|
 
-A.2.7, del presente allegato e successive
+| |lettera A.2.7, del presente allegato e |
 
-Stato Sufficiente modifiche e integrazioni.
+|Stato Buono |successive modifiche e integrazioni. |
+
+\+-----------------------+-----------------------------------------+
+
+La media delle concentrazioni di una
+
+sostanza chimica, monitorata nell'arco di
+
+\_ \_un anno, supera lo standard di qualita' \_
+
+| |ambientale di cui alla tab. 1/B lettera |
+
+| |A.2.7, del presente allegato e successive|
+
+|Stato Sufficiente |modifiche e integrazioni. |
 
 \+-----------------------+-----------------------------------------+
 
@@ -950,7 +956,7 @@ Tab. 4.6.2/a - Schema cromatico per la presentazione delle classi del
 
 potenziale ecologico
 
-\-------------------------------------------------------------------
+\---------------------------------------------------------------------
 
 | Colori associati
 
@@ -960,35 +966,21 @@ Ecologico | Corpi idrici Corpi idrici
 
 | artificiali fortemente modificati
 
-\---------------------------------------------------------------------
+Buono e oltre
 
-Buono e oltre |Rigatura uniforme rigatura uniforme
+Rigatura uniforme rigatura uniforme verde e grigio chiaro verde e grigio scuro
 
-|verde e grigio chiaro verde e grigio scuro
+Sufficiente
 
-\---------------------------------------------------------------------
+Rigatura uniforme rigatura uniforme giallo e grigio giallo e grigio scuro chiaro
 
-Sufficiente |Rigatura uniforme rigatura uniforme
+Scarso
 
-|giallo e grigio giallo e grigio scuro
+Rigatura uniforme rigatura uniforme arancione e grigio arancione e grigio chiaro scuro
 
-|chiaro
+Cattivo
 
-\---------------------------------------------------------------------
-
-Scarso |Rigatura uniforme rigatura uniforme
-
-|arancione e grigio arancione e grigio
-
-|chiaro scuro
-
-\---------------------------------------------------------------------
-
-Cattivo |Rigatura uniforme rigatura uniforme
-
-|rosso e grigio chiaro rosso e grigio scuro
-
-\---------------------------------------------------------------------
+Rigatura uniforme rigatura uniforme rosso e grigio chiaro rosso e grigio scuro
 
 A.4.6.3 Stato chimico
 
@@ -1118,7 +1110,9 @@ individuato alla tabella 2.
 
 concentrazione totale nell'intero campione di acqua
 
-2. Laddove elevati livelli di fondo di sostanze o ioni, o loro indicatori, siano presenti per motivi idrogeologici naturali, tali
+2. Laddove elevati livelli di fondo di sostanze o ioni, o loro
+
+indicatori, siano presenti per motivi idrogeologici naturali, tali
 
 livelli di fondo nel pertinente corpo idrico sono presi in
 
@@ -1134,7 +1128,9 @@ la chimica delle acque sotterranee presentano variazioni a livello
 
 laterale e verticale;
 
-b) in caso di dati di monitoraggio limitati, dovrebbero essere raccolti ulteriori dati. Nel contempo si dovrebbe procedere a una determinazione dei livelli di fondo basandosi su tali dati di monitoraggio limitati, se del caso mediante un approccio semplificato che prevede l'uso di un sottoinsieme di campioni per i quali gli
+b) in caso di dati di monitoraggio limitati, dovrebbero essere raccolti ulteriori dati. Nel contempo si dovrebbe procedere a una determinazione dei livelli di fondo basandosi su tali dati di monitoraggio limitati, se del caso mediante un approccio semplificato
+
+che prevede l'uso di un sottoinsieme di campioni per i quali gli
 
 indicatori non evidenziano nessuna influenza risultante
 
@@ -1260,7 +1256,9 @@ e) le ragioni per cui non sono stati stabiliti valori soglia per gli inquinanti 
 
 presente allegato.
 
-f) elementi chiave della valutazione dello stato chimico delle acque sotterranee, compresi il livello, il metodo e il periodo di aggregazione dei risultati di monitoraggio, la definizione
+f) elementi chiave della valutazione dello stato chimico delle acque sotterranee, compresi il livello, il metodo e il periodo di
+
+aggregazione dei risultati di monitoraggio, la definizione
 
 dell'entita' del superamento considerata accettabile e il relativo
 
@@ -1628,7 +1626,9 @@ di rapporto costi/efficacia.
 
 4.2 Monitoraggio dello stato chimico e valutazione delle tendenze
 
-I programmi di monitoraggio delle acque sotterranee sono necessari per fornire un quadro conoscitivo completo e corretto dello stato delle acque all'interno di ciascun bacino idrografico, per rilevare la presenza di tendenze ascendenti all'aumento delle concentrazioni di inquinanti nel lungo termine causate dall'impatto di attivita'
+I programmi di monitoraggio delle acque sotterranee sono necessari per fornire un quadro conoscitivo completo e corretto dello stato
+
+delle acque all'interno di ciascun bacino idrografico, per rilevare la presenza di tendenze ascendenti all'aumento delle concentrazioni di inquinanti nel lungo termine causate dall'impatto di attivita'
 
 antropiche ed assicurare la conformita' agli obiettivi delle aree
 
@@ -1672,7 +1672,9 @@ Qualora sia appropriato, tra i parametri da monitorare devono essere inclusi la 
 
 indicatori selezionati.
 
-L'elenco dei parametri di base deve anche includere ulteriori parametri inorganici specifici della struttura geologica locale per l'acquisizione di informazioni sullo stato qualitativo del fondo
+L'elenco dei parametri di base deve anche includere ulteriori
+
+parametri inorganici specifici della struttura geologica locale per l'acquisizione di informazioni sullo stato qualitativo del fondo
 
 naturale, per poter verificare l'efficacia del modello concettuale, del piano di monitoraggio, del campionamento e dei risultati
 
@@ -1754,7 +1756,9 @@ I principi fondamentali da seguire ai fini dell'identificazione dei siti, che co
 
 sono:
 
-a) siti adatti: la selezione deve essere basata sul modello concettuale regionale dei corpi idrici (o dei gruppi di corpi idrici sotterranei) e su una revisione dei siti di monitoraggio esistenti e candidati sul modello concettuale locale. Estese aree di estrazione e sorgenti possono fornire adeguati siti di campionamento, poiche' prelevano acqua da una grande area e volume dell'acquifero particolarmente in sistemi omogenei. Le sorgenti sono particolarmente raccomandate in acquiferi in cui predominano fratture carsiche o superficiali. Comunque, una rete rappresentativa di monitoraggio deve idealmente basarsi su un mix bilanciato di diversi tipi di siti di
+a) siti adatti: la selezione deve essere basata sul modello concettuale regionale dei corpi idrici (o dei gruppi di corpi idrici sotterranei) e su una revisione dei siti di monitoraggio esistenti e candidati sul modello concettuale locale. Estese aree di estrazione e sorgenti possono fornire adeguati siti di campionamento, poiche' prelevano acqua da una grande area e volume dell'acquifero particolarmente in sistemi omogenei. Le sorgenti sono particolarmente raccomandate in acquiferi in cui predominano fratture carsiche o superficiali. Comunque, una rete rappresentativa di monitoraggio deve
+
+idealmente basarsi su un mix bilanciato di diversi tipi di siti di
 
 monitoraggio. In alcuni sistemi idrogeologici in cui l'acqua
 
@@ -1840,7 +1844,9 @@ Nei sistemi di corpi idrici sotterranei meno dinamici due campionamenti per anno
 
 della frequenza di campionamento.
 
-A causa dei probabili cambiamenti temporali nell'andamento della concentrazione di inquinanti, specialmente nei sistemi con flusso
+A causa dei probabili cambiamenti temporali nell'andamento della
+
+concentrazione di inquinanti, specialmente nei sistemi con flusso
 
 sotterraneo piuttosto dinamico, i campionamenti nei siti di
 
@@ -1910,7 +1916,9 @@ b) potenzialita' nel supportare differenti programmi di monitoraggio (per es. de
 
 superficiali);
 
-c) potenzialita' per monitoraggi integrati-multiobiettivo ad esempio combinando i requisiti del monitoraggio di cui all'articolo 92, comma 5, del decreto n.152 del 2006, del monitoraggio di cui alle aree
+c) potenzialita' per monitoraggi integrati-multiobiettivo ad esempio combinando i requisiti del monitoraggio di cui all'articolo 92, comma
+
+5, del decreto n.152 del 2006, del monitoraggio di cui alle aree
 
 protette designate per l'estrazione di acque destinate al consumo
 
@@ -1924,7 +1932,9 @@ Qualora il rischio coinvolga ecosistemi significativi di corpi idrici superficia
 
 trasporto tra la sorgente e il recettore.
 
-Nel caso in cui i rischi e le pressioni riguardino le stesse acque sotterranee, per esempio pressioni diffuse, i siti di campionamento devono essere maggiormente distribuiti lungo il corpo idrico, e devono essere rivolti alle differenti pressioni e alla loro
+Nel caso in cui i rischi e le pressioni riguardino le stesse acque sotterranee, per esempio pressioni diffuse, i siti di campionamento devono essere maggiormente distribuiti lungo il corpo idrico, e
+
+devono essere rivolti alle differenti pressioni e alla loro
 
 distribuzione all'interno del corpo idrico sotterraneo. Nell'ambito di tale monitoraggio e' importante tenere conto della combinazione
 
@@ -1990,7 +2000,9 @@ Parte di provvedimento in formato grafico
 
 4.3 Monitoraggio dello stato quantitativo
 
-La rete di monitoraggio dello stato quantitativo delle acque sotterranee e' progettata in modo da fornire una stima affidabile
+La rete di monitoraggio dello stato quantitativo delle acque
+
+sotterranee e' progettata in modo da fornire una stima affidabile
 
 dello stato quantitativo di tutti i corpi idrici o gruppi di corpi
 
@@ -2028,7 +2040,9 @@ importante e potrebbe potenzialmente determinare un'influenza
 
 negativa sullo stato di qualita' del corpo idrico superficiale.
 
-Lo sviluppo di una rete di monitoraggio quantitativo puo' essere iterativo; i dati raccolti dai nuovi siti di monitoraggio possono
+Lo sviluppo di una rete di monitoraggio quantitativo puo' essere
+
+iterativo; i dati raccolti dai nuovi siti di monitoraggio possono
 
 essere usati per migliorare e perfezionare il modello concettuale,
 
@@ -2100,7 +2114,9 @@ connesse puo' fornire dati migliori con i quali intraprendere una
 
 valutazione.
 
-Cio' e' maggiormente probabile nei casi di bassa permeabilita' o di acquiferi fratturati. Ci sono casi in cui il livello dell'acqua rimane piu' o meno stabile, ma si verificano fenomeni di intrusione di acqua proveniente da altri acquiferi o da corpi idrici superficiali o dal mare. Specifiche condizioni devono essere
+Cio' e' maggiormente probabile nei casi di bassa permeabilita' o di acquiferi fratturati. Ci sono casi in cui il livello dell'acqua rimane piu' o meno stabile, ma si verificano fenomeni di intrusione di acqua proveniente da altri acquiferi o da corpi idrici
+
+superficiali o dal mare. Specifiche condizioni devono essere
 
 considerate nel caso dei copri idrici sotterranei delle isole. Se
 
@@ -2282,7 +2298,9 @@ Tabella 1a. Elenco dei tipi fluviali presenti in Italia
 
 settentrionale e inclusi nel sistema MacrOper
 
-In molti casi, cioe' quando siano disponibili valori di riferimento distinti per le aree di pool, riffle o riferiti ad una raccolta proporzionale generica di invertebrati bentonici, il tipo e' riportato in piu' righe. Cio' e' stato ritenuto utile per rendere
+In molti casi, cioe' quando siano disponibili valori di riferimento distinti per le aree di pool, riffle o riferiti ad una raccolta proporzionale generica di invertebrati bentonici, il tipo e'
+
+riportato in piu' righe. Cio' e' stato ritenuto utile per rendere
 
 piu' agevole associare i valori riportati in Tabella 1b ai tipi
 
@@ -2312,7 +2330,9 @@ Tabella 2a. Elenco dei tipi fluviali presenti in Italia centrale e
 
 inclusi nel sistema MacrOper
 
-In molti casi, cioe' quando siano disponibili valori di riferimento distinti per le aree di pool, riffle o riferiti ad una raccolta proporzionale generica di invertebrati bentonici, il tipo e' riportato in piu' righe. Cio' e' stato ritenuto utile per rendere
+In molti casi, cioe' quando siano disponibili valori di riferimento distinti per le aree di pool, riffle o riferiti ad una raccolta proporzionale generica di invertebrati bentonici, il tipo e'
+
+riportato in piu' righe. Cio' e' stato ritenuto utile per rendere
 
 piu' agevole associare i valori riportati in Tabella 2b ai tipi
 
