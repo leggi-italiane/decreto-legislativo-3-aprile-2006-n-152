@@ -1,4 +1,4 @@
-## Art. 237-sexies. · (Contenuto dell'autorizzazione).
+## Art. 237-sexies. · (Contenuto dell'autorizzazione)
 
 1. L'autorizzazione alla realizzazione ed esercizio degli impianti di incenerimento e coincenerimento deve in ogni caso indicare esplicitamente:
 
@@ -26,6 +26,8 @@ b) i flussi di massa minimi e massimi di tali rifiuti pericolosi, i loro valori 
 
 3. Per quanto concerne il coincenerimento dei propri rifiuti nel luogo di produzione in caldaie a corteccia utilizzate nelle industrie della pasta di legno e della carta, l'autorizzazione e' subordinata almeno alle seguenti condizioni:
 
-a) devono essere adottate tecniche tali da assicurare il rispetto dei valori limite di emissione fissati nell'Allegato 2, paragrafo A, per il carbonio organico totale;
+a) devono essere adottate tecniche tali da assicurare il rispetto dei valori limite di emissione fissati nell'Allegato 1, paragrafo A, per il carbonio organico totale;
 
 b) le condizioni d'esercizio autorizzate non devono dare luogo ad una maggior quantita' di residui o a residui con un piu' elevato tenore di inquinanti organici rispetto ai residui ottenibili applicando le prescrizioni di cui al presente articolo.
+
+3-bis. L'autorita' competente riesamina periodicamente e aggiorna, ove necessario, le condizioni di autorizzazione

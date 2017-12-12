@@ -6,7 +6,7 @@
 
 Il gestore provvede, altresi', ad informare immediatamente i medesimi soggetti in caso di violazione delle condizioni dell'autorizzazione, adottando nel contempo le misure necessarie a ripristinare nel piu' breve tempo possibile la conformita'.
 
-3. L'Istituto Superiore per la Protezione e la Ricerca Ambientale, per impianti di competenza statale , o, negli altri casi, l'autorita' competente, avvalendosi delle agenzie regionali e provinciali per la protezione dell'ambiente, accertano , secondo quanto previsto e programmato nell'autorizzazione ai sensi dell'articolo 29-sexies, comma 6 e con oneri a carico del gestore:
+3. L'Istituto Superiore per la Protezione e la Ricerca Ambientale, per impianti di competenza statale, o, negli altri casi, l'autorita' competente, avvalendosi delle agenzie regionali e provinciali per la protezione dell'ambiente, accertano, secondo quanto previsto e programmato nell'autorizzazione ai sensi dell'articolo 29-sexies, comma 6 e con oneri a carico del gestore:
 
 a) il rispetto delle condizioni dell'autorizzazione integrata ambientale;
 
@@ -29,8 +29,6 @@ Fatto salvo il comma 9, l'autorita' competente provvede affinche' il gestore, en
 9. In caso di inosservanza delle prescrizioni autorizzatorie o di esercizio in assenza di autorizzazione, ferma restando l'applicazione delle sanzioni e delle misure di sicurezza di cui all'articolo 29-quattuordecies, l'autorita' competente procede secondo la gravita' delle infrazioni:
 
 a) alla diffida, assegnando un termine entro il quale devono essere eliminate le inosservanze, nonche' un termine entro cui, fermi restando gli obblighi del gestore in materia di autonoma adozione di misure di salvaguardia, devono essere applicate tutte le appropriate misure provvisorie o complementari che l'autorita' competente ritenga necessarie per ripristinare o garantire provvisoriamente la conformita';
-
-b) alla diffida e contestuale sospensione dell'attivita' per un tempo determinato, ove si manifestino situazioni, o nel caso in cui le violazioni siano comunque reiterate piu' di due volte all'anno;
 
 c) alla revoca dell'autorizzazione e alla chiusura dell'installazione, in caso di mancato adeguamento alle prescrizioni imposte con la diffida e in caso di reiterate violazioni che determinino situazioni di pericolo o di danno per l'ambiente;
 

@@ -2,7 +2,7 @@
 
 1. Per le installazioni di competenza statale la domanda e' presentata all'autorita' competente per mezzo di procedure telematiche, con il formato e le modalita' stabiliti con il decreto di cui all'articolo 29-duodecies, comma 2.
 
-2. L'autorita' competente individua gli uffici presso i quali sono depositati i documenti e gli atti inerenti il procedimento, al fine della consultazione del pubblico. Tale consultazione e' garantita anche mediante pubblicazione sul sito internet dell'autorita' competente almeno per quanto riguarda il contenuto della decisione, compresa una copia dell'autorizzazione e degli eventuali successivi aggiornamenti, e gli elementi di cui alle lettere b), e), f) e g) del comma 13.
+2. L'autorita' competente individua gli uffici presso i quali sono depositati i documenti e gli atti inerenti il procedimento, al fine della consultazione del pubblico. Tale consultazione e' garantita anche mediante pubblicazione sul sito internet dell'autorita' competente , non appena sia ragionevolmente possibile, del progetto di decisione, compreso il verbale conclusivo della conferenza di servizi di cui al comma 5, del contenuto della decisione, compresa una copia dell'autorizzazione e degli eventuali successivi aggiornamenti, e con particolare riferimento agli elementi di cui alle lettere b), e), f) e g) del comma 13 , nonche' delle proposte di riesame pervenute dalle autorita' competenti in materia ambientale ai sensi dell'articolo 29-octies, comma 4, ovvero dal sindaco ai sensi del comma 7, del presente articolo.
 
 3. L'autorita' competente, entro trenta giorni dal ricevimento della domanda ovvero, in caso di riesame ai sensi dell'articolo 29-octies, comma 4, contestualmente all'avvio del relativo procedimento, comunica al gestore la data di avvio del procedimento ai sensi dell'art. 7 della legge 7 agosto 1990, n. 241, e la sede degli uffici di cui al comma 2. Entro il termine di quindici giorni dalla data di avvio del procedimento, l'autorita' competente pubblica nel proprio sito web l'indicazione della localizzazione dell'installazione e il nominativo del gestore, nonche' gli uffici individuati ai sensi del comma 2 ove e' possibile prendere visione degli atti e trasmettere le osservazioni. Tali forme di pubblicita' tengono luogo delle comunicazioni di cui all'articolo 7 ed ai commi 3 e 4 dell'articolo 8 della legge 7 agosto 1990, n. 241. Le informazioni pubblicate dal gestore ai sensi del presente comma sono altresi' pubblicate dall'autorita' competente nel proprio sito web.
 
@@ -32,7 +32,7 @@ a) informazioni relative alla partecipazione del pubblico al procedimento;
 
 b) i motivi su cui e' basata la decisione;
 
-c) i risultati delle consultazioni condotte prima dell'adozione della decisione e una spiegazione della modalita' con cui se ne e' tenuto conto nella decisione;
+c) i risultati delle consultazioni condotte , anche coinvolgendo altri Stati ai sensi dell'articolo 32-bis, prima dell'adozione della decisione e una spiegazione della modalita' con cui se ne e' tenuto conto nella decisione;
 
 d) il titolo dei documenti di riferimento sulle BAT pertinenti per l'installazione o l'attivita' interessati;
 

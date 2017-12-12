@@ -1,4 +1,4 @@
-## Art. 237-terdecies. · (Scarico di acque reflue).
+## Art. 237-terdecies. · (Scarico di acque reflue)
 
 1. Lo scarico di acque reflue provenienti dalla depurazione degli effluenti gassosi evacuate da un impianto di incenerimento o di coincenerimento e' limitata per quanto possibile e comunque disciplinato dall'autorizzazione di cui all'articolo 237-sexies.
 
@@ -30,7 +30,7 @@ b) sugli altri flussi di acque reflue prima dell'immissione nell'impianto di tra
 
 c) dopo il trattamento, al punto di scarico finale delle acque reflue.
 
-8. Al fine di verificare l'osservanza dei valori limite di emissione stabiliti all'Allegato I, paragrafo D, per il flusso di acque reflue provenienti dal processo di depurazione degli effluenti gassosi, sono effettuati gli opportuni calcoli di bilancio di massa per stabilire i livelli di emissione che, nello scarico finale delle acque reflue, possono essere attribuiti alla depurazione degli effluenti gassosi dell'impianto di coincenerimento.
+8. Al fine di verificare l'osservanza dei valori limite di emissione stabiliti all'Allegato I, paragrafo D, per il flusso di acque reflue provenienti dal processo di depurazione degli effluenti gassosi, sono effettuati gli opportuni calcoli di bilancio di massa per stabilire i livelli di emissione che, nello scarico finale delle acque reflue, possono essere attribuiti alla depurazione degli effluenti gassosi dell'impianto di incenerimento o coincenerimento.
 
 9. I valori limite di emissione si applicano nel punto in cui le acque reflue, provenienti dalla depurazione degli scarichi gassosi sono evacuate dall'impianto di incenerimento dei rifiuti o dall'impianto di incenerimento dei rifiuti o dall'impianto di coincenerimento dei rifiuti.
 

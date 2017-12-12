@@ -48,7 +48,7 @@ masse dei singoli COV.
 
 3.3. Per la verifica dei valori limite espressi come concentrazione sono utilizzati i metodi analitici indicati nella parte VI.
 
-3.4. In alternativa alle apparecchiature di cui al punto 3.2, l'autorita' competente puo' consentire l'installazione di strumenti per la misura e per la registrazione in continuo di parametri significativi ed indicativi del corretto stato di funzionamento dei dispositivi di abbattimento.
+3.4. In caso di emissioni che, a valle dei dispositivi di abbattimento, presentano un flusso di massa di COV, espressi come carbonio organico totale, non superiore a 10 kg/h, l'autorita' competente puo' consentire l'installazione di strumenti per la misura e per la registrazione in continuo di parametri significativi ed indicativi del corretto stato di funzionamento dei dispositivi di abbattimento.
 
 4. Conformita' ai valori limite di emissione
 
