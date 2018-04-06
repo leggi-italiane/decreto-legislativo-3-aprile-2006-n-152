@@ -40,7 +40,7 @@ Il sistema di recupero deve prevedere il trasferimento dei vapori di benzina in 
 
 2-ter. Certificazione dell'efficienza dei sistemi di recupero dei vapori di fase II.
 
-L'efficienza dei sistemi di recupero che prevedono il trasferimento dei vapori di benzina in un impianto di deposito presso l'impianto di distribuzione e' determinata in base a quanto disposto dalla norma EN 16321-1 ....
+L'efficienza dei sistemi di recupero che prevedono il trasferimento dei vapori di benzina in un impianto di deposito presso l'impianto di distribuzione e' determinata in base a quanto disposto dalla norma EN 16321-1.
 
 2-quater. Certificazione dell'efficienza dei sistemi di recupero dei vapori ammessi presso gli impianti di cui all'articolo 277, comma 6.
 
@@ -106,7 +106,7 @@ All'ingresso della linea di ritorno dei vapori di ogni serbatoio deve essere ino
 
 4. Controlli periodici dei dispositivi di recupero dei vapori.
 
-4.1. I controlli circa il rispetto dei requisiti di efficienza previsti dai paragrafi 2 o 2-bis devono essere eseguiti con periodicita' almeno annuale dal gestore. I risultati devono essere riportati sul registro di impianto di cui al punto 5.4. Ai fini del controllo, in caso di sistemi di recupero che prevedono il trasferimento dei vapori di benzina in un impianto di deposito presso l'impianto di distribuzione, si verifica che il rapporto V/L rispetti, in condizioni di simulazione di flusso di benzina, l'intervallo previsto dai paragrafi 2 e 2-bis. Si applica il metodo EN16321-2 ....
+4.1. I controlli circa il rispetto dei requisiti di efficienza previsti dai paragrafi 2 o 2-bis devono essere eseguiti con periodicita' almeno annuale dal gestore. I risultati devono essere riportati sul registro di impianto di cui al punto 5.4. Ai fini del controllo, in caso di sistemi di recupero che prevedono il trasferimento dei vapori di benzina in un impianto di deposito presso l'impianto di distribuzione, si verifica che il rapporto V/L rispetti, in condizioni di simulazione di flusso di benzina, l'intervallo previsto dai paragrafi 2 e 2-bis. Si applica il metodo EN16321-2.
 
 4.2. Negli impianti di distribuzione di benzina deve essere installato un gruppo di controllo del funzionamento che segnali visivamente le anomalie del sistema di recupero dei vapori di benzina. In presenza di tali anomalie il gestore e' tenuto ad assumere gli opportuni provvedimenti. La presente disposizione non si applica in caso di installazione del sistema automatico previsto dal punto 4.3.
 

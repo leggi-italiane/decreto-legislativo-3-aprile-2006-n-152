@@ -363,7 +363,6 @@
 - [Art. 257. · (bonifica dei siti)](art-257.md)
 - [Art. 258. · (violazione degli obblighi di comunicazione, di tenuta dei registri obbligatori e dei formulari)](art-258.md)
 - [Art. 259. · (traffico illecito di rifiuti)](art-259.md)
-- [Art. 260. · (attivita' organizzate per il traffico illecito di rifiuti)](art-260.md)
 - [Articolo 260-bis · (Sistema informatico di controllo della tracciabilita' dei rifiuti)](art-260-bis.md)
 - [Articolo 260-ter · (Sanzioni amministrative accessorie. Confisca)](art-260-ter.md)
 - [Art. 261. · (imballaggi)](art-261.md)
