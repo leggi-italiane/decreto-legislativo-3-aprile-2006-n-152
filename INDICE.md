@@ -300,6 +300,7 @@
 - [Art. 226. · (divieti)](art-226.md)
 - [Art. 226-bis. · (Divieti di commercializzazione delle borse di plastica).](art-226-bis.md)
 - [Art. 226-ter. · (Riduzione della commercializzazione delle borse di plastica in materiale ultraleggero).](art-226-ter.md)
+- [Art. 226-quater. · (Plastiche monouso).](art-226-quater.md)
 - [TITOLO III GESTIONE DI PARTICOLARI CATEGORIE DI RIFIUTI](altro/chp_XXXVI.md)
 - [Art. 227.](art-227.md)
 - [Art. 228. · (pneumatici fuori uso)](art-228.md)
