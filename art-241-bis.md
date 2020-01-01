@@ -24,6 +24,6 @@ Il comandante del poligono militare, entro trenta giorni dal termine del periodo
 
 4-octies. Ferme restando le competenze di cui all'articolo 9 del decreto del Ministro della difesa 22 ottobre 2009, pubblicato nella Gazzetta Ufficiale n. 87 del 15 aprile 2010, l'ISPRA provvede alle attivita' di vigilanza sul rispetto della normativa sui rifiuti avvalendosi delle ARPA, secondo le modalita' definite con decreto del Ministro della difesa, di concerto con il Ministro dell'ambiente e della tutela del territorio e del mare.
 
-4-novies. Con decreto del Ministro della difesa, di concerto con il Ministro dell'ambiente e della tutela del territorio e del mare, sono determinati annualmente gli oneri a carico del Ministero della difesa, relativi alle attivita' di cui all'articolo 184, comma 5-bis.3, e ai commi 4-bis e 4-octies del presente articolo
+4-novies. COMMA ABROGATO DALLA L. 27 DICEMBRE 2019, N. 160.
 
 5. Per le attivita' di progettazione e realizzazione degli interventi, di cui al presente articolo, il Ministero della difesa si puo' avvalere, con apposite convenzioni, di organismi strumentali dell'Amministrazione centrale che operano nel settore e definisce con propria determinazione le relative modalita' di attuazione.
