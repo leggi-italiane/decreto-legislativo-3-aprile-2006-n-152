@@ -17,7 +17,7 @@
 - [Art. 6. · Oggetto della disciplina](art-006.md)
 - [Art. 7. · Competenze in materia di VAS e di AIA](art-007.md)
 - [Art. 7-bis. · (Competenze in materia di VIA e di verifica di assoggettabilita' a VIA).](art-007-bis.md)
-- [Art. 8. · (Commissione tecnica di verifica dell'impatto ambientale - VIA e VAS).](art-008.md)
+- [Art. 8. · (Commissione tecnica di verifica dell'impatto ambientale - VIA e VAS)](art-008.md)
 - [Articolo 8-bis · Commissione istruttoria per l'autorizzazione integrata ambientale - IPPC](art-008-bis.md)
 - [Art. 9. · Norme procedurali generali](art-009.md)
 - [art. 10](art-010.md)
