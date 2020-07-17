@@ -16,7 +16,7 @@ Progetti di competenza statale
 
 \- impianti termici per la produzione di energia elettrica, vapore e acqua calda con potenza termica complessiva superiore a 150 MW;
 
-\- impianti eolici per la produzione di energia elettrica sulla terraferma con potenza complessiva superiore a 30 MW.
+\-impianti eolici per la produzione di energia elettrica sulla terraferma con potenza complessiva superiore a 30 MW.
 
 3) Impianti destinati:
 
@@ -36,7 +36,7 @@ Progetti di competenza statale
 
 4) Elettrodotti aerei con tensione nominale di esercizio superiore a 150 kV e con tracciato di lunghezza superiore a 15 km. ed elettrodotti in cavo interrato in corrente alternata, con tracciato di lunghezza superiore a 40 chilometri".
 
-4-bis) Elettrodotti aerei per il trasporto di energia elettrica, ..., con tensione nominale superiore a 100 kV e con tracciato di lunghezza superiore a 10 Km;
+4-bis) Elettrodotti aerei per il trasporto di energia elettrica, con tensione nominale superiore a 100 kV e con tracciato di lunghezza superiore a 10 Km;
 
 4-ter) PUNTO ABROGATO DAL D.LGS. 16 GIUGNO 2017, N. 104.
 
@@ -132,7 +132,7 @@ sostanze radioattive.
 
 8) Stoccaggio:
 
-di petrolio, prodotti chimici, prodotti petroliferi e prodotti petrolchimici con capacita' complessiva superiore a 40.000 m3 ;
+di petrolio, prodotti chimici, prodotti petroliferi e prodotti petrolchimici con capacita' complessiva superiore a 200.000 tonnellate;
 
 superficiale di gas naturali con una capacita' complessiva superiore a 40.000 m3 ;
 
@@ -154,7 +154,7 @@ di prodotti combustibili solidi con capacita' complessiva superiore a 150.000 to
 
 \- parcheggi interrati che interessano superfici superiori ai 5ha, localizzati nei centri storici o in aree soggette a vincoli paesaggistici decretati con atti ministeriali o facenti parte dei siti UNESCO.
 
-11) Porti marittimi commerciali, nonche' vie navigabili e porti per la navigazione interna accessibili a navi di stazza superiore a 1350 tonnellate , nonche' porti con funzione turistica e da diporto quando lo specchio d'acqua e' superiore a 10 ettari o le aree esterne interessate superano i 5 ettari oppure i moli sono di lunghezza superiore ai 500 metri. Terminali marittimi, da intendersi quali moli, pontili, boe galleggianti, isole a mare per il carico e lo scarico dei prodotti, collegati con la terraferma e l'esterno dei porti (esclusi gli attracchi per navi traghetto), che possono accogliere navi di stazza superiore a 1350 tonnellate, comprese le attrezzature e le opere funzionalmente connesse.
+11) Porti marittimi commerciali, nonche' vie navigabili e porti per la navigazione interna accessibili a navi di stazza superiore a 1350 tonnellate, nonche' porti con funzione turistica e da diporto quando lo specchio d'acqua e' superiore a 10 ettari o le aree esterne interessate superano i 5 ettari oppure i moli sono di lunghezza superiore ai 500 metri. Terminali marittimi, da intendersi quali moli, pontili, boe galleggianti, isole a mare per il carico e lo scarico dei prodotti, collegati con la terraferma e l'esterno dei porti (esclusi gli attracchi per navi traghetto), che possono accogliere navi di stazza superiore a 1350 tonnellate, comprese le attrezzature e le opere funzionalmente connesse.
 
 12) Interventi per la difesa del mare:
 
@@ -166,7 +166,11 @@ di prodotti combustibili solidi con capacita' complessiva superiore a 150.000 to
 
 \- sfruttamento minerario piattaforma continentale.
 
-13) impianti destinati a trattenere, regolare o accumulare le acque in modo durevole, di altezza superiore a 15 m o che determinano un volume d'invaso superiore ad 1.000.000 m3 , nonche' impianti destinati a trattenere, regolare o accumulare le acque a fini energetici in modo durevole, di altezza superiore a 10 m o che determinano un volume d'invaso superiore a 100.000 m3 , con esclusione delle opere di confinamento fisico finalizzate alla messa in sicurezza dei siti inquinati.
+13) impianti destinati a trattenere, regolare o accumulare le acque in modo durevole, di altezza superiore a 15 m o che determinano un volume d'invaso superiore ad 1.000.000 m3 , nonche' impianti
+
+destinati a trattenere, regolare o accumulare le acque a fini energetici in modo durevole, di altezza superiore a 10 m o che determinano un volume d'invaso superiore a 100.000 m3 , con
+
+esclusione delle opere di confinamento fisico finalizzate alla messa in sicurezza dei siti inquinati.
 
 14) Trivellazioni in profondita' per lo stoccaggio dei residui nucleari.
 
@@ -176,7 +180,9 @@ di prodotti combustibili solidi con capacita' complessiva superiore a 150.000 to
 
 17) Stoccaggio di gas combustibile in serbatoi sotterranei naturali in unita' geologiche profonde e giacimenti esauriti di idrocarburi, nonche' siti per lo stoccaggio geologico del biossido di carbonio di cui all'articolo 3, comma 1, lettera c), del decreto legislativo 14 settembre 2011, n. 162, di recepimento della direttiva 2009/31/CE relativa allo stoccaggio geologico del biossido di carbonio.
 
-17-bis) Impianti per la cattura di flussi di CO2 provenienti da impianti che rientrano nel presente allegato e nell'allegato III al presente decreto o impianti di cattura nei quali il quantitativo complessivo annuo di CO2 catturato e' pari ad almeno 1,5 milioni di tonnellate, ai fini dello stoccaggio geologico a norma del decreto legislativo di recepimento della direttiva 2009/31/CE in materia di stoccaggio geologico di biossido di carbonio;
+17-bis) Impianti per la cattura di flussi di CO2 provenienti da impianti che rientrano nel presente allegato e nell'allegato III al presente decreto o impianti di cattura nei quali il quantitativo complessivo annuo di CO2 catturato e' pari ad almeno 1,5 milioni di
+
+tonnellate, ai fini dello stoccaggio geologico a norma del decreto legislativo di recepimento della direttiva 2009/31/CE in materia di stoccaggio geologico di biossido di carbonio;
 
 18) Ogni modifica o estensione dei progetti elencati nel presente allegato, ove la modifica o l'estensione di per se' sono conformi agli eventuali limiti stabiliti nel presente allegato.
 
