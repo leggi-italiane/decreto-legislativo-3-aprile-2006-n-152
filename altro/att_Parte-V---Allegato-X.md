@@ -796,15 +796,25 @@ Acqua
 
 ISO 3733
 
-\_ \_ \_ \_ \_ASTM D \_
+Zolfo
 
-|Zolfo | %(m/m) | ≤3%\* | ≤3%\*/\*\* |1552 |+------------------+--------+----------------+-------------+--------+
+%(m/m)
 
-|Nichel + Vanadio | mg/kg | ≤450\* | ≤230\* |1) |
+≤3%\*
 
-\+------------------+--------+----------------+-------------+--------+
+≤3%\*/\*\*
 
-1) Fino all'adozione di una metodica ufficiale da parte dei
+1552
+
+Nichel + Vanadio
+
+mg/kg
+
+≤450\*
+
+≤230\*
+
+1) 1) Fino all'adozione di una metodica ufficiale da parte dei
 
 competenti organismi di normazione, per l'analisi del nichel e vanadio si applica un metodo di comprovata validita' concordato con l'autorita' competente. Fino a tale data non si applica la norma EN ISO 4259 per la trattazione dei risultati.
 
@@ -1340,7 +1350,7 @@ b) il controllo della combustione, anche in fase di avviamento, tramite la misur
 
 c) l'installazione del bruciatore pilota a combustibile gassoso o liquido (non obbligatoria per gli impianti di cui al titolo II e per gli impianti di cui al titolo I se la potenza termica nominale di ciascun singolo impianto e' inferiore o uguale a 6 MW);
 
-d) la misurazione e la registrazione in continuo, nell'effluente gassoso, della temperatura e delle concentrazioni di monossido di carbonio, degli ossidi di azoto e del vapore acqueo (non obbligatoria per gli impianti di cui al titolo II e per gli impianti di cui al titolo I se la potenza termica nominale complessiva e' inferiore o uguale a 6 MW). La misurazione in continuo del tenore di vapore acqueo puo' essere omessa se l'effluente gassoso campionato viene essiccato prima dell'analisi;
+d) la misurazione e la registrazione in continuo, nell'effluente gassoso, della temperatura e delle concentrazioni di monossido di carbonio, degli ossidi di azoto (NOx) e del vapore acqueo (non obbligatoria per gli impianti di cui al titolo II e per gli impianti di cui al titolo I se la potenza termica nominale complessiva e' inferiore o uguale a 6 MW). La misurazione in continuo del tenore di vapore acqueo puo' essere omessa se l'effluente gassoso campionato viene essiccato prima dell'analisi;
 
 e) la misurazione e la registrazione in continuo, nell'effluente gassoso, delle concentrazioni di polveri totali e carbonio organico totale (non obbligatoria per gli impianti di cui al titolo II e per gli impianti di cui al titolo I se la potenza termica nominale complessiva e' inferiore o uguale a 20 MW);
 
@@ -1394,7 +1404,7 @@ Gli idrocarburi pesanti possono essere impiegati solo previa gassificazione per 
 
 3.1 Il gas di sintesi puo' essere destinato alla produzione di energia elettrica in cicli combinati o nella combustione diretta (in caldaie e/o forni), in impianti con potenza termica nominale non inferiore a 50 MW localizzati nel comprensorio industriale in cui e' prodotto. A tal fine si fa riferimento alla potenza termica nominale di ciascun singolo impianto anche nei casi in cui piu' impianti sono considerati, ai sensi dell'articolo 273, comma 9, come un unico impianto.
 
-3.2 Gli impianti di Lui al punto 3.1 devono essere attrezzati per la misurazione e la registrazione in continuo, nell'effluente gassoso in atmosfera, della temperatura, del tenore volumetrico di ossigeno, del tenore di vapore acqueo e delle concentrazioni di monossido di carbonio e degli ossidi di azoto; la misurazione in continuo del tenore di vapore acqueo puo' essere omessa se l'effluente gassoso campionato viene essiccato prima dell'analisi.
+3.2 Gli impianti di Lui al punto 3.1 devono essere attrezzati per la misurazione e la registrazione in continuo, nell'effluente gassoso in atmosfera, della temperatura, del tenore volumetrico di ossigeno, del tenore di vapore acqueo e delle concentrazioni di monossido di carbonio e degli ossidi di azoto (NOx) ; la misurazione in continuo del tenore di vapore acqueo puo' essere omessa se l'effluente gassoso campionato viene essiccato prima dell'analisi.
 
 3.3 I valori limite di emissione nell'effluente gassoso derivante dalla combustione del gas di sintesi in ciclo combinato per la produzione di energia elettrica, riferiti ad un tenore volumetrico di ossigeno nell'effluente gassoso anidro del 15%, sono i seguenti:
 
@@ -1402,7 +1412,7 @@ a) Polveri totali
 
 10 mg/Nm3 (1)
 
-b) Ossidi di azoto (espressi come NO2)
+b)Ossidi di azoto (NOx) (espressi come NO2)
 
 70 mg/Nm3 (1)
 
@@ -1422,7 +1432,7 @@ a) Polveri totali
 
 30 mg/Nm3 (1)
 
-b) Ossidi di azoto (espressi come NO2)
+b) Ossidi di azoto (NOx) (espressi come NO2)
 
 200 mg/Nm3 (1)
 
@@ -1432,7 +1442,7 @@ c) Ossidi di zolfo (espressi come SO2)
 
 d) Monossido di carbonio
 
-150 mg/ Nm3 (1) (come valore medio giornaliero)
+150 mg/ Nm3 (1) (come va- lore medio giornaliero)
 
 (1) I valori limite sono riferiti al volume di effluente gassoso secco rapportato alle condizioni normali: 0° Centigradi e 0.1013 MPa.
 
@@ -1454,7 +1464,7 @@ I biogas deve essere costituito prevalentemente da metano e biossido di carbonio
 
 3.2 Per gli impianti di cui al punto 3.1 devono essere effettuati controlli almeno annuali dei valori di emissione ad esclusione di quelli per cui e' richiesta la misurazione in continuo di cui al punto 3.3.
 
-3.3 Se la potenza termica nominale complessiva e' superiore a 6 MW, deve essere effettuata la misurazione e registrazione in continuo nell'effluente gassoso del tenore volumetrico di ossigeno, della temperatura, delle concentrazioni del monossido di carbonio, degli ossidi di azoto e del vapore acqueo (la misurazione in continuo del tenore di vapore acqueo puo' essere omessa se l'effluente gassoso campionato viene essiccato prima dell'analisi).
+3.3 Se la potenza termica nominale complessiva e' superiore a 6 MW, deve essere effettuata la misurazione e registrazione in continuo nell'effluente gassoso del tenore volumetrico di ossigeno, della temperatura, delle concentrazioni del monossido di carbonio, degli ossidi di azoto (NOx) e del vapore acqueo (la misurazione in continuo del tenore di vapore acqueo puo' essere omessa se l'effluente gassoso campionato viene essiccato prima dell'analisi).
 
 Sezione 7
 

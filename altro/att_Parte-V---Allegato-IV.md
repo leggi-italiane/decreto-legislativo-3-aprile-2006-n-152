@@ -62,7 +62,7 @@ u) Trasformazione e conservazione, esclusa la surgelazione, di carne con produzi
 
 v) Molitura di cereali con produzione giornaliera massima non superiore a 500 kg.
 
-v-bis) impianti di essiccazione di materiali vegetali impiegati da imprese agricole o a servizio delle stesse con potenza termica nominale, ..., uguale o inferiore a 1 MW, se alimentati a bio-masse o a biodiesel o a gasolio come tale o in emulsione con biodiesel, e uguale o inferiore a 3 MW, se alimentati a metano o a gpl o a biogas.
+v-bis) impianti di essiccazione di materiali vegetali impiegati da imprese agricole o a servizio delle stesse con potenza termica nominale, uguale o inferiore a 1 MW, se alimentati a bio-masse o a biodiesel o a gasolio come tale o in emulsione con biodiesel, e uguale o inferiore a 3 MW, se alimentati a metano o a gpl o a biogas.
 
 w) Lavorazione e conservazione, esclusa surgelazione, di pesce ed altri prodotti alimentari marini con produzione giornaliera massima non superiore a 350 kg.
 
@@ -132,7 +132,7 @@ Struzzi Meno di 700
 
 aa) Allevamenti effettuati in ambienti non confinati.
 
-bb) Impianti di combustione, compresi i gruppi elettrogeni e i gruppi elettrogeni di cogenerazione, di potenza termica nominale ... inferiore a 1 MW, alimentati a biomasse di cui all'allegato X alla parte quinta del presente decreto, e di potenza termica inferiore a 1 MW, alimentati a gasolio, come tale o in emulsione, o a biodiesel.
+bb) Impianti di combustione, compresi i gruppi elettrogeni e i gruppi elettrogeni di cogenerazione, di potenza termica nominale inferiore a 1 MW, alimentati a biomasse di cui all'allegato X alla parte quinta del presente decreto, e di potenza termica inferiore a 1 MW, alimentati a gasolio, come tale o in emulsione, o a biodiesel.
 
 cc) Impianti di combustione alimentati ad olio combustibile, come tale o in emulsione, di potenza termica nominale inferiore a 0,3 MW.
 
@@ -159,6 +159,8 @@ kk-ter: Frantoi di materiali vegetali.
 kk-quater) Attivita' di stampa «3d» e stampa «ink jet»;
 
 kk-quinquies) Attivita' di taglio, incisione e marcatura laser su carta o tessuti.
+
+kk-sexies) turbine a gas e motori a gas esclusivamente usati su piattaforme off-shore, inclusi gruppi elettrogeni e gruppi elettrogeni di cogenerazione, di potenza termica nominale inferiore a 3 MW se alimentati a metano o a GPL, inferiore o uguale a 3 MW se alimentati a biogas.
 
 Parte II
 
@@ -228,9 +230,7 @@ hh) Saldatura di oggetti e superfici metalliche.
 
 ii) Trasformazioni lattiero-casearie con produzione giornaliera non superiore a 1000 kg.
 
-ll) Impianti termici civili aventi potenza termica nominale non
-
-inferiore a 3 MW e inferiore a 10 50 MW
+ll) Impianti termici civili aventi potenza termica nominale non inferiore a 3 MW e inferiore a 10 MW.
 
 mm) impianti a ciclo chiuso per la pulizia a secco di tessuti e di pellami, escluse le pellicce, e delle pulitintolavanderie a ciclo chiuso.
 

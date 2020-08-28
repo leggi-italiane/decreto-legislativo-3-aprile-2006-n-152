@@ -1,4 +1,4 @@
-## Art. 273-bis. · (Medi impianti di combustione).
+## Art. 273-bis. · (Medi impianti di combustione)
 
 1. Gli stabilimenti in cui sono ubicati medi impianti di combustione sono soggetti ad autorizzazione ai sensi dell'articolo 269 e, in caso di installazioni di cui alla Parte Seconda, all'autorizzazione integrata ambientale. Gli stabilimenti in cui sono presenti medi impianti di combustione alimentati con le biomasse rifiuto previste all'allegato II alla Parte Quinta sono autorizzati ai sensi degli articoli 208 o 214.
 
@@ -10,9 +10,7 @@
 
 5. A partire dal 1° gennaio 2025 e, in caso di impianti di potenza termica nominale pari o inferiore a 5 MW, a partire dal 1° gennaio 2030, i medi impianti di combustione esistenti sono soggetti ai valori limite di emissione individuati attraverso l'istruttoria autorizzativa prevista ai commi 3 e 4. Fino a tali date devono essere rispettati i valori limite previsti dalle vigenti autorizzazioni e, per i medi impianti di combustione che prima del 19 dicembre 2017 erano elencati all'allegato IV, Parte I, alla Parte Quinta, gli eventuali valori limite applicabili ai sensi dell'articolo 272, comma 1.
 
-6. Ai fini dell'adeguamento alle disposizioni del presente articolo il gestore di stabilimenti dotati di un'autorizzazione prevista all'articolo 269, in cui sono ubicati medi impianti di combustione esistenti, presenta una domanda autorizzativa almeno due anni prima delle date previste al comma 5. L'adeguamento puo' essere altresi' previsto nelle ordinarie domande di rinnovo periodico dell'autorizzazione presentate prima di tale termine di due anni.
-
-L'autorita' competente aggiorna l'autorizzazione dello stabilimento con un'istruttoria limitata ai medi impianti di combustione esistenti o la rinnova con un'istruttoria estesa all'intero stabilimento. In caso di autorizzazioni che gia' prescrivono valori limite e prescrizioni conformi a quelli previsti al comma 5 il gestore comunica tale condizione all'autorita' competente quantomeno due anni prima delle date previste dal comma 5.
+6. Ai fini dell'adeguamento alle disposizioni del presente articolo il gestore di stabilimenti dotati di un'autorizzazione prevista all'articolo 269, in cui sono ubicati medi impianti di combustione esistenti, presenta una domanda autorizzativa almeno due anni prima delle date previste al comma 5. L'adeguamento, anche su richiesta dell'autorita' competente, puo' essere altresi' previsto nelle ordinarie domande di rinnovo periodico dell'autorizzazione presentate prima di tale termine di due anni. L'autorita' competente aggiorna l'autorizzazione dello stabilimento con un'istruttoria limitata ai medi impianti di combustione esistenti o la rinnova con un'istruttoria estesa all'intero stabilimento. In caso di autorizzazioni che gia' prescrivono valori limite e prescrizioni conformi a quelli previsti al comma 5 il gestore comunica tale condizione all'autorita' competente quantomeno due anni prima delle date previste dal comma 5. Fermo restando il rispetto dei termini di legge di cui al primo periodo, l'autorita' competente puo' stabilire appositi calendari e criteri temporali per la presentazione delle domande e delle comunicazioni previste dal presente comma.
 
 7. Entro il termine previsto al comma 6 sono, altresi', presentate:
 
@@ -58,9 +56,13 @@ o) caldaie di recupero nelle installazioni di produzione della pasta di legno;
 
 p) impianti di combustione disciplinati dalle norme europee in materia di motori o combustione interna destinati all'installazione su macchine mobili non stradali;
 
-q) impianti di incenerimento o coincenerimento previsti al titolo III-bis alla Parte Quarta.
+q) impianti di incenerimento o coincenerimento previsti al titolo III-bis alla Parte Quarta ;
 
-11. E' tenuto, presso ciascuna autorita' competente, con le forme da questa stabilite, un registro documentale nel quale sono riportati i dati previsti all'allegato I, Parte V, alla Parte Quinta per i medi impianti di combustione e per i medi impianti termici civili di cui all'articolo 284, commi 2-bis e 2-ter, nonche' i dati relativi alle modifiche di tali impianti. E' assicurato l'accesso del pubblico alle informazioni contenute nel registro, attraverso pubblicazione su siti internet, secondo le disposizioni del decreto legislativo 19 agosto 2005, n. 195.
+q-bis) impianti di combustione aventi potenza termica nominale pari o superiore a 1 MW per effetto delle norme di aggregazione previste dall'articolo 270 o dall'articolo 272, comma 1, salvo il caso in cui sia previsto l'effettivo convogliamento a punti di emissione comuni.
+
+10-bis. Agli impianti previsti dal comma 10, lettera q-bis, si applicano i valori limite di emissione specificamente previsti dal presente decreto per gli impianti aventi potenza termica nominale inferiore a 1 MW e le norme sui controlli previste dall'articolo 272, comma 1-bis.
+
+11. E' tenuto, presso ciascuna autorita' competente, con le forme da questa stabilite, un registro documentale nel quale sono riportati i dati previsti all'allegato I, Parte IV-bis, alla Parte Quinta per i medi impianti di combustione e per i medi impianti termici civili di cui all'articolo 284, commi 2-bis e 2-ter, nonche' i dati relativi alle modifiche di tali impianti. E' assicurato l'accesso del pubblico alle informazioni contenute nel registro, attraverso pubblicazione su siti internet, secondo le disposizioni del decreto legislativo 19 agosto 2005, n. 195.
 
 12. I dati previsti al comma 11 sono inseriti nel registro documentale:
 
@@ -74,7 +76,7 @@ d) al perfezionamento della procedura di adesione alle autorizzazioni generali d
 
 e) entro sessanta giorni dalla comunicazione delle modifiche non sostanziali di cui all'articolo 269, comma 8, relative a medi impianti di combustione, fatte salve le eventuali integrazioni del registro ove l'autorita' competente aggiorni l'autorizzazione dopo il termine;
 
-f) all'atto dell'iscrizione dei medi impianti termici civili di cui all'articolo 284, commi 3 e 4, nel relativo registro autorizzativo.
+f) all'atto dell'iscrizione dei medi impianti termici civili di cui all'articolo 284, commi 2-bis e 2-ter, nel relativo registro autorizzativo.
 
 13. Entro trenta giorni dalla ricezione della domanda dell'autorizzazione ai sensi dell'articolo 269 o della domanda di autorizzazione integrata ambientale di stabilimenti e di installazioni in cui sono ubicati medi impianti di combustione o della domanda di adesione alle autorizzazioni generali di cui all'articolo 272, comma 3-bis, o della comunicazione di modifiche non sostanziali relative a medi impianti di combustione, l'autorita' competente avvia il procedimento istruttorio e comunica tempestivamente tale avvio al richiedente.
 
@@ -92,8 +94,8 @@ La domanda di autorizzazione contiene l'impegno del gestore a rispettare tale nu
 
 19. In caso di impossibilita' di rispettare i pertinenti valori limite di emissione previsti per gli ossidi di zolfo all'allegato I alla Parte Quinta per i medi impianti nuovi ed esistenti a causa di un'interruzione nella fornitura di combustibili a basso tenore di zolfo, dovuta ad una situazione di grave penuria, l'autorita' competente puo' disporre una deroga, non superiore a sei mesi, all'applicazione di tali valori limite. L'autorizzazione individua i valori limite da applicare in tali periodi, assicurando che risultino non meno restrittivi di quelli autorizzati prima del 19 dicembre 2017.
 
-20. In caso di medi impianti nuovi ed esistenti, alimentati esclusivamente a combustibili gassosi, che a causa di un'improvvisa interruzione nella fornitura di gas debbano eccezionalmente utilizzare altri combustibili e dotarsi di un apposito sistema di abbattimento, l'autorita' competente puo' disporre una deroga, non superiore a 10 giorni, salvo giustificate proroghe, all'applicazione dei pertinenti valori limite di emissione previsti dall'allegato I alla Parte Quinta. L'autorizzazione individua i valori limite da applicare in tali periodi, assicurando che risultino non meno restrittivi di quelli autorizzati del 19 dicembre 2017.
+20. In caso di medi impianti nuovi ed esistenti, alimentati esclusivamente a combustibili gassosi, che a causa di un'improvvisa interruzione nella fornitura di gas debbano eccezionalmente utilizzare altri combustibili e dotarsi di un apposito sistema di abbattimento, l'autorita' competente puo' disporre una deroga, non superiore a 10 giorni, salvo giustificate proroghe, all'applicazione dei pertinenti valori limite di emissione previsti dall'allegato I alla Parte Quinta. L'autorizzazione individua i valori limite da applicare in tali periodi, assicurando che risultino non meno restrittivi di quelli autorizzati prima del 19 dicembre 2017.
 
 21. Le deroghe previste ai commi 18 e 19 sono comunicate dal Ministero dell'ambiente e della tutela del territorio e del mare alla Commissione europea entro un mese dalla concessione. L'autorita' competente, se diversa dal Ministero dell'ambiente e della tutela del territorio e del mare, comunica al Ministero tali deroghe entro cinque giorni dalla concessione.».
 
-22. L'autorizzazione rilasciata ai sensi del comma 6 fissa al 1° gennaio 2030 l'obbligo di adeguarsi ai valori limite di emissione previsti al comma 5 per i medi impianti di combustione esistenti che fanno parte di un piccolo sistema isolato o di un microsistema isolato di cui all´articolo 2, punto 26 e punto 27, della direttiva 2009/72/CE. L'istruttoria autorizzativa di cui all'articolo 271, comma 5, individua, per le emissioni del periodo compreso tra il 1° gennaio 2025 ed il 1° gennaio 2030, valori limite non meno restrittivi di quelli precedentemente autorizzati
+22. L'autorizzazione rilasciata ai sensi del comma 6 fissa al 1° gennaio 2030 l'obbligo di adeguarsi ai valori limite di emissione previsti al comma 5 per i medi impianti di combustione esistenti che fanno parte di un piccolo sistema isolato o di un microsistema isolato di cui all´articolo 2, punto 26 e punto 27, della direttiva 2009/72/CE. L'istruttoria autorizzativa di cui all'articolo 271, comma 5, individua, per le emissioni del periodo compreso tra il 1° gennaio 2025 ed il 1° gennaio 2030, valori limite non meno restrittivi di quelli precedentemente autorizzati.

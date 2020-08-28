@@ -1,6 +1,8 @@
 ## ALLEGATO VI
 
-Criteri per i controlli e per il monitoraggio delle emissioni 1. Definizioni
+Criteri per i controlli e per il monitoraggio delle emissioni
+
+1. Definizioni
 
 1.1. Ai fini del presente allegato si intende per:
 
@@ -40,7 +42,9 @@ o) calibrazione: procedura di verifica dei segnali di un analizzatore a risposta
 
 2.2. Salvo diversamente indicato nel presente decreto, in caso di misure in continuo, le emissioni convogliate si considerano conformi ai valori limite se nessuna delle medie di 24 ore supera i valori limite di emissione e se nessuna delle medie orarie supera i valori limite di emissione di un fattore superiore a 1,25.
 
-2.3. Salvo quanto diversamente previsto dal presente decreto, in caso di misure discontinue, le emissioni convogliate si considerano conformi ai valori limite se, nel corso di una misurazione, la concentrazione, calcolata come media dei valori analitici di almeno tre campioni consecutivi che siano effettuati secondo le prescrizioni dei metodi di campionamento individuati nell'autorizzazione e che siano rappresentativi di almeno un'ora di funzionamento dell'impianto nelle condizioni di esercizio piu' gravose, non supera il valore limite di emissione. Nel caso in cui i metodi di campionamento individuati nell'autorizzazione prevedano, per specifiche sostanze, un periodo minimo di campionamento superiore alle tre ore, e' possibile utilizzare un unico campione ai fini della valutazione della conformita' delle emissioni ai valori limite. L'autorizzazione puo' stabilire che, per ciascun prelievo, sia effettuato un numero di campioni o sia individuata una sequenza temporale differente rispetto a quanto previsto dal presente punto 2.3 nei casi in cui, per necessita' di natura analitica e per la durata e le caratteristiche del ciclo da cui deriva l'emissione, non sia possibile garantirne l'applicazione.
+2.3. Salvo quanto diversamente previsto dal presente decreto, in caso di misure discontinue, le emissioni convogliate si considerano conformi ai valori limite se, nel corso di una misurazione, la concentrazione, calcolata come media dei valori analitici di almeno tre campioni consecutivi che siano effettuati secondo le prescrizioni dei metodi di campionamento individuati nell'autorizzazione e che siano rappresentativi di almeno un'ora di funzionamento dell'impianto ..., non supera il valore limite di emissione. Nel caso in cui i metodi di campionamento individuati nell'autorizzazione prevedano, per specifiche sostanze, un periodo minimo di campionamento superiore alle tre ore, e' possibile utilizzare un unico campione ai fini della valutazione della conformita' delle emissioni ai valori limite.
+
+L'autorizzazione puo' stabilire che, per ciascun prelievo, sia effettuato un numero di campioni o sia individuata una sequenza temporale differente rispetto a quanto previsto dal presente punto 2.3 nei casi in cui, per necessita' di natura analitica e per la durata e le caratteristiche del ciclo da cui deriva l'emissione, non sia possibile garantirne l'applicazione.
 
 2.4. Il sistema di misura in continuo di ciascun inquinante deve assicurare un indice di disponibilita' mensile delle medie orarie, come definito al punto 5.5, non inferiore all'80%. Nel caso in cui tale valore non sia raggiunto, il gestore e' tenuto a predisporre azioni correttive per migliorare il funzionamento del sistema di misura, dandone comunicazione all'autorita' competente per il controllo.
 
@@ -52,7 +56,7 @@ o) calibrazione: procedura di verifica dei segnali di un analizzatore a risposta
 
 2.8. Ogni interruzione del normale funzionamento degli impianti di abbattimento (manutenzione ordinaria e straordinaria, guasti, malfunzionamenti, interruzione del funzionamento dell'impianto produttivo) deve essere annotata su un apposito registro. Il registro deve essere tenuto a disposizione dell'autorita' competente per il controllo. Uno schema esemplificativo per la redazione del registro e' riportato in appendice 2. Per i medi impianti di combustione il registro e' sostituito dall'archiviazione prevista al punto 5-bis.2.
 
-2.9. ... ai fini della verifica del rispetto dei valori limite si applicano le procedure di calibrazione degli strumenti di misura stabilite dall'autorita' competente per il controllo sentito il gestore.
+2.9. ai fini della verifica del rispetto dei valori limite si applicano le procedure di calibrazione degli strumenti di misura stabilite dall'autorita' competente per il controllo sentito il gestore.
 
 3. Requisiti e prescrizioni funzionali dei sistemi di monitoraggio in continuo delle emissioni
 
@@ -238,7 +242,9 @@ Fermo restando il calcolo delle medie di 48 ore per gli impianti di combustione 
 
 Contestualmente deve essere calcolato, ai sensi dell'allegato II, parte I, paragrafo 3, e archiviato il valore limite relativo alle stesse 48 ore operative, Nel caso in cui la disponibilita' delle medie orarie nelle 48 ore considerate sia inferiore al 70% il valore medio non e' considerato valido ai fini della verifica del rispetto del limite sulle medie di 48 ore. Allo scadere di ognuno dei periodi di calcolo si provvede ad aggiornare e archiviare l'elenco dei casi in cui le medie di 48 ore hanno superato il 110% del limite corrispondente ed il numero delle medie di 48 ore valide dall'inizio dell'anno. Nel calcolare le percentuali delle medie di 48 ore da sottoporre a verifica si fa riferimento alle medie di 48 ore valide e si approssima il numero risultante per eccesso o per difetto al numero intero piu' vicino.
 
-5.4. Il gestore e' tenuto a conservare e a mettere a disposizione dell'autorita' competente per il controllo, per un periodo minimo di cinque anni, salvo diversa disposizione autorizzativa, i dati rilevati ed elaborati secondo quanto previsto ai punti 5.1, 5.2. e 5.3 utilizzando, per l'archiviazione, appositi formati predisposti dall'autorita' competente per il controllo, sentito il gestore. Si riporta in appendice 4 un esempio di tale formato relativo ai grandi impianti di combustione. Per i medi impianti di combustione l'archiviazione dei dati e' effettuata ai sensi del punto 5-bis.2. 5.5. L'indice di disponibilita' mensile delle medie orarie del singolo inquinante, si calcola nel seguente modo:
+5.4. Il gestore e' tenuto a conservare e a mettere a disposizione dell'autorita' competente per il controllo, per un periodo minimo di cinque anni, salvo diversa disposizione autorizzativa, i dati rilevati ed elaborati secondo quanto previsto ai punti 5.1, 5.2. e 5.3 utilizzando, per l'archiviazione, appositi formati predisposti dall'autorita' competente per il controllo, sentito il gestore. Si riporta in appendice 4 un esempio di tale formato relativo ai grandi impianti di combustione. Per i medi impianti di combustione l'archiviazione dei dati e' effettuata ai sensi del punto 5-bis.2.
+
+5.5. L'indice di disponibilita' mensile delle medie orarie del singolo inquinante, si calcola nel seguente modo:
 
 Parte di provvedimento in formato grafico
 
