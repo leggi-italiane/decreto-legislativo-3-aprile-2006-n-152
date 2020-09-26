@@ -22,12 +22,14 @@ g-ter) elabora uno o piu' schemi tipo di contratto di servizio di cui all'artico
 
 g-quater) verifica il rispetto dei termini di cui all'articolo 204, segnalando le inadempienze al Presidente del Consiglio dei ministri;
 
+g-quinquies) verifica il raggiungimento degli obiettivi stabiliti dall'Unione europea in materia di rifiuti e accerta il rispetto della responsabilita' estesa del produttore da parte dei produttori e degli importatori di beni.
+
 2. COMMA ABROGATO DALLA L. 28 DICEMBRE 2015, N. 221.
 
 3. COMMA ABROGATO DALLA L. 28 DICEMBRE 2015, N. 221.
 
-4. Per l'espletamento delle funzioni di vigilanza e controllo in materia di rifiuti, il Ministero dell'ambiente e della tutela del territorio e del mare si avvale dell'ISPRA, a tal fine utilizzando le risorse di cui al comma 6
+4. Per l'espletamento delle funzioni di vigilanza e controllo in materia di rifiuti, il Ministero dell'ambiente e della tutela del territorio e del mare si avvale dell'ISPRA, a tal fine utilizzando le risorse di cui al comma 6.
 
 5. COMMA ABROGATO DALLA L. 28 DICEMBRE 2015, N. 221.
 
-6. All'onere derivante dall'esercizio delle funzioni di vigilanza e controllo di cui al presente articolo, pari a due milioni di euro, aggiornato annualmente al tasso di inflazione, provvedono, tramite contributi di pari importo complessivo, il Consorzio Nazionale Imballaggi di cui all'articolo 224, i soggetti di cui all'articolo 221, comma 3, lettere a) e c) e i Consorzi di cui agli articoli 233, 234, 235, 236 nonche' quelli istituiti ai sensi degli articoli 227 e 228. Il Ministro dell'ambiente e della tutela del territorio e del mare con decreto da emanarsi entro novanta giorni dall'entrata in vigore del presente provvedimento e successivamente entro il 31 gennaio di ogni anno, determina l'entita' del predetto onere da porre in capo ai Consorzi e soggetti predetti. Dette somme sono versate dal Consorzio Nazionale Imballaggi e dagli altri soggetti e Consorzi all'entrata del bilancio dello Stato per essere riassegnate, con decreto del Ministro dell'economia e della finanze, ad apposito capitolo dello stato di previsione del Ministero dell'ambiente e della tutela del territorio e del mare.
+6. All'onere derivante dall'esercizio delle funzioni di vigilanza e controllo di cui al comma 4 dell'articolo 178-ter e al presente articolo, pari a due milioni di euro, aggiornato annualmente al tasso di inflazione, provvedono, tramite contributi di pari importo complessivo, il Consorzio Nazionale Imballaggi di cui all'articolo 224, i soggetti di cui all'articolo 221, comma 3, lettere a) e c) e i Consorzi di cui agli articoli 233, 234, 235, 236 nonche' quelli istituiti ai sensi degli articoli 227 e 228. Il Ministro dell'ambiente e della tutela del territorio e del mare con decreto da emanarsi entro novanta giorni dall'entrata in vigore del presente provvedimento e successivamente entro il 31 gennaio di ogni anno, determina l'entita' del predetto onere da porre in capo ai Consorzi e soggetti predetti. Dette somme sono versate dal Consorzio Nazionale Imballaggi e dagli altri soggetti e Consorzi all'entrata del bilancio dello Stato per essere riassegnate, con decreto del Ministro dell'economia e della finanze, ad apposito capitolo dello stato di previsione del Ministero dell'ambiente e della tutela del territorio e del mare.
