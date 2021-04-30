@@ -76,7 +76,7 @@
 - [Art. 56. · (attivita' di pianificazione, di programmazione e di attuazione)](art-056.md)
 - [CAPO II COMPETENZE](altro/chp_IX.md)
 - [art. 57](art-057.md)
-- [Art. 57-bis. · (Comitato interministeriale per la transizione ecologica).](art-057-bis.md)
+- [Art. 57-bis. · (Comitato interministeriale per la transizione ecologica)](art-057-bis.md)
 - [Art. 58.](art-058.md)
 - [Art. 59. · (competenze della Conferenza Stato-regioni)](art-059.md)
 - [Art. 60.](art-060.md)
