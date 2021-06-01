@@ -1,4 +1,4 @@
-## Articolo 188-bis · (Sistema di tracciabilita' dei rifiuti).
+## Articolo 188-bis · (Sistema di tracciabilita' dei rifiuti)
 
 1. Il sistema di tracciabilita' dei rifiuti si compone delle procedure e degli strumenti di tracciabilita' dei rifiuti integrati nel Registro elettronico nazionale per la tracciabilita' dei rifiuti istituito ai sensi dell'articolo 6 del decreto-legge 14 dicembre 2018, n. 135, convertito, con modificazioni, dalla legge 11 febbraio 2019, n. 12, e gestito con il supporto tecnico operativo dell'Albo nazionale dei gestori di cui all'articolo 212. Per consentire la lettura integrata dei dati, gli adempimenti relativi alle modalita' di compilazione e tenuta del registro di carico e scarico e del formulario identificativo di trasporto dei rifiuti, di cui agli articoli 190 e 193, sono effettuati secondo le modalita' dettate con uno o piu' decreti del Ministro dell'ambiente e della tutela del territorio e del mare, adottati ai sensi dell'articolo 17, comma 3, della legge 23 agosto 1988, n. 400, di concerto con il Ministro dell'economia e delle finanze, sentiti il Ministro dello sviluppo economico, il Ministro della pubblica amministrazione, il Ministro delle infrastrutture e dei trasporti nonche', per gli aspetti di competenza, il Ministro delle politiche agricole alimentari e forestali.
 
@@ -26,7 +26,7 @@ f) le modalita' di svolgimento delle funzioni da parte dell'Albo nazionale indic
 
 g) le modalita' di accesso ai dati del Registro elettronico nazionale da parte degli organi di controllo;
 
-h) le modalita' per la verifica e l'invio della comunicazione dell'avvenuto recupero o smaltimento dei rifiuti, di cui all'articolo 188, comma 5, nonche' le responsabilita' da attribuire all'intermediario.
+h) le modalita' per la verifica e l'invio della comunicazione dell'avvio a recupero o smaltimento dei rifiuti, di cui all'articolo 188, comma 5, nonche' le responsabilita' da attribuire all'intermediario.
 
 5. Gli adempimenti relativi agli articoli 190 e 193 sono effettuati digitalmente da parte dei soggetti obbligati ovvero di coloro che intendano volontariamente aderirvi ai sensi del comma 3 dell'articolo 6 del decreto-legge 14 dicembre 2018, n. 135; negli altri casi i suddetti adempimenti possono essere assolti mediante il formato cartaceo. In entrambi i casi la modulistica e' scaricabile direttamente dal Registro elettronico nazionale.
 
