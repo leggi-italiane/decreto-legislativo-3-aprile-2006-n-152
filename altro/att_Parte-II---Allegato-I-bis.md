@@ -36,7 +36,7 @@ ALLEGATO I-bis
 
 a. Ricarica elettrica;
 
-b. Rifornimento Idrogeno (per utilizzo conFuel cell, motori endotermici e vettori derivati, quali ammoniaca);
+b. Rifornimento Idrogeno (per utilizzo con Fuel cell, motori endotermici e vettori derivati, quali ammoniaca);
 
 c. Rifornimento Gas Naturale Compresso / Gas Naturale Compresso di origine Biologica;
 

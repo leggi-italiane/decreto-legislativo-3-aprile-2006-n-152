@@ -6,7 +6,7 @@
 
 2-bis. Le opere, gli impianti e le infrastrutture necessari alla realizzazione dei progetti strategici per la transizione energetica del Paese inclusi nel Piano nazionale di ripresa e resilienza (PNRR) e al raggiungimento degli obiettivi fissati dal Piano nazionale integrato per l'energia e il clima (PNIEC), predisposto in attuazione del Regolamento (UE) 2018/1999, come individuati nell'Allegato I-bis, e le opere ad essi connesse costituiscono interventi di pubblica utilita', indifferibili e urgenti.
 
-2-ter. COMMA ABROGATO DAL D.L. 31 MAGGIO 2021, N. 77.
+2-ter. COMMA ABROGATO DAL D.L. 31 MAGGIO 2021, N. 77, CONVERTITO CON MODIFICAZIONI DALLA L. 29 LUGLIO 2021, N. 108.
 
 2-quater. Per la realizzazione delle opere di cui al comma 2-bis occorre privilegiare, ove possibile, l'utilizzo di superfici di strutture edificate, comprese le piattaforme petrolifere in disuso.
 
@@ -22,9 +22,9 @@ b) tipologia progettuale individuata come principale;
 
 c) altre tipologie progettuali coinvolte;
 
-d) autorita' (stato o regione/provincia autonoma) che egli individua come competente allo svolgimento della procedura di VIA o verifica di assoggettabilita' a VIA.
+d) LETTERA SOPPRESSA DAL D.L. 31 MAGGIO 2021, N. 77, CONVERTITO CON MODIFICAZIONI DALLA L. 29 LUGLIO 2021, N. 108.
 
-4-ter. Entro e non oltre trenta giorni dal ricevimento della comunicazione, la Regione o la Provincia autonoma ha la facolta' di trasmettere valutazioni di competenza al Ministero, dandone contestualmente comunicazione al proponente. Entro e non oltre i successivi trenta giorni, in base ai criteri di cui agli allegati II, II-bis, III e IV alla parte seconda del presente decreto, il competente ufficio del Ministero comunica al proponente e alla Regione o Provincia autonoma la determinazione in merito all'autorita' competente, alla quale il proponente stesso dovra' presentare l'istanza per l'avvio del procedimento. Decorso tale termine, si considera acquisito l'assenso del Ministero sulla posizione formulata dalla Regione o Provincia autonoma o, in assenza di questa, dal proponente.
+4-ter. Entro ... trenta giorni dal ricevimento della comunicazione, la Regione o la Provincia autonoma trasmette al Ministero le valutazioni di competenza, anche in merito all'individuazione dell'autorita' competente allo svolgimento della procedura di VIA o alla verifica di assoggettabilita' a VIA, dandone contestualmente comunicazione al proponente. Entro ... i successivi trenta giorni, in base ai criteri di cui agli allegati II, II-bis, III e IV alla parte seconda del presente decreto, il competente ufficio del Ministero comunica al proponente e alla Regione o Provincia autonoma la determinazione in merito all'autorita' competente, alla quale il proponente stesso dovra' presentare l'istanza per l'avvio del procedimento. Decorso tale termine, si considera acquisito l'assenso del Ministero sulla posizione formulata dalla Regione o Provincia autonoma ....
 
 5. In sede regionale, l'autorita' competente e' la pubblica amministrazione con compiti di tutela, protezione e valorizzazione ambientale individuata secondo le disposizioni delle leggi regionali o delle Province autonome.
 

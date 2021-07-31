@@ -62,7 +62,7 @@ t) Dighe ed altri impianti destinati a trattenere, regolare o accumulare le acqu
 
 con esclusione delle opere di confinamento fisico finalizzate alla messa in sicurezza dei siti inquinati.
 
-u) Attivita' di coltivazione sulla terraferma delle sostanze minerali di miniera di cui all'art. 2, comma 2 del R.D. 29 luglio 1927, n. 1443.
+u) Attivita' di coltivazione sulla terraferma delle sostanze minerali di miniera di cui all'art. 2, comma 2 del R.D. 29 luglio 1927, n. 1443 , fatta salva la disciplina delle acque minerali e termali di cui alla precedente lettera b) .
 
 v) Attivita' di coltivazione sulla terraferma delle risorse geotermiche, con esclusione degli impianti geotermici pilota di cui all'articolo 1, comma 3-bis, del decreto legislativo 11 febbraio 2010, n. 22, e successive modificazioni.
 
@@ -86,6 +86,6 @@ ae) Sistemi di ricarica artificiale delle acque freatiche in cui il volume annua
 
 af) Opere per il trasferimento di risorse idriche tra bacini imbriferi inteso a prevenire un'eventuale penuria di acqua, per un volume di acque trasferite superiore a 100 milioni di metri cubi all'anno. In tutti gli altri casi, opere per il trasferimento di risorse idriche tra bacini imbriferi con un'erogazione media pluriennale del bacino in questione superiore a 2000 milioni di metri cubi all'anno e per un volume di acque trasferite superiore al 5% di detta erogazione. In entrambi i casi sono esclusi i trasferimenti di acqua potabile convogliata in tubazioni.
 
-af-bis) strade urbane di scorrimento.
+af-bis) strade urbane di scorrimento. (112
 
 ag) Ogni modifica o estensione dei progetti elencati nel presente allegato, ove la modifica o l'estensione di per se' sono conformi agli eventuali limiti stabiliti nel presente allegato.

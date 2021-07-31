@@ -18,7 +18,7 @@ f) progetti di ricomposizione fondiaria che interessano una superficie superiore
 
 2. Industria energetica ed estrattiva:
 
-a) attivita' di ricerca sulla terraferma delle sostanze minerali di miniera di cui all'articolo 2, comma 2, del regio decreto 29 luglio 1927, n. 1443, ivi comprese le risorse geotermiche con esclusione degli impianti geotermici pilota di cui all'articolo 1, comma 3-bis, del decreto legislativo 11 febbraio 2010, n. 22, e successive modificazioni, incluse le relative attivita' minerarie;
+a) attivita' di ricerca sulla terraferma delle sostanze minerali di miniera di cui all'articolo 2, comma 2, del regio decreto 29 luglio 1927, n. 1443, ivi comprese le risorse geotermiche con esclusione degli impianti geotermici pilota di cui all'articolo 1, comma 3-bis, del decreto legislativo 11 febbraio 2010, n. 22, e successive modificazioni, incluse le relative attivita' minerarie , fatta salva la disciplina delle acque minerali e termali di cui alla lettera b) dell'allegato III alla parte seconda;
 
 b) impianti industriali non termici per la produzione di energia, vapore ed acqua calda con potenza complessiva superiore a 1 MW;
 
@@ -62,7 +62,9 @@ g) impianti di costruzione e montaggio di auto e motoveicoli e costruzione dei r
 
 h) cantieri navali di superficie complessiva superiore a 2 ettari;
 
-i) imbutitura di fondo con esplosivi che superino 5.000 m2 di superficie impegnata o 50.000 m3 di volume;
+i) imbutitura di fondo con esplosivi che superino 5.000 m2 di
+
+superficie impegnata o 50.000 m3 di volume;
 
 l) cokerie (distillazione a secco di carbone);
 
@@ -158,7 +160,7 @@ z) LETTERA ABROGATA DAL D.LGS. 16 GIUGNO 2017, N. 104.
 
 z.a) Impianti di smaltimento e recupero di rifiuti pericolosi, mediante operazioni di cui all'allegato B, lettere D2, D8 e da D13 a D15, ed all'allegato C, lettere da R2 a R9, della parte quarta del decreto legislativo 3 aprile 2006, n. 152.
 
-z.b) Impianti di smaltimento e recupero di rifiuti non pericolosi, con capacita' complessiva superiore a 10 t/giorno, mediante operazioni di cui all'allegato C, lettere da R1 a R9, della parte quarta del decreto legislativo 3 aprile 2006, n. 152.
+z.b) Impianti di smaltimento e recupero di rifiuti non pericolosi, con capacita' complessiva superiore a 10 t/giorno, mediante operazioni di cui all'allegato C, lettere da R1 a R9, della parte quarta del decreto legislativo 3 aprile 2006, n. 152 , ad esclusione degli impianti mobili volti al recupero di rifiuti non pericolosi provenienti dalle operazioni di costruzione e demolizione, qualora la campagna di attivita' abbia una durata inferiore a novanta giorni, e degli altri impianti mobili di trattamento dei rifiuti non pericolosi, qualora la campagna di attivita' abbia una durata inferiore a trenta giorni. Le eventuali successive campagne di attivita' sul medesimo sito sono sottoposte alla procedura di verifica di assoggettabilita' a VIA qualora le quantita' siano superiori a 1.000 metri cubi al giorno.
 
 8. Altri progetti
 

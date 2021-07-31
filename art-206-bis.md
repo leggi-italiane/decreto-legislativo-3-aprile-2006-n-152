@@ -16,13 +16,13 @@ f) verifica l'attuazione del Programma generale di prevenzione di cui all'artico
 
 g) effettua il monitoraggio dell'attuazione del Programma Nazionale di prevenzione dei rifiuti di cui all'articolo 180;
 
-g-bis) LETTERA NON PIU' PREVISTA DAL D.L. 31 MAGGIO 2021, N. 77;
+g-bis) LETTERA NON PIU' PREVISTA DAL D.L. 31 MAGGIO 2021, N. 77, CONVERTITO CON MODIFICAZIONI DALLA L. 29 LUGLIO 2021, N. 108;
 
-g-ter) LETTERA NON PIU' PREVISTA DAL D.L. 31 MAGGIO 2021, N. 77;
+g-ter) LETTERA NON PIU' PREVISTA DAL D.L. 31 MAGGIO 2021, N. 77, CONVERTITO CON MODIFICAZIONI DALLA L. 29 LUGLIO 2021, N. 108;
 
-g-quater) LETTERA NON PIU' PREVISTA DAL D.L. 31 MAGGIO 2021, N. 77;
+g-quater) LETTERA NON PIU' PREVISTA DAL D.L. 31 MAGGIO 2021, N. 77, CONVERTITO CON MODIFICAZIONI DALLA L. 29 LUGLIO 2021, N. 108;
 
-g-quinquies) LETTERA NON PIU' PREVISTA DAL D.L. 31 MAGGIO 2021, N. 77;
+g-quinquies) LETTERA NON PIU' PREVISTA DAL D.L. 31 MAGGIO 2021, N. 77, CONVERTITO CON MODIFICAZIONI DALLA L. 29 LUGLIO 2021, N. 108;
 
 h) verifica il funzionamento dei sistemi istituiti ai sensi degli articoli 178-bis e 178-ter, in relazione agli obblighi derivanti dalla responsabilita' estesa del produttore e al raggiungimento degli obiettivi stabiliti dall'Unione europea in materia di rifiuti.
 
@@ -34,6 +34,6 @@ h) verifica il funzionamento dei sistemi istituiti ai sensi degli articoli 178-b
 
 5. COMMA ABROGATO DALLA L. 28 DICEMBRE 2015, N. 221.
 
-6. All'onere derivante dall'esercizio delle funzioni di vigilanza e controllo di cui al comma 4 dell'articolo 178-ter e al presente articolo, pari a due milioni di euro, aggiornato annualmente al tasso di inflazione, provvedono, tramite contributi di pari importo complessivo, il Consorzio Nazionale Imballaggi di cui all'articolo 224, i soggetti di cui all'articolo 221, comma 3, lettere a) e c) e i Consorzi di cui agli articoli 233, 234, ... 236 nonche' quelli istituiti ai sensi degli articoli 227 e 228 , e i sistemi di cui agli articoli 178-bis e 178-ter. Il Ministro dell'ambiente e della tutela del territorio e del mare con decreto da emanarsi entro novanta giorni dall'entrata in vigore del presente provvedimento e successivamente entro il 31 gennaio di ogni anno, determina l'entita' del predetto onere da porre in capo ai Consorzi e soggetti predetti.
+6. All'onere derivante dall'esercizio delle funzioni di vigilanza e controllo di cui al comma 4 dell'articolo 178-ter e al presente articolo, pari a due milioni di euro, aggiornato annualmente al tasso di inflazione, provvedono, tramite contributi di pari importo complessivo, il Consorzio Nazionale Imballaggi di cui all'articolo 224, i soggetti di cui all'articolo 221, comma 3, lettere a) e c) e i Consorzi di cui agli articoli 233, 234 e 236 nonche' quelli istituiti ai sensi degli articoli 227 e 228, e i sistemi di cui agli articoli 178-bis e 178-ter. Il Ministro dell'ambiente e della tutela del territorio e del mare con decreto da emanarsi entro novanta giorni dall'entrata in vigore del presente provvedimento e successivamente entro il 31 gennaio di ogni anno, determina l'entita' del predetto onere da porre in capo ai Consorzi e soggetti predetti.
 
 Dette somme sono versate dal Consorzio Nazionale Imballaggi e dagli altri soggetti e Consorzi all'entrata del bilancio dello Stato per essere riassegnate, con decreto del Ministro dell'economia e della finanze, ad apposito capitolo dello stato di previsione del Ministero dell'ambiente e della tutela del territorio e del mare.

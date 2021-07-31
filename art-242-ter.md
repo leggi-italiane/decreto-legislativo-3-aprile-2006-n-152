@@ -20,6 +20,6 @@ I terreni e i materiali provenienti dallo scavo sono gestiti nel rispetto del de
 
 c-bis) ove l'indagine preliminare di cui alla lettera a) accerti che il livello delle CSC non sia stato superato, per i siti di interesse nazionale il procedimento si conclude secondo le modalita' previste dal comma 4-bis dell'articolo 252 e per gli altri siti nel rispetto di quanto previsto dal comma 2 dell'articolo 242.
 
-4-bis. Ai fini della definizione dei valori di fondo naturale si applica la procedura prevista dall'articolo 11 del decreto del Presidente della Repubblica 13 giugno 2017, n. 120.
+4-bis. Ai fini della definizione dei valori di fondo naturale si applica la procedura prevista dall'articolo 11 del decreto del Presidente della Repubblica 13 giugno 2017, n. 120. E' fatta comunque salva la facolta' dell'ARPA territorialmente competente di esprimersi sulla compatibilita' delle CSC rilevate nel sito con le condizioni geologiche, idrogeologiche e antropiche del contesto territoriale in cui esso e' inserito. In tale caso le CSC riscontrate nel sito sono ricondotte ai valori di fondo.
 
 5. All'attuazione del presente articolo le amministrazioni interessate provvedono con le risorse umane, finanziarie e strumentali disponibili a legislazione vigente, senza nuovi o maggiori oneri a carico della finanza pubblica.
