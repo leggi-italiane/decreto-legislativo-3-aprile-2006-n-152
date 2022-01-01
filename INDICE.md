@@ -217,6 +217,7 @@
 - [Art. 165. · (controlli)](art-165.md)
 - [TITOLO IV USI PRODUTTIVI DELLE RISORSE IDRICHE](altro/chp_XXVIII.md)
 - [Art. 166. · (usi delle acque irrigue e di bonifica)](art-166.md)
+- [Art. 166-bis. · (Usi delle acque per approvvigionamento potabile)](art-166-bis.md)
 - [Art. 167. · (usi agricoli delle acque)](art-167.md)
 - [Art. 168. · (utilizzazione delle acque destinate ad uso idroelettrico)](art-168.md)
 - [Art. 169. · (piani, studi e ricerche)](art-169.md)
