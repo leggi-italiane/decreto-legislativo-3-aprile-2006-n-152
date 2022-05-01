@@ -263,7 +263,7 @@
 - [Art. 196. · (competenze delle regioni)](art-196.md)
 - [Art. 197. · (competenze delle province)](art-197.md)
 - [Art. 198. · (competenze dei comuni)](art-198.md)
-- [Art. 198-bis. · (Programma nazionale per la gestione dei rifiuti).](art-198-bis.md)
+- [Art. 198-bis. · (Programma nazionale per la gestione dei rifiuti)](art-198-bis.md)
 - [CAPO III SERVIZIO DI GESTIONE INTEGRATA DEI RIFIUTI](altro/chp_XXXII.md)
 - [Articolo 199 · (Piani regionali)](art-199.md)
 - [Art. 200. · (organizzazione territoriale del servizio di gestione integrata dei rifiuti urbani)](art-200.md)

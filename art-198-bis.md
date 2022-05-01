@@ -1,4 +1,4 @@
-## Art. 198-bis. · (Programma nazionale per la gestione dei rifiuti).
+## Art. 198-bis. · (Programma nazionale per la gestione dei rifiuti)
 
 1. Il Ministero dell'ambiente della tutela del territorio e del mare predispone, con il supporto di ISPRA, il Programma nazionale per la gestione dei rifiuti. Il Programma nazionale e' sottoposto a verifica di assoggettabilita' a VAS, ai sensi dell'articolo 12 del presente decreto, ed e' approvato, d'intesa con la Conferenza permanente per i rapporti tra lo Stato, le Regioni e le Province autonome di Trento e Bolzano, con decreto del Ministro dell'ambiente della tutela del territorio e del mare.
 
@@ -22,7 +22,7 @@ g) l'individuazione di flussi omogenei di rifiuti funzionali e strategici per l'
 
 h) la definizione di un Piano nazionale di comunicazione e conoscenza ambientale in tema di rifiuti e di economica circolare;
 
-i) il piano di gestione delle macerie e dei materiali derivanti dal crollo e dalla demolizione di edifici ed infrastrutture a seguito di un evento sismico, definito d'intesa con la Conferenza permanente per i rapporti tra lo Stato, le Regioni e le Province autonome di Trento e Bolzano, sulla base dell'istruttoria presentata da ciascuna Regione e Provincia autonoma.
+i) LETTERA ABROGATA DAL D.L. 30 APRILE 2022, N. 36.
 
 4. Il Programma nazionale puo', inoltre, contenere:
 
