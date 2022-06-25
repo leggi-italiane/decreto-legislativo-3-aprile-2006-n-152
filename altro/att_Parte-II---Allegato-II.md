@@ -184,6 +184,8 @@ esclusione delle opere di confinamento fisico finalizzate alla messa in sicurezz
 
 17-bis) Impianti per la cattura di flussi di CO2 provenienti da impianti che rientrano nel presente allegato e nell'allegato III al presente decreto o impianti di cattura nei quali il quantitativo complessivo annuo di CO2 catturato e' pari ad almeno 1,5 milioni di tonnellate, ai fini dello stoccaggio geologico a norma del decreto legislativo di recepimento della direttiva 2009/31/CE in materia di stoccaggio geologico di biossido di carbonio;
 
+17-ter) Impianti di desalinizzazione;
+
 18) Ogni modifica o estensione dei progetti elencati nel presente allegato, ove la modifica o l'estensione di per se' sono conformi agli eventuali limiti stabiliti nel presente allegato.
 
 \--------------------
