@@ -44,6 +44,7 @@
 - [Art. 26-bis. · (Fase preliminare al provvedimento autorizzatorio unico regionale)](art-026-bis.md)
 - [Art. 27. · (Provvedimento unico in materia ambientale)](art-027.md)
 - [Art. 27-bis. · (Provvedimento autorizzatorio unico regionale)](art-027-bis.md)
+- [Art. 27-ter. · (Procedimento autorizzatorio unico accelerato regionale per settori di rilevanza strategica).](art-027-ter.md)
 - [Art. 28. · (Monitoraggio)](art-028.md)
 - [Art. 29. · (Sistema sanzionatorio).](art-029.md)
 - [TITOLO IIIBIS L'AUTORIZZAZIONE INTEGRATA AMBIENTALE](altro/chp_V.md)
