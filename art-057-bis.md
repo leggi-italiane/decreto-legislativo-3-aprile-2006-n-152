@@ -2,9 +2,9 @@
 
 1. E' istituito, presso la Presidenza del Consiglio dei ministri, il Comitato interministeriale per la transizione ecologica (CITE) con il compito di assicurare il coordinamento delle politiche nazionali per la transizione ecologica e la relativa programmazione, ferme restando le competenze del Comitato interministeriale per la programmazione economica e lo sviluppo sostenibile.
 
-2. Il CITE, presieduto dal Presidente del Consiglio dei ministri, o, in sua vece, dal Ministro della transizione ecologica, e' composto dai Ministri della transizione ecologica, dell'economia e delle finanze, dello sviluppo economico, delle infrastrutture e della mobilita' sostenibili, del lavoro e delle politiche sociali e delle politiche agricole alimentari e forestali. Ad esso partecipano, altresi', gli altri Ministri o loro delegati aventi competenza nelle materie oggetto dei provvedimenti e delle tematiche poste all'ordine del giorno.
+2. Il CITE e' presieduto dal Presidente del Consiglio dei ministri, che puo' delegare il Ministro dell'ambiente e della sicurezza energetica ovvero, qualora si tratti di materia concernente la politica industriale, il Ministro delle imprese e del made in Italy. Il Comitato e' composto dai Ministri dell'ambiente e della sicurezza energetica, delle imprese e del made in Italy, dell'economia e delle finanze, delle infrastrutture e dei trasporti, del lavoro e delle politiche sociali e dell'agricoltura, della sovranita' alimentare e delle foreste. Ad esso partecipano, altresi', gli altri Ministri o loro delegati aventi competenza nelle materie oggetto dei provvedimenti e delle tematiche poste all'ordine del giorno.
 
-3. Il CITE approva il Piano per la transizione ecologica, al fine di coordinare le politiche in materia di:
+3. Il CITE approva il Piano per la transizione ecologica e per la sicurezza energetica, al fine di coordinare le politiche e le misure di incentivazione nazionale ed europea in materia di:
 
 a) riduzione delle emissioni di gas climalteranti;
 
@@ -22,7 +22,17 @@ f) economia circolare.
 
 f-bis) bioeconomia circolare e fiscalita' ambientale, ivi compresi i sussidi ambientali e la finanza climatica e sostenibile.
 
-4. Il Piano individua le azioni, le misure, le fonti di finanziamento, il relativo cronoprogramma, nonche' le amministrazioni competenti all'attuazione delle singole misure. Sulla proposta di Piano predisposta dal CITE e' acquisito il parere della Conferenza unificata di cui all'articolo 8 del decreto legislativo 28 agosto 1997, n. 281, che e' reso nel termine di venti giorni dalla data di trasmissione. La proposta di Piano e' contestualmente trasmessa alle Camere per l'espressione dei pareri delle Commissioni parlamentari competenti per materia, che si pronunciano nel termine di trenta giorni dalla data di trasmissione. Il Piano e' approvato in via definitiva dal CITE entro trenta giorni dall'espressione dei pareri ovvero dall'inutile decorso dei termini di cui al secondo e al terzo periodo.
+f-ter) sostegno e sviluppo delle imprese in materia di produzione energetica;
+
+f-quater) utilizzo delle fonti rinnovabili e dell'idrogeno;
+
+f-quinquies) sicurezza energetica.
+
+4. Il Piano individua le azioni, le misure ..., il relativo cronoprogramma, nonche' le amministrazioni competenti all'attuazione delle singole misure e indica altresi' le relative fonti di finanziamento gia' previste dalla normativa e dagli atti vigenti.
+
+Sulla proposta di Piano predisposta dal CITE e' acquisito il parere della Conferenza unificata di cui all'articolo 8 del decreto legislativo 28 agosto 1997, n. 281, che e' reso nel termine di venti giorni dalla data di trasmissione. La proposta di Piano e' contestualmente trasmessa alle Camere per l'espressione dei pareri delle Commissioni parlamentari competenti per materia, che si pronunciano nel termine di trenta giorni dalla data di trasmissione.
+
+Il Piano e' approvato in via definitiva dal CITE entro trenta giorni dall'espressione dei pareri ovvero dall'inutile decorso dei termini di cui al secondo e al terzo periodo.
 
 4-bis. Dopo l'approvazione definitiva del Piano da parte del CITE, il Presidente del Consiglio dei ministri o un Ministro da lui delegato trasmette alle Camere, entro il 31 maggio di ogni anno, una relazione annuale sullo stato di attuazione del Piano, dando conto delle azioni, delle misure e delle fonti di finanziamento adottate.
 
@@ -36,7 +46,7 @@ f-bis) bioeconomia circolare e fiscalita' ambientale, ivi compresi i sussidi amb
 
 7. Con decreto del Presidente del Consiglio dei ministri e' istituito un Comitato tecnico di supporto del CITE, composto da due rappresentanti della Presidenza del Consiglio dei ministri, di cui uno nominato dal Ministro per gli affari regionali e le autonomie, e da un rappresentante per ciascuno dei Ministeri di cui al comma 2, designati dai rispettivi Ministri, con il compito di istruire le questioni all'ordine del giorno del CITE. Ai componenti del Comitato tecnico di supporto del CITE non spettano compensi, gettoni di presenza, rimborsi di spese o altri emolumenti comunque denominati.
 
-8. Con decreto del Presidente del Consiglio dei ministri, su proposta del Ministro della transizione ecologica, e' adottato il regolamento interno del CITE, che ne disciplina il funzionamento. Le deliberazioni del CITE sono pubblicate nella Gazzetta Ufficiale della Repubblica italiana.
+8. Con decreto del Presidente del Consiglio dei ministri, su proposta del Ministro dell'ambiente e della sicurezza energetica e del Ministro delle imprese e del made in Italy, e' adottato il regolamento interno del CITE, che ne disciplina il funzionamento.
 
 9. La Presidenza del Consiglio dei ministri assicura il supporto tecnico e organizzativo alle attivita' del CITE nell'ambito delle risorse finanziarie, umane e strumentali disponibili a legislazione vigente.
 
