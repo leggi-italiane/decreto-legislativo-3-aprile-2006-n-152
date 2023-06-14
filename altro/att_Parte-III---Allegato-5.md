@@ -144,11 +144,15 @@ b) l'adozione di un sistema di autocontrolli basato, per quanto concerne la freq
 
 1.2.3-bis SPECIFICHE PRESCRIZIONI PER GLI SCARICHI DI ACQUE REFLUE DERIVANTI DA PROCEDIMENTI DI DISSALAZIONE
 
-(1) Con riferimento agli scarichi degli impianti di desalinizzazione di cui all'articolo 12 della legge 17 maggio 2022, n. 60, a integrazione delle prescrizioni e dei criteri di cui ai punti precedenti del presente Allegato, l'incremento percentuale massimo di salinita' del corpo recipiente entro un raggio di 50 metri dallo scarico (zona di mescolamento), rispetto alla concentrazione salina media dell'acqua marina nell'area di interesse, e' pari a ΔSalmax\<5%.
+(1) Con riferimento agli scarichi degli impianti di desalinizzazione di cui all'articolo 12 della legge 17 maggio 2022, n. 60, a integrazione delle prescrizioni e dei criteri di cui ai punti precedenti del presente Allegato, l'incremento percentuale massimo di salinita' del corpo recipiente entro un raggio di 50 metri dallo scarico (zona di mescolamento), rispetto alla concentrazione salina media dell'acqua marina nell'area di interesse, e' pari a ΔSalmax\<5%. L'incremento percentuale massimo della concentrazione
 
-(2) Si applicano i valori limite di emissione di cui alla tabella 3, a esclusione di cloruri e solfati, nonche' i valori limite di emissione (VLE) di cui all'articolo 101 per le altre sostanze eventualmente presenti nello scarico, fermo restando il raggiungimento degli obiettivi di qualita' ambientale di cui all'articolo 76.
+di boro del corpo recettore entro un raggio di 50 metri dallo scarico (zona di mescolamento) e' pari al 5 per cento rispetto alla concentrazione media di fondo dello stesso corpo recettore.
 
-(3) Per le acque reflue derivanti dai procedimenti di dissalazione e' permesso il solo scarico nei corpi idrici marini e nelle acque costiere.
+Fatto salvo quanto previsto dai commi 2 e 6 dell'articolo 101, si applicano i valori limite di emissione di cui alla tabella 3, a esclusione di cloruri e solfati, nonche' i valori limite di emissione (VLE) di cui al medesimo articolo 101 per le altre sostanze eventualmente presenti nello scarico, fermo restando il raggiungimento degli obiettivi di qualita' ambientale di cui all'articolo 76.
+
+(3) Per le acque reflue derivanti dai procedimenti di dissalazione , in caso di mancato recupero dei residui dopo trattamento e dopo aver valutato prioritariamente forme di recupero della salamoia, e' permesso il solo scarico nei corpi idrici marini e nelle acque costiere.
+
+(3-bis) Per gli impianti di desalinizzazione con capacita' sino a 50 l/s e' possibile valutare in fase di rilascio dell'autorizzazione allo scarico una deroga al valore limite di emissione di cui alla tabella 3 per il parametro relativo ai solidi sospesi totali .
 
 2 SCARICHI SUL SUOLO
 
