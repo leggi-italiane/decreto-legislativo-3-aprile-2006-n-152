@@ -1,4 +1,4 @@
-## Articolo 182-ter · (Rifiuti organici).
+## Articolo 182-ter · (Rifiuti organici)
 
 1. Il Ministero dell'ambiente e della tutela del territorio e del mare, il Ministero delle politiche agricole alimentari e forestali, le Regioni e Province autonome di Trento e Bolzano favoriscono, nell'ambito delle risorse previste a legislazione vigente, il riciclaggio, ivi compresi il compostaggio e la digestione dei rifiuti organici, in modo da rispettare un elevato livello di protezione dell'ambiente e che dia luogo ad un prodotto in uscita che soddisfi pertinenti standard di elevata qualita'. L'utilizzo in agricoltura e' consentito per i soli prodotti in uscita conformi alla normativa vigente sui fertilizzanti.
 
@@ -12,10 +12,10 @@
 
 6. I rifiuti anche di imballaggi, aventi analoghe proprieta' di biodegradabilita' e compostabilita' rispetto ai rifiuti organici sono raccolti e riciclati assieme a questi ultimi, laddove:
 
-a) siano certificati conformi, da organismi accreditati, allo standard europeo EN 13432 per gli imballaggi recuperabili mediante compostaggio e biodegradazione, o allo standard europeo EN14995 per gli altri manufatti diversi dagli imballaggi;
+a) siano certificati conformi, da organismi accreditati, allo standard europeo EN 13432 per gli imballaggi ..., o allo standard europeo EN14995 per i manufatti diversi dagli imballaggi se in materiale plastico, recuperabili mediante compostaggio e biodegradazione;
 
 b) siano opportunamente etichettati e riportino, oltre alla menzione della conformita' ai predetti standard europei, elementi identificativi del produttore e del certificatore nonche' idonee istruzioni per i consumatori di conferimento di tali rifiuti nel circuito di raccolta differenziata e riciclo dei rifiuti organici;
 
-c) entro il 31 dicembre 2023 siano tracciati in maniera tale da poter essere distinti e separati dalle plastiche convenzionali nei comuni impianti di selezione dei rifiuti e negli impianti di riciclo organico.
+c) LETTERA SOPPRESSA DAL D.LGS. 23 DICEMBRE 2022, N. 213.
 
 7. Entro un anno dall'entrata in vigore della presente disposizione, il Ministero dell'ambiente e della tutela del territorio e del mare stabilisce livelli di qualita' per la raccolta differenziata dei rifiuti organici e individua precisi criteri da applicare ai controlli di qualita' delle raccolte nonche' degli impianti di riciclaggio di predetti rifiuti.

@@ -2,7 +2,7 @@
 
 1. Lo smaltimento dei rifiuti ed il recupero dei rifiuti urbani non differenziati sono attuati con il ricorso ad una rete integrata ed adeguata di impianti, tenendo conto delle migliori tecniche disponibili e del rapporto tra i costi e i benefici complessivi, al fine di:
 
-a) realizzare l'autosufficienza nello smaltimento dei rifiuti urbani non pericolosi e dei rifiuti del loro trattamento in ambiti territoriali ottimali;
+a) realizzare l'autosufficienza nello smaltimento dei rifiuti urbani non pericolosi e dei rifiuti derivanti dal loro trattamento in ambiti territoriali ottimali;
 
 b) permettere lo smaltimento dei rifiuti ed il recupero dei rifiuti urbani indifferenziati in uno degli impianti idonei piu' vicini ai luoghi di produzione o raccolta, al fine di ridurre i movimenti dei rifiuti stessi, tenendo conto del contesto geografico o della necessita' di impianti specializzati per determinati tipi di rifiuti;
 
