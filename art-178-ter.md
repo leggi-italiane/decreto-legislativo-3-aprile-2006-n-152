@@ -72,7 +72,7 @@ c) analizza la determinazione del contributo ambientale di cui al comma 3;
 
 d) controlla che vengano raggiunti gli obbiettivi previsti negli accordi di programma stipulati dai sistemi di gestione volti a favorire la prevenzione, il riciclaggio e il recupero dei rifiuti e ne monitora l'attuazione;
 
-e) verifica la corretta attuazione delle previsioni del presente articolo per ciascun sistema istituito e per tutti i soggetti responsabili.
+e) verifica la corretta attuazione delle previsioni del presente articolo e degli ulteriori requisiti di legge stabiliti per le diverse filiere per ciascun sistema istituito e per tutti i soggetti responsabili.
 
 7. Con decreto del Ministro dell'ambiente e della tutela del territorio e del mare sono definite le modalita' di vigilanza e controllo di cui al comma 6.
 
