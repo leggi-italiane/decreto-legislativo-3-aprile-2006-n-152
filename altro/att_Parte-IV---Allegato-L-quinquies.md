@@ -40,6 +40,8 @@ Allegato L-quinquies - Elenco attivita' che producono rifiuti di cui all'articol
 
 20. Attivita' artigianali di produzione beni specifici.
 
+20-bis. Attivita' di cura e manutenzione del paesaggio e del verde pubblico e privato.
+
 21. Ristoranti, trattorie, osterie, pizzerie, pub.
 
 22. Mense, birrerie, hamburgerie.
