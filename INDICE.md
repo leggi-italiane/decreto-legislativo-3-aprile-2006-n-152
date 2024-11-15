@@ -236,6 +236,7 @@
 - [Articolo 178 · (Principi)](art-178.md)
 - [Articolo 178-bis · (Responsabilita' estesa del produttore)](art-178-bis.md)
 - [Articolo 178-ter · (Requisiti generali minimi in materia di responsabilita' estesa del produttore)](art-178-ter.md)
+- [Articolo 178-quater](art-178-quater.md)
 - [Articolo 179 · (Criteri di priorita' nella gestione dei rifiuti)](art-179.md)
 - [Art. 180. · (Prevenzione della produzione di rifiuti).](art-180.md)
 - [Articolo 181 · (Preparazione per il riutilizzo, riciclaggio e recupero dei rifiuti).](art-181.md)
