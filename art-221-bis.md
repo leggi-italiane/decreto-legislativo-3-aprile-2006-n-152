@@ -4,9 +4,9 @@
 
 2. L'istanza, corredata di un progetto, e' presentata entro novanta giorni dall'assunzione della qualifica di produttore ai sensi dell'articolo 218, comma 1, lettera r), ovvero prima del recesso da uno dei sistemi collettivi gia' esistenti. Il recesso e', in ogni caso, efficace solo dal momento in cui il Ministero dell'ambiente e della tutela del territorio e del mare emette il provvedimento di dichiarazione di idoneita' del progetto e ne da' comunicazione ai suddetti sistemi collettivi dell'articolo 223.
 
-3. Il progetto e' redatto secondo criteri di efficienza, efficacia ed economicita' e contiene:
+3. Il progetto puo' riguardare imballaggi relativi a una o piu' filiere ed e' redatto secondo criteri di efficienza, efficacia ed economicita' e contiene:
 
-a) un piano di raccolta che prevede una rete articolata sull'intero territorio nazionale ;
+a) un piano di raccolta che prevede una rete articolata sull'intero territorio nazionale;
 
 b) un piano industriale comprensivo di progetto di fattibilita' tecnica ed economica, volto a garantire l'effettivo funzionamento in grado di conseguire gli obiettivi di recupero e di riciclaggio fissati dalle norme europee o dalle norme di settore nazionali. Lo statuto deve essere conforme ai principi di cui alle disposizioni del presente titolo. I proponenti determinano il contributo ambientale secondo le modalita' di cui all'articolo 237. Nel progetto sono altresi' individuate modalita' di gestione idonee a garantire che i commercianti, i distributori, gli utenti finali e i consumatori, siano informati sulle modalita' di funzionamento del sistema adottato e sui metodi di raccolta, nonche' sul contributo applicato e su ogni altro aspetto per loro rilevante.
 
