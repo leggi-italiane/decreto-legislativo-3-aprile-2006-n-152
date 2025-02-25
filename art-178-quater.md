@@ -20,7 +20,7 @@ d) comunicazione delle informazioni di cui all'articolo 178-ter, comma 1, letter
 
 5. Gli accordi di cui al comma 3 fissano un termine non inferiore a dodici mesi entro il quale i gestori delle piattaforme di commercio elettronico effettuano gli adeguamenti necessari alla prestazione dei servizi di cui al medesimo comma 3.
 
-6. Gli accordi di cui al comma 3 sono sottoscritti entro novanta giorni dalla data di entrata in vigore della presente disposizione oppure entro novanta giorni dalla data di entrata in vigore dei decreti adottati ai sensi dell'articolo 178-bis o dalla data di avvio dell'attivita' di gestione della piattaforma di commercio elettronico, se successive alla data di entrata in vigore della presente disposizione.
+6. Gli accordi di cui al comma 3 sono sottoscritti entro centoventi giorni dalla data di entrata in vigore della presente disposizione oppure entro centoventi giorni dalla data di entrata in vigore dei decreti adottati ai sensi dell'articolo 178-bis o dalla data di avvio dell'attivita' di gestione della piattaforma di commercio elettronico, se successive alla data di entrata in vigore della presente disposizione.
 
 7. Entro dieci giorni dalla data di sottoscrizione, i consorzi ovvero i sistemi di gestione di cui all'articolo 237 trasmettono gli accordi di cui al comma 3 del presente articolo al Ministero dell'ambiente e della sicurezza energetica, che, entro i successivi sessanta giorni, puo' chiederne la modifica ovvero l'integrazione.
 
