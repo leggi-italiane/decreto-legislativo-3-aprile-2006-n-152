@@ -1,8 +1,8 @@
-## Art. 255-bis. · (Abbandono di rifiuti non pericolosi in casi particolari).
+## Art. 255-bis. · (Abbandono di rifiuti non pericolosi in casi particolari)
 
 1. Chiunque, in violazione delle disposizioni degli articoli 192, commi 1 e 2, 226, comma 2, e 231, commi 1 e 2, abbandona o deposita rifiuti non pericolosi ovvero li immette nelle acque superficiali o sotterranee e' punito con la reclusione da sei mesi a cinque anni se:
 
-a) dal fatto deriva pericolo per la vita o l'incolumita' delle persone ovvero pericolo di compromissione o deterioramento:
+a) dal fatto deriva pericolo per la vita o per l'incolumita' delle persone ovvero pericolo di compromissione o deterioramento:
 
 1) delle acque o dell'aria, o di porzioni estese o significative del suolo o del sottosuolo;
 
