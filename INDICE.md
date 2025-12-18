@@ -249,7 +249,7 @@
 - [Articolo 184-ter · (Cessazione della qualifica di rifiuto)](art-184-ter.md)
 - [Articolo 184-quater · (Utilizzo dei materiali di dragaggio)](art-184-quater.md)
 - [Articolo 185 · (Esclusioni dall'ambito di applicazione)](art-185.md)
-- [Articolo 185-bis · (Deposito temporaneo prima della raccolta).](art-185-bis.md)
+- [Articolo 185-bis · (Deposito temporaneo prima della raccolta)](art-185-bis.md)
 - [Art. 186. · Terre e rocce da scavo](art-186.md)
 - [Articolo 187 · (Divieto di miscelazione di rifiuti pericolosi)](art-187.md)
 - [Articolo 188 · (Responsabilita' della gestione dei rifiuti)](art-188.md)

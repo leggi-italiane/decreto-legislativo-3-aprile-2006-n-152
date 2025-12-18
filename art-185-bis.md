@@ -1,10 +1,10 @@
-## Articolo 185-bis · (Deposito temporaneo prima della raccolta).
+## Articolo 185-bis · (Deposito temporaneo prima della raccolta)
 
 1. Il raggruppamento dei rifiuti ai fini del trasporto degli stessi in un impianto di recupero o smaltimento e' effettuato come deposito temporaneo, prima della raccolta, nel rispetto delle seguenti condizioni:
 
 a) nel luogo in cui i rifiuti sono prodotti, da intendersi quale l'intera area in cui si svolge l'attivita' che ha determinato la produzione dei rifiuti o, per gli imprenditori agricoli di cui all'articolo 2135 del codice civile, presso il sito che sia nella disponibilita' giuridica della cooperativa agricola, ivi compresi i consorzi agrari, di cui gli stessi sono soci;
 
-b) esclusivamente per i rifiuti soggetti a responsabilita' estesa del produttore, anche di tipo volontario, il deposito preliminare alla raccolta puo' essere effettuato dai distributori presso i locali del proprio punto vendita;
+b) esclusivamente per i rifiuti soggetti a responsabilita' estesa del produttore, anche di tipo volontario, il deposito preliminare alla raccolta puo' essere effettuato dai distributori presso i locali del proprio punto vendita , nelle aree di pertinenza o in altri luoghi di raggruppamento nella diretta disponibilita' dei distributori stessi o messi loro a disposizione dai sistemi di gestione dei produttori;
 
 c) per i rifiuti da costruzione e demolizione, nonche' per le filiere di rifiuti per le quali vi sia una specifica disposizione di legge, il deposito preliminare alla raccolta puo' essere effettuato presso le aree di pertinenza dei punti di vendita dei relativi prodotti.
 

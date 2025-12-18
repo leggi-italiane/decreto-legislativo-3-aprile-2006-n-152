@@ -74,9 +74,7 @@ g) impianti di costruzione e montaggio di auto e motoveicoli e costruzione dei r
 
 h) cantieri navali di superficie complessiva superiore a 2 ettari;
 
-i) imbutitura di fondo con esplosivi che superino 5.000 m2 di
-
-superficie impegnata o 50.000 m3 di volume;
+i) imbutitura di fondo con esplosivi che superino 5.000 m2 di superficie impegnata o 50.000 m3 di volume;
 
 l) cokerie (distillazione a secco di carbone);
 
@@ -104,9 +102,7 @@ f) macelli aventi una capacita' di produzione di carcasse superiori a 50 tonnell
 
 g) impianti per la produzione di farina di pesce o di olio di pesce con capacita' di lavorazione superiore a 50.000 q/anno di prodotto lavorato;
 
-h) molitura dei cereali, industria dei prodotti amidacei, industria dei prodotti alimentari per zootecnia che superino 5.000 m2
-
-di superficie impegnata o 50.000 m3 di volume;
+h) molitura dei cereali, industria dei prodotti amidacei, industria dei prodotti alimentari per zootecnia che superino 5.000 m2 di superficie impegnata o 50.000 m3 di volume;
 
 i) zuccherifici, impianti per la produzione di lieviti con capacita' di produzione o raffinazione superiore a 10.000 t/giorno di barbabietole.
 
@@ -122,7 +118,7 @@ d) impianti per la concia del cuoio e del pellame qualora la capacita' superi le
 
 6. Industria della gomma e delle materie plastiche
 
-a) fabbricazione e trattamento di prodotti a base di elastomeri con almeno 25.000 tonnellate/anno di materie prime lavorate.
+a) fabbricazione e trattamento di prodotti la cui composizione e' costituita almeno per il 50 per cento da elastomeri con almeno 25.000 tonnellate/anno di materie prime lavorate a base di elastomeri.
 
 7. Progetti di infrastrutture
 
@@ -160,9 +156,7 @@ r) impianti di smaltimento di rifiuti urbani non pericolosi, mediante operazioni
 
 s) impianti di smaltimento di rifiuti speciali non pericolosi, con capacita' complessiva superiore a 10 t/giorno, mediante operazioni di incenerimento o di trattamento (operazioni di cui all'allegato B, lettere D2 e da D8 a D11, della parte quarta del decreto legislativo 3 aprile 2006, n. 152);
 
-t) impianti di smaltimento di rifiuti speciali non pericolosi mediante operazioni di deposito preliminare con capacita' massima superiore a 30.000 m3 oppure con capacita' superiore a 40 t/giorno
-
-(operazioni di cui all'allegato B, lettera D15, della parte quarta del decreto legislativo 3 aprile 2006, n. 152);
+t) impianti di smaltimento di rifiuti speciali non pericolosi mediante operazioni di deposito preliminare con capacita' massima superiore a 30.000 m3 oppure con capacita' superiore a 40 t/giorno (operazioni di cui all'allegato B, lettera D15, della parte quarta del decreto legislativo 3 aprile 2006, n. 152);
 
 u) discariche di rifiuti urbani non pericolosi con capacita' complessiva inferiore ai 100.000 m3 (operazioni di cui all'allegato B, lettere D1 e D5, della parte quarta del decreto legislativo 3 aprile 2006, n. 152);
 
