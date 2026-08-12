@@ -348,7 +348,7 @@
 - [Art. 237-viciessemel. · (Spese).](art-237-viciessemel.md)
 - [Art. 237-viciesbis. · (Disposizioni transitorie e finali).](art-237-viciesbis.md)
 - [TITOLO IV TARIFFA PER LA GESTIONE DEI RIFIUTI URBANI](altro/chp_XXXVIII.md)
-- [Art. 238. · Tariffa per la gestione dei rifiuti urbani](art-238.md)
+- [Art. 238. · (Corrispettivi dovuti per il conferimento di rifiuti al servizio pubblico.](art-238.md)
 - [TITOLO V BONIFICA DI SITI CONTAMINATI](altro/chp_XXXIX.md)
 - [Art. 239. · (principi e campo di applicazione)](art-239.md)
 - [Art. 240. · (definizioni)](art-240.md)
