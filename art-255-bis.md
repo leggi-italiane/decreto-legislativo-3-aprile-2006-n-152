@@ -13,3 +13,5 @@ b) il fatto e' commesso in siti contaminati o potenzialmente contaminati ai sens
 2. I titolari di imprese e i responsabili di enti che, ricorrendo taluno dei casi di cui al comma 1, abbandonano o depositano in modo incontrollato rifiuti non pericolosi ovvero li immettono nelle acque superficiali o sotterranee in violazione del divieto di cui all'articolo 192, commi 1 e 2, sono puniti con la reclusione da nove mesi a cinque anni e sei mesi.
 
 3. Quando l'abbandono o il deposito vengono effettuati mediante l'utilizzo di veicoli a motore, al conducente del veicolo si applica, altresi', la sanzione accessoria della sospensione della patente di guida da due a sei mesi. Si applicano le disposizioni di cui al Titolo VI, Capo II, Sezione II del decreto legislativo 30 aprile 1992, n. 285.
+
+4. Alla sentenza di condanna o alla sentenza emessa ai sensi dell'articolo 444 del codice di procedura penale, per taluno dei fatti di cui ai commi 1 e 2, consegue la confisca delle cose che servirono o furono destinate a commettere il reato.
