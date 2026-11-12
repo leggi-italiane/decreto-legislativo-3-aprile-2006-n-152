@@ -1,6 +1,8 @@
-## Art. 237-quaterdecies. · (Campionamento ed analisi delle emissioni in atmosfera degli impianti di incenerimento e di coincenerimento).
+## Art. 237-quaterdecies. · (Campionamento ed analisi delle emissioni in atmosfera degli impianti di incenerimento e di coincenerimento)
 
-1. I metodi di campionamento, analisi e valutazione delle emissioni in atmosfera, nonche' le procedure di acquisizione, validazione, elaborazione ed archiviazione dei dati, sono fissati ed aggiornati ai sensi della lettera C dell'Allegato 1 e della lettera C dell'Allegato 2 al presente Titolo, per quanto non previsto all'Allegato VI alla Parte Quinta.
+1. I metodi di campionamento, analisi e valutazione delle emissioni in atmosfera, nonche' le procedure di acquisizione, validazione, elaborazione ed archiviazione dei dati, sono fissati ed aggiornati ai sensi della lettera C dell'Allegato 1 e della lettera C dell'Allegato 2 al presente Titolo, per quanto non previsto all'Allegato VI alla Parte Quinta. Le emissioni nell'atmosfera derivanti dagli impianti di incenerimento e coincenerimento dei rifiuti sono monitorate anche in condizioni di esercizio diverse da quelle normali. Le emissioni durante le fasi di avvio e di chiusura, quando non sono inceneriti rifiuti, comprese le emissioni di PCDD/F e PCB diossina-simili, sono stimate sulla base di campagne di misurazione effettuate a intervalli regolari, ad esempio ogni tre anni, durante le operazioni di avvio o di arresto pianificate. Le emissioni di PCDD/F e PCB diossina-simili sono per quanto possibile evitate o ridotte al minimo.
+
+1-bis. Le autorita' competenti assicurano che il controllo delle emissioni sia effettuato conformemente a quanto indicato all'Allegato 1 al presente Titolo.
 
 2. I valori limite di emissione degli impianti di incenerimento e coincenerimento si intendono rispettati se conformi rispettivamente a quanto previsto all'Allegato 1, paragrafo C, punto 1, e all'Allegato 2, paragrafo C, punto 1.
 

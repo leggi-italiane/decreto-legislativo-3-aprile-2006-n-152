@@ -234,7 +234,7 @@ ll) Impianti termici civili aventi potenza termica nominale non inferiore a 3 MW
 
 mm) impianti a ciclo chiuso per la pulizia a secco di tessuti e di pellami, escluse le pellicce, e delle pulitintolavanderie a ciclo chiuso.
 
-nn) Allevamenti effettuati in ambienti confinati in cui il numero di capi potenzialmente presenti e' compreso nell'intervallo indicato, per le diverse categorie di animali, nella seguente tabella. Per allevamento effettuato in ambiente confinato si intende l'allevamento il cui ciclo produttivo prevede il sistematico utilizzo di una struttura coperta per la stabulazione degli animali.
+nn) Escluse le installazioni soggette al titolo III-ter della parte seconda, gli allevamenti effettuati in ambienti confinati in cui il numero di capi potenzialmente presenti e' compreso nell'intervallo indicato, per le diverse categorie di animali, nella seguente tabella. Per allevamento effettuato in ambiente confinato si intende l'allevamento il cui ciclo produttivo prevede il sistematico utilizzo di una struttura coperta per la stabulazione degli animali.
 
 Categoria animale e tipologia di allevamento N° capi
 
